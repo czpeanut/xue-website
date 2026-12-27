@@ -11,7 +11,7 @@ export const home = ({ site, courses, posts }) => {
   const b = site.mingdao;
   return {
     path: '', title: '台中烏日國中、高中補習班｜粹學文理 明道校',
-    desc: `粹學文理是台中烏日的國高中補習班，就在明道中學旁。升私中課程、明道國中專班、明道高中專班、學測與分科測驗、資優考試課程，小班教學。電話 ${b.phone}。`,
+    desc: `粹學文理是台中烏日的國高中補習班，就在明道中學旁。升私中課程、私中入學特訓、明道國中專班、明道高中專班、學測與分科測驗，小班教學。電話 ${b.phone}。`,
     body: (root) => `
 <section class="hero">
   <div class="say">
@@ -55,7 +55,7 @@ ${cta(root, site, '先聊聊孩子現在的狀況', '告訴我們學校、年級
 
 export const courseIndex = ({ site, courses }) => ({
   path: 'courses/', h1: '課程介紹', crumbs: [], title: '國中、高中補習課程｜升私中・明道專班・學測｜粹學文理',
-  desc: '粹學文理課程一覽：升私中課程、明道國中專班、明道高中專班、高中升大學（學測、分科測驗）、資優考試課程。台中烏日明道中學旁，小班教學。',
+  desc: '粹學文理課程一覽：升私中課程、私中入學特訓、明道國中專班、明道高中專班、高中升大學（學測、分科測驗）。台中烏日明道中學旁，小班教學。',
   body: (root) => `
 <div class="wrap lead"><h1>課程介紹</h1><p>從國小升私中到高三考大學，依孩子的年級和目標選課。不確定該上哪一班，直接問我們就好。</p></div>
 <section class="wrap block tight"><ul class="path long">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.lead}<em>適合：${c.who}</em></span></a></li>`).join('')}</ul></section>

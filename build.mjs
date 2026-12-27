@@ -108,8 +108,11 @@ emit(pages.liveArticle(ctx));
 for (const [from, to] of Object.entries({
   'about.html': 'about/', 'courses.html': 'courses/', 'branches.html': 'branches/', 'news.html': 'news/',
   'teachers.html': teachers.length ? 'teachers/' : 'about/',
+  'courses/gifted/index.html': 'courses/private-school-prep/',
 })) {
-  fs.writeFileSync(`${OUT}/${from}`, `<!DOCTYPE html><html lang="zh-Hant-TW"><meta charset="utf-8"><title>頁面已移動</title><link rel="canonical" href="${site.url}/${to}"><meta http-equiv="refresh" content="0; url=${to}"><a href="${to}">前往新頁面</a></html>\n`);
+  const rel = '../'.repeat(from.split('/').length - 1) + to;
+  fs.mkdirSync(path.dirname(`${OUT}/${from}`), { recursive: true });
+  fs.writeFileSync(`${OUT}/${from}`, `<!DOCTYPE html><html lang="zh-Hant-TW"><meta charset="utf-8"><title>頁面已移動</title><link rel="canonical" href="${site.url}/${to}"><meta http-equiv="refresh" content="0; url=${rel}"><a href="${rel}">前往新頁面</a></html>\n`);
 }
 
 fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
