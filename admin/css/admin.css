@@ -1,15 +1,15 @@
 :root {
   --color-bg: #f2f2f3;
-  --color-navy: #1d3752;
-  --color-navy-dark: #142338;
-  --color-accent: #2c4f70;
+  --color-navy: #73363b;
+  --color-navy-dark: #4a2027;
+  --color-accent: #73363b;
   --color-gold: #c9a227;
   --color-gold-dark: #866809;
   --color-danger: #b3261e;
   --color-border: rgba(29, 31, 32, 0.2);
   --color-text: #1d1f20;
-  --font-heading: 'Barlow Condensed', sans-serif;
-  --font-body: 'Barlow', sans-serif;
+  --font-heading: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-body: "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 body {

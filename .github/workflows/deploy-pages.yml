@@ -4,6 +4,9 @@ on:
   push:
     branches: [main, claude/lucid-carson-twil3x]
   workflow_dispatch:
+  schedule:
+    # 每小時重新產生，讓後台新發布的文章有獨立頁面可供搜尋引擎收錄
+    - cron: '23 * * * *'
 
 permissions:
   contents: read
@@ -24,12 +27,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Assemble site (exclude non-site files)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build and check
         run: |
-          mkdir -p _site
-          rsync -av --exclude='.git' --exclude='.github' --exclude='supabase' \
-            --exclude='README.md' --exclude='.gitignore' --exclude='_site' \
-            ./ _site/
+          npm ci
+          npm run build
+          npm run check
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

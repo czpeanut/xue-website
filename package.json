@@ -1,0 +1,14 @@
+{
+  "name": "xue-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs",
+    "preview": "npm run build && npx --yes serve -l 4000 _site"
+  },
+  "dependencies": {
+    "marked": "18.0.4",
+    "sanitize-html": "2.17.0"
+  }
+}

@@ -12,8 +12,13 @@
   var publishedInput = document.getElementById('f-published');
 
   function todayStr() {
-    return new Date().toISOString().slice(0, 10);
+    return new Date().toLocaleDateString('sv-SE');
   }
+
+  function countExcerpt() {
+    document.getElementById('excerpt-count').textContent = excerptInput.value.trim().length;
+  }
+  excerptInput.addEventListener('input', countExcerpt);
 
   function slugify(title) {
     var base = title
@@ -24,12 +29,11 @@
     return base || Math.random().toString(36).slice(2, 10);
   }
 
-  // 找一個不會撞名的 slug（編輯現有文章時，排除自己）
+  // 找一個不會撞名的 slug
   function uniqueSlug(title) {
     var base = slugify(title);
     function tryslug(candidate, n) {
       var query = window.db.from('articles').select('id').eq('slug', candidate);
-      if (id) query = query.neq('id', id);
       return query.then(function (res) {
         if (res.error) throw res.error;
         if (!res.data.length) return candidate;
@@ -56,6 +60,7 @@
         categorySelect.value = a.category;
         dateInput.value = a.date;
         excerptInput.value = a.excerpt;
+        countExcerpt();
         contentInput.value = a.content_markdown;
         publishedInput.checked = a.published;
       })
@@ -99,7 +104,6 @@
       };
       var req;
       if (id) {
-        if (slug) payload.slug = slug;
         req = window.db.from('articles').update(payload).eq('id', id);
       } else {
         payload.slug = slug;
@@ -116,24 +120,8 @@
     };
 
     if (id) {
-      // 編輯現有文章：標題沒變就不用重新產生 slug
-      window.db
-        .from('articles')
-        .select('title')
-        .eq('id', id)
-        .single()
-        .then(function (res) {
-          if (res.data && res.data.title === title) {
-            save(null);
-          } else {
-            uniqueSlug(title).then(save).catch(function (err) {
-              errorEl.textContent = err.message || String(err);
-            });
-          }
-        })
-        .catch(function (err) {
-          errorEl.textContent = err.message || String(err);
-        });
+      // 改標題也沿用原網址，避免已收錄或分享的連結失效
+      save();
     } else {
       uniqueSlug(title).then(save).catch(function (err) {
         errorEl.textContent = err.message || String(err);

@@ -1,0 +1,41 @@
+{
+  "url": "https://czpeanut.github.io/xue-website",
+  "googleSiteVerification": "",
+  "name": "粹學文理",
+  "nameEn": "Erudition Essence Institute",
+  "social": {
+    "line": "https://lin.ee/az2QrWo",
+    "lineId": "@613wvhnz",
+    "facebook": "https://www.facebook.com/profile.php?id=61571769794136",
+    "instagram": "https://www.instagram.com/erudition_md/"
+  },
+  "mingdao": {
+    "name": "明道校",
+    "fullName": "粹學文理 台中明道校",
+    "region": "台中市",
+    "district": "烏日區",
+    "postalCode": "414",
+    "street": "中山路一段525號",
+    "phone": "04-2337-2345",
+    "phoneIntl": "+886-4-2337-2345",
+    "lat": 24.1064607,
+    "lng": 120.6347178,
+    "map": "https://maps.app.goo.gl/P96bJsp6P483UZob8",
+    "hours": [
+      { "label": "週一至週五", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "open": "15:00", "close": "22:00" },
+      { "label": "週六", "days": ["Saturday"], "open": "09:30", "close": "17:00" },
+      { "label": "週日", "days": [], "open": "", "close": "" }
+    ]
+  },
+  "juren": { "name": "居仁校", "address": "", "phone": "" },
+  "exams": [
+    { "name": "學測", "full": "116 學年度學科能力測驗", "start": "2027-01-22", "end": "2027-01-24", "label": "1 月 22 日（五）至 24 日（日）" },
+    { "name": "國中會考", "full": "116 年國中教育會考", "start": "2027-05-15", "end": "2027-05-16", "label": "5 月 15 日（六）、16 日（日）" },
+    { "name": "分科測驗", "full": "116 學年度分科測驗", "start": "2027-07-10", "end": "2027-07-11", "label": "7 月 10 日（六）、11 日（日）" }
+  ],
+  "sampleArticles": [
+    "116-junior2-physics-chem-new-class", "sunday-mock-exam-camp", "private-junior-high-exam-guide",
+    "effective-study-schedule", "chemistry-evening-class", "physics-chem-experiment-mistakes",
+    "english-long-reading-tips", "private-school-interview-tips", "private-school-admission-timeline"
+  ]
+}

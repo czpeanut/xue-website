@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>編輯文章｜粹學文理後台</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/admin.css">
 </head>
 <body>
@@ -36,13 +37,14 @@
       <input id="f-date" type="date" required>
     </div>
     <div class="field">
-      <label for="f-excerpt">摘要（顯示在列表頁）</label>
+      <label for="f-excerpt">摘要（顯示在列表與 Google 搜尋結果）</label>
       <input id="f-excerpt">
+      <div class="hint"><span id="excerpt-count">0</span> 字。建議 50–80 字，寫出文章能解決什麼問題。</div>
     </div>
     <div class="field">
       <label for="f-content">內文（支援 Markdown：空行分段、# 標題、**粗體**、[連結文字](網址)）</label>
       <textarea id="f-content"></textarea>
-      <div class="hint">儲存後會自動轉換成網頁排版，可以直接用一般段落方式書寫。</div>
+      <div class="hint">用 ## 加小標題會更好讀。內文少於 300 字的文章不會提供給 Google 收錄。</div>
     </div>
     <div class="field field-inline">
       <input id="f-published" type="checkbox">
