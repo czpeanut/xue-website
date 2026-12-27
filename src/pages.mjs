@@ -21,7 +21,7 @@ export const home = ({ site, courses, posts }) => {
   </div>
   <div class="see">${cover(root, 'reception', '粹學文理明道校大廳，酒紅色牆面、書牆與接待櫃檯', { eager: true, sizes: '(max-width: 860px) 100vw, 58vw' })}</div>
 </section>
-<section class="facts"><dl class="wrap">${[b, site.juren].map((x) => `<div><dt>${x.name}</dt><dd><a href="${root}branches/${x.slug}/">${address(x)}</a><br><a href="tel:${x.phoneIntl}">${x.phone}</a></dd></div>`).join('')}<div><dt>明道校營業時間</dt><dd>${hoursText(b).slice(0, 2).join('<br>')}</dd></div></dl></section>
+<section class="facts"><dl class="wrap">${[b, site.juren].map((x) => `<div><dt>${x.name}</dt><dd><a href="${root}branches/${x.slug}/">${address(x)}</a><br><a href="tel:${x.phoneIntl}">${x.phone}</a></dd></div>`).join('')}<div><dt>兩校營業時間</dt><dd>${hoursText(b).slice(0, 2).join('<br>')}</dd></div></dl></section>
 <section class="wrap block">
   <h2>從孩子現在的階段開始看</h2>
   <ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul>
@@ -45,7 +45,7 @@ export const home = ({ site, courses, posts }) => {
   ${faqList([
     ['粹學文理在哪裡？', `<a href="${root}branches/mingdao/">明道校</a>在${address(b)}，和明道中學同一條路，學生放學後可以走路過來。<a href="${root}branches/juren/">居仁校</a>在${address(site.juren)}，和居仁國中同在自由路上。`],
     ['有哪些年級的課程？', `目前有${courses.map((c) => `<a href="${root}courses/${c.slug}/">${c.name}</a>`).join('、')}，涵蓋國小到高三。`],
-    ['週末有開門嗎？', '明道校週六 09:30–17:00 開門，週日公休；平日是下午 3 點到晚上 10 點。居仁校的時間請先來電 04-2222-2277 確認。'],
+    ['週末有開門嗎？', '兩個校區時間相同：週六 09:30–17:00，週日公休；平日是下午 3 點到晚上 10 點。'],
     ['第一次詢問要準備什麼？', '孩子的學校、年級、想加強的科目就夠了。方便的話，帶最近一次段考的考卷，談起來會更具體。'],
   ])}
 </section>
@@ -127,10 +127,10 @@ export const juren = ({ site, courses }) => {
   return {
     path: 'branches/juren/', campus: 'juren', h1: '粹學文理居仁校', crumb: '居仁校', crumbs: [['分校據點', 'branches/']],
     title: '粹學文理居仁校｜台中中區補習班・自由路二段',
-    desc: `粹學文理居仁校在${address(b)}，和居仁國中同在自由路上。國小、國中、高中課程與開班時間，歡迎來電 ${b.phone} 詢問。`,
+    desc: `粹學文理居仁校在${address(b)}，和居仁國中同在自由路上。平日 15:00–22:00、週六 09:30–17:00。國小、國中、高中課程歡迎來電 ${b.phone} 詢問。`,
     body: (root) => `
 <div class="wrap lead"><h1>粹學文理居仁校</h1><p>在台中市中區自由路二段，和居仁國中同一條路：居仁國中在自由路一段，居仁校在自由路二段。</p></div>
-<section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>地址與電話</h2><address>${b.postalCode} ${address(b)}<br><a href="tel:${b.phoneIntl}">${b.phone}</a></address>${hoursTable(b)}<p class="btns"><a class="btn" href="${esc(b.map)}" target="_blank" rel="noopener">在 Google 地圖開啟</a><a class="btn ghost" href="tel:${b.phoneIntl}">打電話</a></p></div></section>
+<section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>地址與時間</h2><address>${b.postalCode} ${address(b)}<br><a href="tel:${b.phoneIntl}">${b.phone}</a></address>${hoursTable(b)}<p class="btns"><a class="btn" href="${esc(b.map)}" target="_blank" rel="noopener">在 Google 地圖開啟</a><a class="btn ghost" href="tel:${b.phoneIntl}">打電話</a></p></div></section>
 <section class="wrap block two"><h2>怎麼來</h2><div class="prose"><p>導航請輸入「粹學文理 台中居仁校」。位置在自由路二段，靠近民族路口，教室在 2 樓之 1。第一次來找不到入口的話，直接打 <a href="tel:${b.phoneIntl}">${b.phone}</a>。</p></div></section>
 <section class="wrap block two"><div><h2>粹學的課程</h2><p>各校區開的班不同，居仁校目前的開班狀況請先來電確認。</p></div><ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul></section>`,
   };

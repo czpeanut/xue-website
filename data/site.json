@@ -42,7 +42,11 @@
     "lat": 24.13869,
     "lng": 120.68094,
     "map": "https://www.google.com/maps/search/?api=1&query=%E7%B2%B9%E5%AD%B8%E6%96%87%E7%90%86-%E5%8F%B0%E4%B8%AD%E5%B1%85%E4%BB%81%E6%A0%A1",
-    "hours": []
+    "hours": [
+      { "label": "週一至週五", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "open": "15:00", "close": "22:00" },
+      { "label": "週六", "days": ["Saturday"], "open": "09:30", "close": "17:00" },
+      { "label": "週日", "days": [], "open": "", "close": "" }
+    ]
   },
   "exams": [
     { "name": "學測", "full": "116 學年度學科能力測驗", "start": "2027-01-22", "end": "2027-01-24", "label": "1 月 22 日（五）至 24 日（日）" },
