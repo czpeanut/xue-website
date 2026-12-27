@@ -109,6 +109,7 @@ for (const [from, to] of Object.entries({
   'about.html': 'about/', 'courses.html': 'courses/', 'branches.html': 'branches/', 'news.html': 'news/',
   'teachers.html': teachers.length ? 'teachers/' : 'about/',
   'courses/gifted/index.html': 'courses/private-school-prep/',
+  'courses/private-junior-high/index.html': 'courses/private-school-prep/',
 })) {
   const rel = '../'.repeat(from.split('/').length - 1) + to;
   fs.mkdirSync(path.dirname(`${OUT}/${from}`), { recursive: true });

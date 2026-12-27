@@ -11,12 +11,12 @@ export const home = ({ site, courses, posts }) => {
   const b = site.mingdao;
   return {
     path: '', title: '台中烏日國中、高中補習班｜粹學文理 明道校',
-    desc: `粹學文理是台中烏日的國高中補習班，就在明道中學旁。升私中課程、私中入學特訓、明道國中專班、明道高中專班、學測與分科測驗，小班教學。電話 ${b.phone}。`,
+    desc: `粹學文理是台中烏日的國高中補習班，就在明道中學旁。國小全面強化、私中入學特訓、明道國中專班、明道高中專班、學測與分科測驗，小班教學。電話 ${b.phone}。`,
     body: (root) => `
 <section class="hero">
   <div class="say">
     <h1><span class="ln"><span>明道中學旁的</span></span><span class="ln"><span>國高中補習班</span></span></h1>
-    <p>粹學文理在台中烏日，從升私中、明道國中、明道高中，一路陪孩子準備到學測和分科測驗。小班上課，依孩子的狀況調整讀書方法。</p>
+    <p>粹學文理在台中烏日，從國小全面強化、私中入學、明道國中、明道高中，一路陪孩子準備到學測和分科測驗。小班上課，依孩子的狀況調整讀書方法。</p>
     <p class="btns"><a class="btn light" href="${root}contact/">詢問課程</a><a class="btn line" href="${root}courses/">看所有課程</a></p>
   </div>
   <div class="see">${cover(root, 'reception', '粹學文理明道校大廳，酒紅色牆面、書牆與接待櫃檯', { eager: true, sizes: '(max-width: 860px) 100vw, 58vw' })}</div>
@@ -54,10 +54,10 @@ ${cta(root, site, '先聊聊孩子現在的狀況', '告訴我們學校、年級
 };
 
 export const courseIndex = ({ site, courses }) => ({
-  path: 'courses/', h1: '課程介紹', crumbs: [], title: '國中、高中補習課程｜升私中・明道專班・學測｜粹學文理',
-  desc: '粹學文理課程一覽：升私中課程、私中入學特訓、明道國中專班、明道高中專班、高中升大學（學測、分科測驗）。台中烏日明道中學旁，小班教學。',
+  path: 'courses/', h1: '課程介紹', crumbs: [], title: '國小、國中、高中補習課程｜明道專班・學測｜粹學文理',
+  desc: '粹學文理課程一覽：國小全面強化、私中入學特訓、明道國中專班、明道高中專班、高中升大學（學測、分科測驗）。台中烏日明道中學旁，小班教學。',
   body: (root) => `
-<div class="wrap lead"><h1>課程介紹</h1><p>從國小升私中到高三考大學，依孩子的年級和目標選課。不確定該上哪一班，直接問我們就好。</p></div>
+<div class="wrap lead"><h1>課程介紹</h1><p>從國小打基礎到高三考大學，依孩子的年級和目標選課。不確定該上哪一班，直接問我們就好。</p></div>
 <section class="wrap block tight"><ul class="path long">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.lead}<em>適合：${c.who}</em></span></a></li>`).join('')}</ul></section>
 ${cta(root, site, '不確定該選哪一班？', '帶孩子最近一次的考卷來，我們從失分的地方開始談。')}`,
 });
@@ -81,7 +81,7 @@ export const about = ({ site }) => ({
   path: 'about/', h1: '關於粹學文理', crumbs: [], title: '關於粹學文理｜台中烏日補習班的教室與教學方式',
   desc: '粹學文理（Erudition Essence Institute）是台中的國高中文理補習班，明道校位於烏日明道中學旁。看看實際的教室、大廳照片，了解小班教學的做法。',
   body: (root) => `
-<div class="wrap lead"><h1>關於粹學文理</h1><p>粹學文理是台中的國高中補習班，明道校就在烏日的明道中學旁。我們陪學生走過升私中、國中段考、高中，到考上大學的每一段。</p></div>
+<div class="wrap lead"><h1>關於粹學文理</h1><p>粹學文理是台中的國高中補習班，明道校就在烏日的明道中學旁。我們陪學生從國小打穩能力，走過國中段考、高中，到考上大學的每一段。</p></div>
 <div class="wide">${cover(root, 'lobby', '粹學文理明道校接待大廳', { eager: true })}</div>
 <section class="wrap block two"><h2>我們怎麼教</h2><div class="prose">
 <h3>小班，老師看得到每個人</h3><p>班級小，老師才看得到誰聽懂了、誰只是跟著點頭，也才有時間回頭把沒懂的地方講清楚。</p>
@@ -112,7 +112,7 @@ export const mingdao = ({ site, courses }) => {
   return {
     path: 'branches/mingdao/', h1: '粹學文理明道校', crumb: '明道校', crumbs: [['分校據點', 'branches/']],
     title: '粹學文理明道校｜明道中學旁補習班・台中烏日中山路',
-    desc: `粹學文理明道校在${address(b)}，明道中學旁。平日 15:00–22:00、週六 09:30–17:00。電話 ${b.phone}，提供升私中、國中、高中課程。`,
+    desc: `粹學文理明道校在${address(b)}，明道中學旁。平日 15:00–22:00、週六 09:30–17:00。電話 ${b.phone}，提供國小、國中、高中課程。`,
     body: (root) => `
 <div class="wrap lead"><h1>粹學文理明道校</h1><p>在明道中學旁，同樣位於烏日區中山路一段，明道國中、明道高中的學生放學後走路就能到。</p></div>
 <section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>地址與時間</h2><address>${b.postalCode} ${address(b)}<br><a href="tel:${b.phoneIntl}">${b.phone}</a></address>${hoursTable(b)}<p class="btns"><a class="btn" href="${b.map}" target="_blank" rel="noopener">在 Google 地圖開啟</a><a class="btn ghost" href="${root}contact/">線上詢問</a></p></div></section>
