@@ -34,6 +34,7 @@ a:hover{text-decoration-thickness:2px}
 .btn.light{background:#fff;border-color:#fff;color:var(--wall)}.btn.light:hover{background:var(--stone);border-color:var(--stone)}
 .btn.line{background:none;border-color:#ffffff8c}.btn.line:hover{background:#ffffff1f;border-color:#fff}
 
+.ln{display:block;overflow:clip;overflow-clip-margin:.1em}.ln>span{display:block}
 .hero{display:grid;grid-template-columns:42fr 58fr;background:var(--wall);color:#fff;min-height:min(640px,calc(100vh - 72px))}
 .say{display:flex;flex-direction:column;justify-content:center;gap:26px;padding:56px 48px 56px max(20px,calc((100vw - 1200px)/2))}
 .say p:not(.btns){max-width:27em}
@@ -46,13 +47,15 @@ a:hover{text-decoration-thickness:2px}
 .path{border-top:2px solid var(--ink)}h2+.path{margin-top:32px}
 .path a{display:grid;grid-template-columns:7.2em 1fr 24px;align-items:center;gap:20px;padding:22px 8px 22px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;transition:background .15s,padding .15s}
 .path a::after{content:"";width:11px;height:11px;border:solid var(--wall);border-width:3px 3px 0 0;transform:rotate(45deg)}
-.path a:hover{background:var(--stone);padding-left:16px}
+.path a:hover{background-color:var(--stone);padding-left:16px}
 .path b{font:900 clamp(24px,2.6vw,32px)/1.2 var(--head);color:var(--wall)}
 .path span{color:var(--soft)}.path strong{display:block;font-size:20px;color:var(--ink)}
 .path em{display:block;font-style:normal;font-size:15px}
 .two{display:grid;grid-template-columns:1fr 2fr;gap:32px 64px}.two .path{margin-top:0}.two h2+p{margin-top:12px}
 
 .board{background:var(--board);color:#f3f5ee;border-bottom:14px solid var(--wood);padding-block:clamp(48px,6vw,80px) clamp(40px,5vw,64px)}
+.chalk{display:block;width:min(300px,70%);margin-top:8px;overflow:visible}.chalk path,.ring path{fill:none;stroke:#f3f5ee;stroke-linecap:round}.chalk path{stroke-width:3.5;opacity:.75}
+.board .left{position:relative;width:fit-content}.ring{position:absolute;left:-15%;top:3%;width:134%;height:102%;overflow:visible;pointer-events:none}.ring path{stroke:#f0c67c;stroke-width:2.200}
 .board ol{display:grid;grid-template-columns:repeat(3,1fr);margin:32px 0 28px}
 .board li{padding:4px 28px;border-left:2px dashed #ffffff4d}.board li:first-child{padding-left:0;border:0}
 .board .left{font:900 clamp(48px,6.4vw,84px)/1.15 var(--head);font-variant-numeric:tabular-nums}.board .left small{font-size:.32em;margin-left:.25em}
@@ -140,4 +143,88 @@ footer h2{font-size:17px;color:#fff;margin-bottom:10px}footer a{color:inherit}fo
 .board ol{grid-template-columns:1fr;gap:20px}.board li,.board li:first-child{display:grid;grid-template-columns:1fr auto;align-items:end;padding:0 0 16px;border:0;border-bottom:2px dashed #ffffff4d}.board li p:last-child{grid-column:1/-1}.board .left{line-height:1}
 .posts a{grid-template-columns:1fr}.ex{grid-column:1}.posts .meta time{display:inline-block;margin-left:12px}
 .shots,.reach{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.lead p:not(.meta){font-size:17px}.prose th,.prose td{padding:10px;font-size:15px;min-width:5.6em}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* 動畫：只在使用者沒有要求減少動態時啟用。內容預設就是可見的，
+   .wait 由 site.js 加在「還沒捲到」的元素上，沒有 JS 也不會有東西消失。 */
+@media (prefers-reduced-motion:no-preference){
+:root{--out:cubic-bezier(.2,.8,.2,1)}
+
+/* 換頁：頁首固定，內容淡入上移 */
+@view-transition{navigation:auto}
+.top{view-transition-name:top}
+::view-transition-old(root){animation:.18s ease-in both fade reverse}
+::view-transition-new(root){animation:.42s var(--out) both rise}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+
+/* logo：書頁從書脊翻開 */
+.mark path{transform-origin:60px 56px}
+.top .mark path{animation:open .9s var(--out) both}
+.mark path:nth-child(2){animation-delay:.09s!important}.mark path:nth-child(3){animation-delay:.18s!important}
+@keyframes open{from{transform:rotate(58deg)}}
+@keyframes flip{0%,to{transform:none}45%{transform:rotate(26deg)}}
+.brand:hover .mark path{animation:flip .7s ease-in-out}
+
+/* 首頁主視覺：標題逐行升起，照片沿圓角拉開 */
+.ln>span{animation:line .9s var(--out) both}.ln+.ln>span{animation-delay:.12s}
+@keyframes line{from{transform:translateY(112%)}}
+.say p{animation:rise .8s .35s var(--out) both}.say .btns{animation-delay:.48s}
+.see{animation:reveal 1.2s var(--out) both}
+.see img{animation:settle 2.2s var(--out) both}
+@keyframes reveal{from{clip-path:inset(0 0 0 42% round var(--r) 0 0 0)}to{clip-path:inset(0 0 0 0 round var(--r) 0 0 0)}}
+@keyframes settle{from{transform:scale(1.14)}}
+
+/* 捲動進場 */
+.wait{opacity:0;transform:translateY(28px)}
+.path .wait{transform:translateX(-32px)}
+.go{transition:opacity .7s calc(var(--i,0)*80ms) var(--out),transform .8s calc(var(--i,0)*80ms) var(--out)}
+.shots figure,.space figure{overflow:clip}
+
+/* 課程列：酒紅色由左掃過 */
+.path a{background:linear-gradient(var(--wall),var(--wall)) 0/0 100% no-repeat;transition:background-size .45s var(--out),padding .45s var(--out)}
+.path a *{transition:color .25s}.path a::after{transition:transform .45s var(--out),border-color .25s}
+@media(hover:hover){.path a:hover{background-color:transparent;background-size:100% 100%;padding-left:20px}
+.path a:hover *{color:#fff}.path a:hover::after{border-color:#fff;transform:translateX(-10px) rotate(45deg)}}
+.path a:active{background-size:100% 100%}.path a:active *{color:#fff}
+.btn{transition:background .2s,border-color .2s,border-radius .35s var(--out)}.btn:hover{border-top-right-radius:28px}
+.posts strong{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .5s var(--out)}
+.posts strong{justify-self:start}.posts a:hover strong{text-decoration:none;background-size:100% 2px}
+.top nav a{background:linear-gradient(var(--wall),var(--wall)) 0 100%/0 3px no-repeat;border-color:transparent!important;transition:background-size .35s var(--out)}
+.top nav a:hover,.top nav a[aria-current]{background-size:100% 3px}
+
+/* 黑板：粉筆寫字、畫線、圈起最近的考試 */
+.board.wait{opacity:1;transform:none}
+.board.wait h2,.board.wait li>*,.board.wait div>p{clip-path:inset(-20% 100% -20% 0)}
+.board.go{transition:none}
+.board.go h2,.board.go li>*,.board.go div>p{transition:clip-path .8s cubic-bezier(.4,.1,.4,1)}
+.board.go li>*{transition-delay:.45s}.board.go li:nth-child(2)>*{transition-delay:.75s}.board.go li:nth-child(3)>*{transition-delay:1.05s}.board.go div>p{transition-delay:1.5s}
+.board .left{clip-path:none!important}
+.board.wait .left{opacity:0}.board.go .left{transition:opacity .4s!important;transition-delay:inherit}
+.chalk path,.ring path{stroke-dasharray:1 1.200}
+.board.wait :is(.chalk,.ring) path{stroke-dashoffset:1.100}
+.board.go .chalk path{transition:stroke-dashoffset .7s .6s ease-in-out}
+.board.go .ring path{transition:stroke-dashoffset .9s 2s cubic-bezier(.5,0,.3,1)}
+
+/* 常見問題平滑展開 */
+@supports (interpolate-size:allow-keywords){
+:root{interpolate-size:allow-keywords}
+details::details-content{height:0;overflow:clip;transition:height .35s var(--out),content-visibility .35s allow-discrete}
+details[open]::details-content{height:auto}}
+summary::after{transition:transform .35s var(--out)}
+
+/* 隨捲動變化：照片視差、CTA 圓角展開、文章閱讀進度 */
+@supports (animation-timeline:view()){
+.space img,.shots img,.wide img{animation:drift linear both;animation-timeline:view()}
+.wide{overflow:clip}
+@keyframes drift{from{transform:scale(1.16) translateY(-5%)}to{transform:scale(1.16) translateY(5%)}}
+.cta{animation:curve linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+@keyframes curve{from{border-top-right-radius:0}}
+body:has(.post) .top::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--wall);transform-origin:0;animation:read linear both;animation-timeline:scroll(root)}
+@keyframes read{from{transform:scaleX(0)}}}
+}
+@media(max-width:860px) and (prefers-reduced-motion:no-preference){
+.see{animation-name:reveal-m}@keyframes reveal-m{from{clip-path:inset(38% 0 0 0 round var(--r) 0 0 0)}to{clip-path:inset(0 0 0 0 round var(--r) 0 0 0)}}
+.top nav.open{animation:drop .35s var(--out)}@keyframes drop{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+.top nav.open a{animation:rise .45s var(--out) both}.top nav a:nth-child(2){animation-delay:.05s}.top nav a:nth-child(3){animation-delay:.1s}.top nav a:nth-child(4){animation-delay:.15s}.top nav a:nth-child(n+5){animation-delay:.2s}}
+@media print{.wait,.wait *{opacity:1!important;transform:none!important;clip-path:none!important}}

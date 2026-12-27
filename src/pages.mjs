@@ -15,7 +15,7 @@ export const home = ({ site, courses, posts }) => {
     body: (root) => `
 <section class="hero">
   <div class="say">
-    <h1>明道中學旁的<br>國高中補習班</h1>
+    <h1><span class="ln"><span>明道中學旁的</span></span><span class="ln"><span>國高中補習班</span></span></h1>
     <p>粹學文理在台中烏日，從升私中、明道國中、明道高中，一路陪孩子準備到學測和分科測驗。小班上課，依孩子的狀況調整讀書方法。</p>
     <p class="btns"><a class="btn light" href="${root}contact/">詢問課程</a><a class="btn line" href="${root}courses/">看所有課程</a></p>
   </div>
@@ -27,7 +27,7 @@ export const home = ({ site, courses, posts }) => {
   <ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul>
 </section>
 <section class="board"><div class="wrap">
-  <h2>116 年升學考試倒數</h2>
+  <h2>116 年升學考試倒數</h2><svg class="chalk" viewBox="0 0 300 14" aria-hidden="true"><path pathLength="1" d="M3 8C52 3 96 11 148 6S248 4 297 9"/></svg>
   <ol>${site.exams.map((e) => `<li data-start="${e.start}" data-end="${e.end}"><h3>${e.name}</h3><p class="left"></p><p>${e.label}</p></li>`).join('')}</ol>
   <p><a href="${root}news/116-exam-dates/">各科考試時間表和成績公布日</a></p>
 </div></section>
