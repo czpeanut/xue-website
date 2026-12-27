@@ -8,7 +8,7 @@
     "preview": "npm run build && npx --yes serve -l 4000 _site"
   },
   "dependencies": {
-    "marked": "18.0.4",
-    "sanitize-html": "2.17.0"
+    "marked": "18.4.4",
+    "sanitize-html": "2.19.0"
   }
 }
