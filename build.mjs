@@ -20,6 +20,17 @@ const NOW = process.env.BUILD_NOW ? new Date(process.env.BUILD_NOW) : new Date()
 
 const plain = (html) => sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} }).replace(/\s+/g, ' ').trim();
 
+// 標準 Markdown 遇到「**重點。**中文」不會轉粗體，中文寫作很常見，所以自行處理
+marked.use({ extensions: [{
+  name: 'cjkStrong', level: 'inline',
+  start: (src) => src.indexOf('**'),
+  tokenizer(src) {
+    const m = /^\*\*(?![\s*])([^*\n]*[^\s*])\*\*(?!\*)/.exec(src);
+    return m ? { type: 'cjkStrong', raw: m[0], tokens: this.lexer.inlineTokens(m[1]) } : undefined;
+  },
+  renderer(t) { return `<strong>${this.parser.parseInline(t.tokens)}</strong>`; },
+}] });
+
 function renderMarkdown(md, breaks) {
   const html = sanitizeHtml(marked.parse(md || '', { breaks }), {
     allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img'],

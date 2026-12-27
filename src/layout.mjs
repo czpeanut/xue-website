@@ -84,7 +84,7 @@ ${p.body}
 <footer>
   <div class="wrap foot">
     <div><p class="brand">${mark()}<span>${site.name}</span></p><p>台中的國中、高中補習班，在烏日區和中區有兩個校區。</p></div>
-    <div><h2>明道校</h2><address><a href="${b.map}" target="_blank" rel="noopener">${address(b)}</a><br><a href="tel:${b.phoneIntl}">${b.phone}</a></address><p>${hoursText(b).join('<br>')}</p><h2 class="gap">居仁校</h2><address><a href="${esc(site.juren.map)}" target="_blank" rel="noopener">${address(site.juren)}</a><br><a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a></address></div>
+    <div><h2>明道校</h2><address><a href="${b.map}" target="_blank" rel="noopener">${address(b)}</a><br><a href="tel:${b.phoneIntl}">${b.phone}</a></address><p>${hoursText(b).join('<br>')}</p><h2 class="gap">居仁校</h2><address><a href="${esc(site.juren.map)}" target="_blank" rel="noopener">${address(site.juren)}</a><br><a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a></address><p>${hoursText(site.juren).join('<br>')}</p></div>
     <div><h2>課程</h2><ul>${courses.map((c) => `<li><a href="${root}courses/${c.slug}/">${c.name}</a></li>`).join('')}</ul></div>
     <div><h2>追蹤我們</h2><ul><li><a href="${site.social.line}" target="_blank" rel="noopener">LINE 官方帳號</a></li><li><a href="${site.social.facebook}" target="_blank" rel="noopener">Facebook</a></li><li><a href="${site.social.instagram}" target="_blank" rel="noopener">Instagram</a></li></ul></div>
   </div>

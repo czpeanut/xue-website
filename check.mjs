@@ -24,6 +24,7 @@ for (const f of files) {
     if (!f.startsWith('news/') && (len(desc) < 80 || len(desc) > 190)) bad(`描述長度 ${len(desc)}`);
     if (!html.includes('rel="canonical"')) bad('缺少 canonical');
   }
+  if (slug && /\*\*/.test(html.replace(/<(script|code|pre)\b[\s\S]*?<\/\1>/g, ''))) bad('內文有沒轉成粗體的 **');
   if ((html.match(/<h1[ >]/g) || []).length !== 1) bad('h1 數量不是 1');
   for (const [img] of html.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]*"/.test(img)) bad(`圖片缺少 alt：${img.slice(0, 80)}`);
   for (const [, json] of html.matchAll(/ld\+json">(.*?)<\/script>/g)) JSON.parse(json);
