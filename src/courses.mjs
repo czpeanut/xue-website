@@ -53,6 +53,7 @@ export const courses = [
       ['每間私中的準備方式都一樣嗎？', '不一樣。請先告訴我們目標學校，我們再一起對照當年度的招生簡章，看該準備哪些科目。'],
       ['升私中要從什麼時候開始準備？', '要看目標學校的評量日期和孩子目前的程度。請用電話或 LINE 告訴我們學校和年級，我們會說明目前的開班狀況。'],
     ],
+    guides: ['taichung-private-junior-high-116', 'private-junior-high-camp-tests', 'private-junior-high-documents', 'private-junior-high-timeline'],
     related: ['elementary', 'mingdao-junior'],
   },
   {
@@ -77,7 +78,7 @@ export const courses = [
       ['放學後可以直接走過來上課嗎？', '可以。明道校和明道中學同在烏日區中山路一段，平日下午 3 點開門。'],
       ['不是讀明道國中，可以來上課嗎？', '請直接打電話或用 LINE 詢問，告訴我們孩子的學校和年級，我們會說明目前適合的班別。'],
     ],
-    guides: ['junior-high-midterm-plan', '116-exam-dates'],
+    guides: ['zhongtou-exam-points', 'cap-score-guide', 'junior-high-midterm-plan', '116-exam-dates'],
     related: ['mingdao-senior', 'private-school-prep'],
   },
   {
@@ -102,7 +103,7 @@ export const courses = [
       ['高二才開始補，來得及嗎？', '來得及，但要先分清楚是哪些單元沒學好。帶近兩次段考的考卷來，我們從失分的地方開始談。'],
       ['已經在準備學測，要報哪一班？', '以學測、分科測驗為主要目標的同學，可以看「高中升大學」課程；不確定的話，直接問我們就好。'],
     ],
-    guides: ['math-a-or-math-b', '116-exam-dates'],
+    guides: ['math-a-or-math-b', 'gsat-standards', '116-exam-dates'],
     related: ['college-entrance', 'mingdao-junior'],
   },
   {
@@ -136,7 +137,7 @@ export const courses = [
       ['學測考完，還要不要準備分科測驗？', '要看學測成績和目標校系。學測在 2 月 25 日公布成績後，可以帶成績單來討論：走申請入學，還是把時間放在 7 月的分科測驗。'],
       ['可以只補某幾科嗎？', '請來電或用 LINE 告訴我們需要加強的科目，我們會說明目前的開班狀況。'],
     ],
-    guides: ['116-exam-dates', 'math-a-or-math-b'],
+    guides: ['116-after-gsat', 'gsat-standards', '116-exam-dates', 'math-a-or-math-b'],
     related: ['mingdao-senior', 'mingdao-junior'],
   },
 ];

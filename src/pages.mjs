@@ -2,7 +2,7 @@ import { esc, cover, address, hoursText } from './layout.mjs';
 
 const fmt = (d) => d.replace(/-/g, '.');
 const faqList = (faq) => `<div class="faq">${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
-const postItem = (root) => (p) => `<li data-cat="${p.guide ? 'guide' : p.cat}" data-slug="${esc(p.slug)}"><a href="${root}news/${encodeURIComponent(p.slug)}/"><span class="meta">${esc(p.category)}<time datetime="${p.date}">${fmt(p.date)}</time></span><strong>${esc(p.title)}</strong><span class="ex">${esc(p.desc)}</span></a></li>`;
+const postItem = (root) => (p) => `<li data-cat="${p.cat || 'guide'}"${p.guide ? ' data-guide' : ''} data-slug="${esc(p.slug)}"><a href="${root}news/${encodeURIComponent(p.slug)}/"><span class="meta">${esc(p.category)}<time datetime="${p.date}">${fmt(p.date)}</time></span><strong>${esc(p.title)}</strong><span class="ex">${esc(p.desc)}</span></a></li>`;
 const cta = (root, site, h, t) => `<section class="cta"><div class="wrap"><div><h2>${h}</h2><p>${t}</p></div><p class="btns"><a class="btn light" href="${root}contact/">線上詢問</a><a class="btn line" href="tel:${site.mingdao.phoneIntl}">明道校 ${site.mingdao.phone}</a><a class="btn line" href="tel:${site.juren.phoneIntl}">居仁校 ${site.juren.phone}</a></p></div></section>`;
 const hoursTable = (b) => (!b.hours.length ? `<p>營業時間請先來電確認。</p>` : `<table class="hours"><tbody>${b.hours.map((h) => `<tr><th scope="row">${h.label}</th><td>${h.open ? `${h.open}–${h.close}` : '公休'}</td></tr>`).join('')}</tbody></table>`);
 const mapFrame = (b) => `<iframe class="map" title="${b.fullName} Google 地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(b.mapQuery || `粹學文理 ${address(b)}`)}&amp;hl=zh-TW&amp;z=16&amp;output=embed"></iframe>`;
@@ -62,6 +62,7 @@ export const courseIndex = ({ site, courses }) => ({
 ${cta(root, site, '不確定該選哪一班？', '帶孩子最近一次的考卷來，我們從失分的地方開始談。')}`,
 });
 
+const guidesOf = (c, guides) => (c.guides || []).map((s) => guides.find((g) => g.slug === s)).filter(Boolean);
 export const course = (c, { site, courses, guides }) => ({
   path: `courses/${c.slug}/`, h1: c.h1, crumb: c.name, crumbs: [['課程介紹', 'courses/']], title: c.title, desc: c.desc,
   ld: (url) => [{ '@type': 'Course', name: c.name, description: c.desc, url, inLanguage: 'zh-Hant-TW', provider: { '@id': `${site.url}/#mingdao` }, audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: c.who } }],
@@ -71,7 +72,7 @@ export const course = (c, { site, courses, guides }) => ({
 <article class="prose">
 ${c.sections.map((s) => `<section><h2>${s.h}</h2>${s.list ? `<ul>${s.list.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}${s.items ? s.items.map(([h, t]) => `<h3>${h}</h3><p>${t}</p>`).join('') : ''}${s.table ? `<div class="scroll"><table><thead><tr>${s.table.head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(([h, ...r]) => `<tr><th scope="row">${h}</th>${r.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</section>`).join('\n')}
 <section><h2>常見問題</h2>${faqList(c.faq)}</section>
-${c.guides ? `<section><h2>延伸閱讀</h2><ul>${c.guides.map((s) => guides.find((g) => g.slug === s)).map((g) => `<li><a href="${root}news/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul></section>` : ''}
+${guidesOf(c, guides).length ? `<section><h2>延伸閱讀</h2><ul>${guidesOf(c, guides).map((g) => `<li><a href="${root}news/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul></section>` : ''}
 </article>
 <aside class="side"><h2>上課地點</h2><p><a href="${root}branches/mingdao/">明道校</a><br>${address(site.mingdao)}</p>${hoursTable(site.mingdao)}<p>居仁校的開班狀況，請洽 <a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a>。</p><p class="btns"><a class="btn" href="${root}contact/?course=${c.slug}">詢問這門課</a><a class="btn ghost" href="tel:${site.mingdao.phoneIntl}">${site.mingdao.phone}</a></p><h2>其他課程</h2><ul>${c.related.map((s) => courses.find((x) => x.slug === s)).map((x) => `<li><a href="${root}courses/${x.slug}/">${x.name}</a></li>`).join('')}</ul></aside>
 </div>`,
@@ -137,10 +138,10 @@ export const juren = ({ site, courses }) => {
 };
 
 export const newsIndex = ({ posts, site }) => ({
-  path: 'news/', h1: '升學情報', crumbs: [], title: '升學情報｜學測、會考日期與讀書方法｜粹學文理',
-  desc: '學測、會考、分科測驗日期，數學 A、B 選課建議，國中段考複習計畫，以及粹學文理的最新消息。',
+  path: 'news/', h1: '升學情報', crumbs: [], title: '升學情報｜台中升私中、會考、學測｜粹學文理',
+  desc: '台中升私中的時程與備審準備、學測與會考日期、數學 A、B 選課建議、國中段考複習計畫，以及粹學文理的最新消息。',
   body: (root) => `
-<div class="wrap lead"><h1>升學情報</h1><p>考試日程、選課建議、讀書方法，還有粹學的最新消息。</p></div>
+<div class="wrap lead"><h1>升學情報</h1><p>升私中、會考、學測的日程與準備方法，還有粹學的最新消息。</p></div>
 <section class="wrap block tight"><div class="tabs" role="group" aria-label="文章分類">${[['', '全部'], ['guide', '升學指南'], ['news', '最新消息'], ['private', '私中升學'], ['study', '學習園地']].map(([k, t], i) => `<button type="button" data-cat="${k}" aria-pressed="${!i}">${t}</button>`).join('')}</div>
 <ul class="posts" id="posts" data-samples="${site.sampleArticles.join(' ')}">${posts.map(postItem(root)).join('')}</ul><p id="none" hidden>這個分類還沒有文章。</p></section>`,
   scripts: (root) => `<script src="${root}js/supabase-config.js" defer></script>\n<script src="${root}assets/news.js" defer></script>\n`,

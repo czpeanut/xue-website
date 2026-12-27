@@ -10,7 +10,7 @@
 | 地址、電話、營業時間、社群連結、考試日期 | `data/site.json` |
 | 老師 | `data/teachers.json`，填入後「師資」頁和選單自動出現 |
 | 課程頁文字 | `src/courses.mjs` |
-| 升學指南 | `src/guides/*.md` |
+| 升學指南 | `src/guides/*.md`（`date` 和 `time` 填未來的台灣時間，就會排定發文） |
 | 首頁、關於、分校、聯絡頁 | `src/pages.mjs` |
 | 最新消息、私中專欄、學習園地 | 後台，不用改程式 |
 

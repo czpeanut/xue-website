@@ -15,6 +15,8 @@ const teachers = JSON.parse(read('data/teachers.json'));
 
 const CATEGORY = { news: '最新消息', private: '私中升學專欄', study: '學習園地' };
 const MIN_INDEXABLE_CHARS = 300;
+// 指南可以排定發文時間（date + time，台灣時間），時間到了之後的下一次產生才會出現。BUILD_NOW 供測試用
+const NOW = process.env.BUILD_NOW ? new Date(process.env.BUILD_NOW) : new Date();
 
 const plain = (html) => sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} }).replace(/\s+/g, ' ').trim();
 
@@ -38,6 +40,11 @@ function loadGuides() {
     const [, head, body] = read(path.join('src/guides', f)).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     const meta = Object.fromEntries(head.split('\n').map((l) => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()]));
     return { ...meta, slug: f.replace(/\.md$/, ''), html: renderMarkdown(body, false), updated: meta.updated || meta.date, guide: true, index: true };
+  }).filter((g) => {
+    const at = new Date(`${g.date}T${g.time || '00:00'}:00+08:00`);
+    if (Number.isNaN(at.getTime())) throw new Error(`${g.slug} 的 date 或 time 格式不正確`);
+    if (at > NOW) console.log(`排定中：${g.date} ${g.time || '00:00'} ${g.title}`);
+    return at <= NOW;
   });
 }
 

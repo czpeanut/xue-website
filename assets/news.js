@@ -26,7 +26,7 @@
       rows = rows.filter((r) => !(samples.has(r.slug) && r.created_at === r.updated_at));
       const live = new Set(rows.map((r) => r.slug));
       const have = new Map([...list.children].map((li) => [li.dataset.slug, li]));
-      have.forEach((li, slug) => { if (li.dataset.cat !== 'guide' && !live.has(slug)) li.remove(); });
+      have.forEach((li, slug) => { if (!('guide' in li.dataset) && !live.has(slug)) li.remove(); });
       for (const r of rows) {
         if (have.has(r.slug)) continue;
         const li = document.createElement('li');
