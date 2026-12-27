@@ -8,7 +8,7 @@
 | 想改什麼 | 檔案 |
 | --- | --- |
 | 地址、電話、營業時間、社群連結、考試日期 | `data/site.json` |
-| 居仁校地址電話 | `data/site.json` 的 `juren`，填好後分校頁自動顯示 |
+| 居仁校營業時間 | `data/site.json` 的 `juren.hours`，格式比照 `mingdao.hours` |
 | 老師 | `data/teachers.json`，填入後「師資」頁和選單自動出現 |
 | 課程頁文字 | `src/courses.mjs` |
 | 升學指南 | `src/guides/*.md` |

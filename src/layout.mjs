@@ -13,17 +13,16 @@ export const mark = (cls = 'mark') => `<svg class="${cls}" viewBox="0 0 120 60" 
 export const address = (b) => `${b.region}${b.district}${b.street}`;
 export const hoursText = (b) => b.hours.map((h) => `${h.label} ${h.open ? `${h.open}–${h.close}` : '公休'}`);
 
-function businessLd(site) {
-  const b = site.mingdao;
+function businessLd(site, b, description) {
   return {
-    '@type': ['EducationalOrganization', 'LocalBusiness'], '@id': `${site.url}/#mingdao`,
-    name: b.fullName, alternateName: [site.name, site.nameEn], url: `${site.url}/branches/mingdao/`,
-    description: '台中烏日的國中、高中補習班，位於明道中學旁。',
+    '@type': ['EducationalOrganization', 'LocalBusiness'], '@id': `${site.url}/#${b.slug}`,
+    name: b.fullName, alternateName: [site.name, site.nameEn], url: `${site.url}/branches/${b.slug}/`,
+    description,
     logo: `${site.url}/assets/favicon.svg`, image: `${site.url}/assets/img/og.jpg`, telephone: b.phoneIntl,
     address: { '@type': 'PostalAddress', addressCountry: 'TW', addressRegion: b.region, addressLocality: b.district, postalCode: b.postalCode, streetAddress: b.street },
     geo: { '@type': 'GeoCoordinates', latitude: b.lat, longitude: b.lng }, hasMap: b.map,
-    openingHoursSpecification: b.hours.filter((h) => h.open).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.open, closes: h.close })),
-    areaServed: ['台中市烏日區', '台中市'],
+    ...(b.hours.length && { openingHoursSpecification: b.hours.filter((h) => h.open).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.open, closes: h.close })) }),
+    areaServed: [`${b.region}${b.district}`, b.region],
     sameAs: [site.social.facebook, site.social.instagram],
   };
 }
@@ -35,10 +34,12 @@ function breadcrumbLd(crumbs, site) {
 export function layout(p, { site, courses, teachers }) {
   const { root, canonical } = p;
   const b = site.mingdao;
+  const here = site[p.campus || 'mingdao'];
   const crumbs = p.crumbs && [['首頁', ''], ...p.crumbs, [p.crumb || p.h1, p.path]];
   const graph = [
     { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: site.name, alternateName: '粹學文理補習班', inLanguage: 'zh-Hant-TW' },
-    businessLd(site), ...(crumbs ? [breadcrumbLd(crumbs, site)] : []), ...(p.ld ? p.ld(canonical) : []),
+    businessLd(site, b, '台中烏日的國中、高中補習班，位於明道中學旁。'),
+    businessLd(site, site.juren, '台中中區的國中、高中補習班，位於自由路二段。'), ...(crumbs ? [breadcrumbLd(crumbs, site)] : []), ...(p.ld ? p.ld(canonical) : []),
   ];
   const nav = [['courses/', '課程'], ...(teachers.length ? [['teachers/', '師資']] : []), ['news/', '升學情報'], ['about/', '關於粹學'], ['branches/', '分校據點'], ['contact/', '聯絡我們']];
   const current = (href) => (p.path === href ? ' aria-current="page"' : p.path.startsWith(href) ? ' aria-current="true"' : '');
@@ -74,7 +75,7 @@ ${site.googleSiteVerification ? `<meta name="google-site-verification" content="
   <a class="brand" href="${root}">${mark()}<span>${site.name}</span></a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">選單</button>
   <nav id="nav" aria-label="主選單">${nav.map(([h, t]) => `<a href="${root}${h}"${current(h)}>${t}</a>`).join('')}</nav>
-  <a class="tel" href="tel:${b.phoneIntl}">${b.phone}</a>
+  <a class="tel" href="tel:${here.phoneIntl}"><small>${here.name}</small>${here.phone}</a>
 </header>
 <main id="main">
 ${crumbs ? `<nav class="crumbs wrap" aria-label="目前位置">${crumbs.slice(0, -1).map(([t, h]) => `<a href="${root}${h}">${esc(t)}</a>`).join('')}<span aria-current="page">${esc(crumbs.at(-1)[0])}</span></nav>` : ''}
@@ -82,14 +83,14 @@ ${p.body}
 </main>
 <footer>
   <div class="wrap foot">
-    <div><p class="brand">${mark()}<span>${site.name}</span></p><p>台中烏日的國中、高中補習班，在明道中學旁。</p></div>
-    <div><h2>明道校</h2><address><a href="${b.map}" target="_blank" rel="noopener">${address(b)}</a><br><a href="tel:${b.phoneIntl}">${b.phone}</a></address><p>${hoursText(b).join('<br>')}</p></div>
+    <div><p class="brand">${mark()}<span>${site.name}</span></p><p>台中的國中、高中補習班，在烏日區和中區有兩個校區。</p></div>
+    <div><h2>明道校</h2><address><a href="${b.map}" target="_blank" rel="noopener">${address(b)}</a><br><a href="tel:${b.phoneIntl}">${b.phone}</a></address><p>${hoursText(b).join('<br>')}</p><h2 class="gap">居仁校</h2><address><a href="${esc(site.juren.map)}" target="_blank" rel="noopener">${address(site.juren)}</a><br><a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a></address></div>
     <div><h2>課程</h2><ul>${courses.map((c) => `<li><a href="${root}courses/${c.slug}/">${c.name}</a></li>`).join('')}</ul></div>
     <div><h2>追蹤我們</h2><ul><li><a href="${site.social.line}" target="_blank" rel="noopener">LINE 官方帳號</a></li><li><a href="${site.social.facebook}" target="_blank" rel="noopener">Facebook</a></li><li><a href="${site.social.instagram}" target="_blank" rel="noopener">Instagram</a></li></ul></div>
   </div>
   <p class="wrap copy">© ${new Date().getFullYear()} ${site.name} ${site.nameEn}</p>
 </footer>
-<nav class="dock" aria-label="快速聯絡"><a href="tel:${b.phoneIntl}">打電話</a><a href="${site.social.line}" target="_blank" rel="noopener">加 LINE</a><a href="${b.map}" target="_blank" rel="noopener">看地圖</a></nav>
+<nav class="dock" aria-label="快速聯絡"><a href="tel:${here.phoneIntl}">打給${here.name}</a><a href="${site.social.line}" target="_blank" rel="noopener">加 LINE</a><a href="${root}branches/">兩校地址</a></nav>
 <script src="${root}assets/site.js" defer></script>
 ${p.scripts ? p.scripts(root) : ''}</body>
 </html>

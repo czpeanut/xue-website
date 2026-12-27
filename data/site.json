@@ -10,6 +10,7 @@
     "instagram": "https://www.instagram.com/erudition_md/"
   },
   "mingdao": {
+    "slug": "mingdao",
     "name": "明道校",
     "fullName": "粹學文理 台中明道校",
     "region": "台中市",
@@ -27,7 +28,22 @@
       { "label": "週日", "days": [], "open": "", "close": "" }
     ]
   },
-  "juren": { "name": "居仁校", "address": "", "phone": "" },
+  "juren": {
+    "slug": "juren",
+    "name": "居仁校",
+    "fullName": "粹學文理 台中居仁校",
+    "region": "台中市",
+    "district": "中區",
+    "postalCode": "400",
+    "street": "自由路二段12號2樓之1",
+    "phone": "04-2222-2277",
+    "phoneIntl": "+886-4-2222-2277",
+    "mapQuery": "台中市中區自由路二段12號",
+    "lat": 24.13869,
+    "lng": 120.68094,
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%B2%B9%E5%AD%B8%E6%96%87%E7%90%86-%E5%8F%B0%E4%B8%AD%E5%B1%85%E4%BB%81%E6%A0%A1",
+    "hours": []
+  },
   "exams": [
     { "name": "學測", "full": "116 學年度學科能力測驗", "start": "2027-01-22", "end": "2027-01-24", "label": "1 月 22 日（五）至 24 日（日）" },
     { "name": "國中會考", "full": "116 年國中教育會考", "start": "2027-05-15", "end": "2027-05-16", "label": "5 月 15 日（六）、16 日（日）" },

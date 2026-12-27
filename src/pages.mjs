@@ -3,9 +3,9 @@ import { esc, cover, address, hoursText } from './layout.mjs';
 const fmt = (d) => d.replace(/-/g, '.');
 const faqList = (faq) => `<div class="faq">${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
 const postItem = (root) => (p) => `<li data-cat="${p.guide ? 'guide' : p.cat}" data-slug="${esc(p.slug)}"><a href="${root}news/${encodeURIComponent(p.slug)}/"><span class="meta">${esc(p.category)}<time datetime="${p.date}">${fmt(p.date)}</time></span><strong>${esc(p.title)}</strong><span class="ex">${esc(p.desc)}</span></a></li>`;
-const cta = (root, site, h, t) => `<section class="cta"><div class="wrap"><div><h2>${h}</h2><p>${t}</p></div><p class="btns"><a class="btn light" href="${root}contact/">線上詢問</a><a class="btn line" href="tel:${site.mingdao.phoneIntl}">${site.mingdao.phone}</a></p></div></section>`;
-const hoursTable = (b) => `<table class="hours"><tbody>${b.hours.map((h) => `<tr><th scope="row">${h.label}</th><td>${h.open ? `${h.open}–${h.close}` : '公休'}</td></tr>`).join('')}</tbody></table>`;
-const mapFrame = (b) => `<iframe class="map" title="${b.fullName} Google 地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(`粹學文理 ${address(b)}`)}&amp;hl=zh-TW&amp;z=16&amp;output=embed"></iframe>`;
+const cta = (root, site, h, t) => `<section class="cta"><div class="wrap"><div><h2>${h}</h2><p>${t}</p></div><p class="btns"><a class="btn light" href="${root}contact/">線上詢問</a><a class="btn line" href="tel:${site.mingdao.phoneIntl}">明道校 ${site.mingdao.phone}</a><a class="btn line" href="tel:${site.juren.phoneIntl}">居仁校 ${site.juren.phone}</a></p></div></section>`;
+const hoursTable = (b) => (!b.hours.length ? `<p>營業時間請先來電確認。</p>` : `<table class="hours"><tbody>${b.hours.map((h) => `<tr><th scope="row">${h.label}</th><td>${h.open ? `${h.open}–${h.close}` : '公休'}</td></tr>`).join('')}</tbody></table>`);
+const mapFrame = (b) => `<iframe class="map" title="${b.fullName} Google 地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(b.mapQuery || `粹學文理 ${address(b)}`)}&amp;hl=zh-TW&amp;z=16&amp;output=embed"></iframe>`;
 
 export const home = ({ site, courses, posts }) => {
   const b = site.mingdao;
@@ -16,12 +16,12 @@ export const home = ({ site, courses, posts }) => {
 <section class="hero">
   <div class="say">
     <h1><span class="ln"><span>明道中學旁的</span></span><span class="ln"><span>國高中補習班</span></span></h1>
-    <p>粹學文理在台中烏日，從國小全面強化、私中入學、明道國中、明道高中，一路陪孩子準備到學測和分科測驗。小班上課，依孩子的狀況調整讀書方法。</p>
+    <p>粹學文理在台中烏日和中區有兩個校區，從國小全面強化、私中入學、明道國中、明道高中，一路陪孩子準備到學測和分科測驗。小班上課，依孩子的狀況調整讀書方法。</p>
     <p class="btns"><a class="btn light" href="${root}contact/">詢問課程</a><a class="btn line" href="${root}courses/">看所有課程</a></p>
   </div>
   <div class="see">${cover(root, 'reception', '粹學文理明道校大廳，酒紅色牆面、書牆與接待櫃檯', { eager: true, sizes: '(max-width: 860px) 100vw, 58vw' })}</div>
 </section>
-<section class="facts"><dl class="wrap"><div><dt>地址</dt><dd><a href="${b.map}" target="_blank" rel="noopener">${address(b)}</a></dd></div><div><dt>營業時間</dt><dd>${hoursText(b).slice(0, 2).join('<br>')}</dd></div><div><dt>電話</dt><dd><a href="tel:${b.phoneIntl}">${b.phone}</a></dd></div></dl></section>
+<section class="facts"><dl class="wrap">${[b, site.juren].map((x) => `<div><dt>${x.name}</dt><dd><a href="${root}branches/${x.slug}/">${address(x)}</a><br><a href="tel:${x.phoneIntl}">${x.phone}</a></dd></div>`).join('')}<div><dt>明道校營業時間</dt><dd>${hoursText(b).slice(0, 2).join('<br>')}</dd></div></dl></section>
 <section class="wrap block">
   <h2>從孩子現在的階段開始看</h2>
   <ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul>
@@ -43,9 +43,9 @@ export const home = ({ site, courses, posts }) => {
 <section class="wrap block two">
   <h2>家長常問的問題</h2>
   ${faqList([
-    ['粹學文理在哪裡？', `明道校在${address(b)}，和明道中學同一條路，學生放學後可以走路過來。另有居仁校。`],
+    ['粹學文理在哪裡？', `<a href="${root}branches/mingdao/">明道校</a>在${address(b)}，和明道中學同一條路，學生放學後可以走路過來。<a href="${root}branches/juren/">居仁校</a>在${address(site.juren)}，和居仁國中同在自由路上。`],
     ['有哪些年級的課程？', `目前有${courses.map((c) => `<a href="${root}courses/${c.slug}/">${c.name}</a>`).join('、')}，涵蓋國小到高三。`],
-    ['週末有開門嗎？', '週六 09:30–17:00，週日公休。平日是下午 3 點到晚上 10 點。'],
+    ['週末有開門嗎？', '明道校週六 09:30–17:00 開門，週日公休；平日是下午 3 點到晚上 10 點。居仁校的時間請先來電 04-2222-2277 確認。'],
     ['第一次詢問要準備什麼？', '孩子的學校、年級、想加強的科目就夠了。方便的話，帶最近一次段考的考卷，談起來會更具體。'],
   ])}
 </section>
@@ -73,7 +73,7 @@ ${c.sections.map((s) => `<section><h2>${s.h}</h2>${s.list ? `<ul>${s.list.map((x
 <section><h2>常見問題</h2>${faqList(c.faq)}</section>
 ${c.guides ? `<section><h2>延伸閱讀</h2><ul>${c.guides.map((s) => guides.find((g) => g.slug === s)).map((g) => `<li><a href="${root}news/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul></section>` : ''}
 </article>
-<aside class="side"><h2>上課地點</h2><p><a href="${root}branches/mingdao/">明道校</a><br>${address(site.mingdao)}</p>${hoursTable(site.mingdao)}<p class="btns"><a class="btn" href="${root}contact/?course=${c.slug}">詢問這門課</a><a class="btn ghost" href="tel:${site.mingdao.phoneIntl}">${site.mingdao.phone}</a></p><h2>其他課程</h2><ul>${c.related.map((s) => courses.find((x) => x.slug === s)).map((x) => `<li><a href="${root}courses/${x.slug}/">${x.name}</a></li>`).join('')}</ul></aside>
+<aside class="side"><h2>上課地點</h2><p><a href="${root}branches/mingdao/">明道校</a><br>${address(site.mingdao)}</p>${hoursTable(site.mingdao)}<p>居仁校的開班狀況，請洽 <a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a>。</p><p class="btns"><a class="btn" href="${root}contact/?course=${c.slug}">詢問這門課</a><a class="btn ghost" href="tel:${site.mingdao.phoneIntl}">${site.mingdao.phone}</a></p><h2>其他課程</h2><ul>${c.related.map((s) => courses.find((x) => x.slug === s)).map((x) => `<li><a href="${root}courses/${x.slug}/">${x.name}</a></li>`).join('')}</ul></aside>
 </div>`,
 });
 
@@ -99,11 +99,11 @@ export const branches = ({ site }) => {
   const b = site.mingdao, j = site.juren;
   return {
     path: 'branches/', h1: '分校據點', crumbs: [], title: '分校據點｜台中明道校・居仁校｜粹學文理',
-    desc: `粹學文理在台中有明道校與居仁校。明道校位於${address(b)}，明道中學旁，電話 ${b.phone}。`,
+    desc: `粹學文理在台中有兩個校區。明道校：${address(b)}，明道中學旁，${b.phone}。居仁校：${address(j)}，${j.phone}。`,
     body: (root) => `
 <div class="wrap lead"><h1>分校據點</h1><p>粹學文理在台中有兩個校區：明道校和居仁校。</p></div>
 <section class="branch wrap"><div>${cover(root, 'storefront', '粹學文理明道校玻璃門面外觀', { eager: true, sizes: '(max-width: 860px) 100vw, 55vw' })}</div><div><h2><a href="${root}branches/mingdao/">明道校</a></h2><p>明道中學旁，同在烏日區中山路一段。</p><address>${address(b)}<br><a href="tel:${b.phoneIntl}">${b.phone}</a></address>${hoursTable(b)}<p class="btns"><a class="btn" href="${root}branches/mingdao/">地圖與交通</a></p></div></section>
-<section class="branch plain wrap"><div><h2>居仁校</h2>${j.address ? `<address>${esc(j.address)}<br>${esc(j.phone)}</address>` : `<p>居仁校的地址和課程資訊，請透過 <a href="${site.social.line}" target="_blank" rel="noopener">LINE</a> 或明道校電話 <a href="tel:${b.phoneIntl}">${b.phone}</a> 詢問。</p>`}</div></section>`,
+<section class="branch wrap"><div>${mapFrame(j)}</div><div><h2><a href="${root}branches/juren/">居仁校</a></h2><p>在中區自由路二段，和居仁國中同一條路。</p><address>${address(j)}<br><a href="tel:${j.phoneIntl}">${j.phone}</a></address>${hoursTable(j)}<p class="btns"><a class="btn" href="${root}branches/juren/">地圖與交通</a></p></div></section>`,
   };
 };
 
@@ -119,6 +119,20 @@ export const mingdao = ({ site, courses }) => {
 <section class="wrap block two"><h2>怎麼來</h2><div class="prose"><p>導航請輸入「粹學文理 明道校」，或以明道中學為目標，沿中山路一段就能找到。玻璃門面，入口在一樓。</p></div></section>
 <div class="wide">${cover(root, 'storefront', '從粹學文理明道校門口看進大廳')}</div>
 <section class="wrap block two"><h2>明道校的課程</h2><ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul></section>`,
+  };
+};
+
+export const juren = ({ site, courses }) => {
+  const b = site.juren;
+  return {
+    path: 'branches/juren/', campus: 'juren', h1: '粹學文理居仁校', crumb: '居仁校', crumbs: [['分校據點', 'branches/']],
+    title: '粹學文理居仁校｜台中中區補習班・自由路二段',
+    desc: `粹學文理居仁校在${address(b)}，和居仁國中同在自由路上。國小、國中、高中課程與開班時間，歡迎來電 ${b.phone} 詢問。`,
+    body: (root) => `
+<div class="wrap lead"><h1>粹學文理居仁校</h1><p>在台中市中區自由路二段，和居仁國中同一條路：居仁國中在自由路一段，居仁校在自由路二段。</p></div>
+<section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>地址與電話</h2><address>${b.postalCode} ${address(b)}<br><a href="tel:${b.phoneIntl}">${b.phone}</a></address>${hoursTable(b)}<p class="btns"><a class="btn" href="${esc(b.map)}" target="_blank" rel="noopener">在 Google 地圖開啟</a><a class="btn ghost" href="tel:${b.phoneIntl}">打電話</a></p></div></section>
+<section class="wrap block two"><h2>怎麼來</h2><div class="prose"><p>導航請輸入「粹學文理 台中居仁校」。位置在自由路二段，靠近民族路口，教室在 2 樓之 1。第一次來找不到入口的話，直接打 <a href="tel:${b.phoneIntl}">${b.phone}</a>。</p></div></section>
+<section class="wrap block two"><div><h2>粹學的課程</h2><p>各校區開的班不同，居仁校目前的開班狀況請先來電確認。</p></div><ul class="path">${courses.map((c) => `<li><a href="${root}courses/${c.slug}/"><b>${c.stage}</b><span><strong>${c.name}</strong>${c.summary}</span></a></li>`).join('')}</ul></section>`,
   };
 };
 
@@ -145,10 +159,10 @@ export const contact = ({ site, courses }) => {
   const b = site.mingdao;
   return {
     path: 'contact/', h1: '聯絡我們', crumbs: [], title: `聯絡粹學文理｜電話 ${b.phone}｜台中烏日補習班`,
-    desc: `想詢問課程或參觀教室，歡迎撥打 ${b.phone} 或加粹學文理 LINE 官方帳號。${address(b)}，平日 15:00–22:00、週六 09:30–17:00。`,
+    desc: `想詢問課程或參觀教室，歡迎撥打明道校 ${b.phone}、居仁校 ${site.juren.phone}，或加粹學文理 LINE 官方帳號留言。`,
     body: (root) => `
 <div class="wrap lead"><h1>聯絡我們</h1><p>開門時間打電話最快。不方便講電話，就用 LINE 留言。</p></div>
-<div class="wrap reach"><a href="tel:${b.phoneIntl}"><span>電話</span><strong>${b.phone}</strong></a><a href="${site.social.line}" target="_blank" rel="noopener"><span>LINE 官方帳號</span><strong>${site.social.lineId}</strong></a></div>
+<div class="wrap reach"><a href="tel:${b.phoneIntl}"><span>明道校（烏日區）</span><strong>${b.phone}</strong></a><a href="tel:${site.juren.phoneIntl}"><span>居仁校（中區）</span><strong>${site.juren.phone}</strong></a><a href="${site.social.line}" target="_blank" rel="noopener"><span>LINE 官方帳號</span><strong>${site.social.lineId}</strong></a></div>
 <section class="wrap block two"><div><h2>幫你寫好 LINE 訊息</h2><p>選好後按「用 LINE 傳送」，內容會帶進對話框，送出前都可以修改。這個網頁不會儲存你填的資料。</p></div>
 <form id="ask" data-line="${site.social.lineId}">
 <label for="grade">孩子的年級</label><select id="grade"><option value="">請選擇</option>${['國小四年級以下', '國小五年級', '國小六年級', '國一', '國二', '國三', '高一', '高二', '高三'].map((g) => `<option>${g}</option>`).join('')}</select>
@@ -156,7 +170,8 @@ export const contact = ({ site, courses }) => {
 <label for="course">想了解的課程</label><select id="course"><option value="">還不確定</option>${courses.map((c) => `<option data-slug="${c.slug}">${c.name}</option>`).join('')}</select>
 <label for="note">想加強的科目或問題</label><textarea id="note" rows="3"></textarea>
 <p class="btns"><button class="btn" type="submit">用 LINE 傳送</button><button class="btn ghost" type="button" id="copy">複製訊息</button></p><p id="said" role="status"></p></form></section>
-<section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>明道校</h2><address>${b.postalCode} ${address(b)}</address>${hoursTable(b)}</div></section>`,
+<section class="branch wrap"><div>${mapFrame(b)}</div><div><h2>明道校</h2><address>${b.postalCode} ${address(b)}</address>${hoursTable(b)}</div></section>
+<section class="branch wrap"><div>${mapFrame(site.juren)}</div><div><h2>居仁校</h2><address>${site.juren.postalCode} ${address(site.juren)}</address>${hoursTable(site.juren)}</div></section>`,
     scripts: (root) => `<script src="${root}assets/contact.js" defer></script>\n`,
   };
 };

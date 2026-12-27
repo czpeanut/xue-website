@@ -97,6 +97,7 @@ emit(pages.courseIndex(ctx));
 courses.forEach((c) => emit(pages.course(c, ctx)));
 emit(pages.branches(ctx));
 emit(pages.mingdao(ctx));
+emit(pages.juren(ctx));
 emit(pages.newsIndex(ctx));
 posts.forEach((p) => emit(pages.post(p, ctx)));
 emit(pages.contact(ctx));
