@@ -1,6 +1,6 @@
 # 粹學文理官方網站
 
-靜態網站，部署在 GitHub Pages：https://czpeanut.github.io/xue-website/
+靜態網站，部署在 GitHub Pages：https://erudition.tw/
 文章後台使用 Supabase，網址是 `/admin/login.html`。
 
 ## 改內容要動哪裡
@@ -36,7 +36,7 @@ npm run check     # 檢查標題、描述、h1、連結、圖片替代文字
 - 每個課程、分校、文章都有獨立網址、標題、描述、canonical 和結構化資料。
 - `sitemap.xml` 自動產生。後台文章內文少於 300 字會加上 noindex，不列入 sitemap。
 - Google Search Console 的 HTML 標記驗證碼填在 `data/site.json` 的 `googleSiteVerification`，再提交 `sitemap.xml`。
-- 換自訂網域時，改 `data/site.json` 的 `url`，並在 GitHub 的 Settings → Pages 填入網域。
+- 網域 `erudition.tw` 在 HiNet 管理，A 紀錄指向 GitHub Pages，`www` 用 CNAME 指向 `czpeanut.github.io`。要換網域時，改 `data/site.json` 的 `url` 和 GitHub 的 Settings → Pages。
 
 ## 每年要更新
 

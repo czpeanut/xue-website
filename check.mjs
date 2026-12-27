@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OUT = '_site';
+const BASE = new URL(process.env.SITE_URL || JSON.parse(fs.readFileSync('data/site.json', 'utf8')).url).pathname.replace(/\/$/, '');
 const files = fs.readdirSync(OUT, { recursive: true }).filter((f) => f.endsWith('.html') && !f.startsWith('admin'));
 const problems = [], notes = [], titles = new Map(), descs = new Map();
 const len = (s) => [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 2 : 1), 0);
@@ -30,7 +31,7 @@ for (const f of files) {
   for (const [, url] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(https?:|tel:|mailto:|#)/.test(url)) continue;
     let p = decodeURIComponent(url.split(/[?#]/)[0]);
-    if (f === '404.html') p = p.replace(/^\/[^/]*\//, './');
+    if (f === '404.html') p = p.startsWith(`${BASE}/`) ? `./${p.slice(BASE.length + 1)}` : p;
     p = path.join(base, p || '.');
     if (fs.existsSync(p) && fs.statSync(p).isDirectory()) p = path.join(p, 'index.html');
     if (!fs.existsSync(p)) bad(`連結失效：${url}`);
