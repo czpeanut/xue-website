@@ -1,0 +1,284 @@
+{
+ "slug": "mingdao-113-2-g8-1",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 113,
+ "term": 2,
+ "grade": "國二",
+ "seq": 1,
+ "scope": "第四冊 3-1 至 3-4",
+ "units": "內角與外角、尺規作圖、三角形的全等、中垂線與角平分線",
+ "sections": [
+  {
+   "n": 1,
+   "name": "基礎填充題（每題 4 分，共 72 分）"
+  },
+  {
+   "n": 2,
+   "name": "手寫題（每題 4 分，共 8 分）"
+  },
+  {
+   "n": 3,
+   "name": "進階填充題（答對 1 至 7 題依序給 4、7、10、13、16、18、20 分）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 1,
+   "stem": "試問正十邊形每一個內角（interior angle）的度數為 ________ 度。",
+   "answer": [
+    "$144$"
+   ],
+   "solution": "外角是 $360^{\\circ}\\div 10=36^{\\circ}$，內角是 $180^{\\circ}-36^{\\circ}=144^{\\circ}$。"
+  },
+  {
+   "s": 1,
+   "n": 2,
+   "stem": "若成嘉想將 $\\overline{AB}$ 分成比例為 $21 : 107$ 的兩段，則他至少需要作 ________ 次中垂線（perpendicular bisector）作圖。",
+   "answer": [
+    "$7$"
+   ],
+   "solution": "$21+107=128=2^7$，要把線段分成 128 等分，中垂線至少作 7 次。"
+  },
+  {
+   "s": 1,
+   "n": 3,
+   "stem": "如右附圖，試問老闆最後可以根據哪兩種三角形的全等性質判斷出玻璃尺寸？ ________。",
+   "answer": [
+    "ASA、AAS"
+   ],
+   "solution": "已知兩個角和其中一角的對邊，是 AAS。三個角都知道，所以那條邊兩端的角也知道，用 ASA 也可以。",
+   "figure": "mingdao-113-2-g8-1/1-3.png"
+  },
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "已知有一等腰三角形 $ABC$，若 $\\overline{AB} = \\overline{AC} = 17$，且 $\\overline{BC} = 16$，則 $\\triangle  ABC$ 的面積 $=$ ________ 平方單位。",
+   "answer": [
+    "$120$"
+   ],
+   "solution": "底邊的一半是 8，高是 $\\sqrt{17^2-8^2}=15$，面積 $\\frac{16\\times 15}{2}=120$。"
+  },
+  {
+   "s": 1,
+   "n": 5,
+   "stem": "若正 $n$ 邊形的一個內角減去一個外角（exterior angle）後等於 $14{0}^{\\circ}$，則 $n =$ ________。",
+   "answer": [
+    "$18$"
+   ],
+   "solution": "內角加外角是 $180^{\\circ}$，內角減外角是 $140^{\\circ}$，外角是 $20^{\\circ}$，$n=360\\div 20=18$。"
+  },
+  {
+   "s": 1,
+   "n": 6,
+   "stem": "若 $\\angle  A$ 的補角（supplementary angle）加上 $20{0}^{\\circ}$ 剛好等於周角，則 $\\angle  A =$ ________ 度。",
+   "answer": [
+    "$20$"
+   ],
+   "solution": "$(180^{\\circ}-\\angle A)+200^{\\circ}=360^{\\circ}$，$\\angle A=20^{\\circ}$。"
+  },
+  {
+   "s": 1,
+   "n": 7,
+   "stem": "如附圖，已知 $\\triangle  ABC \\cong  \\triangle  DEC$，且 $A$、$B$、$C$ 的對應頂點依次為 $D$、$E$、$C$，若 $\\overline{CD} = 3x + 4$，$\\overline{BC} = 2y - 3$，$\\overline{AE} = 2$，則 $4y - 6x =$ ________。",
+   "answer": [
+    "$10$"
+   ],
+   "solution": "$\\overline{AC}=\\overline{CD}=3x+4$，$\\overline{EC}=\\overline{BC}=2y-3$。$\\overline{AE}=(3x+4)-(2y-3)=2$，$2y-3x=5$，$4y-6x=10$。",
+   "figure": "mingdao-113-2-g8-1/1-7.png"
+  },
+  {
+   "s": 1,
+   "n": 8,
+   "stem": "如附圖，$\\overline{AB}$、$\\overline{CD}$、$\\overline{EF}$ 交於一點 $O$，若 $\\angle  AOF = 5\\angle  2$，$\\angle  4 = 3{0}^{\\circ}$，則 $\\angle  2 =$ ________ 度。",
+   "answer": [
+    "$25$"
+   ],
+   "solution": "$\\angle 1=\\angle 4=30^{\\circ}$（對頂角）。$\\angle 2+\\angle 1+\\angle AOF=180^{\\circ}$，$6\\angle 2=150^{\\circ}$，$\\angle 2=25^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-8.png",
+   "wide": true
+  },
+  {
+   "s": 1,
+   "n": 9,
+   "stem": "嘌呤是人體基因當中的重要物質，其化學結構式如附圖所示，由一個正五邊形與一個正六邊形構成。試問 $\\angle  BDH =$ ________ 度。",
+   "answer": [
+    "$102$"
+   ],
+   "solution": "正五邊形中，$\\angle CDI=108^{\\circ}$、$\\angle CDB=36^{\\circ}$，$\\angle BDI=72^{\\circ}$。正六邊形中，$\\angle DIH=120^{\\circ}$、$\\overline{ID}=\\overline{IH}$，$\\angle IDH=30^{\\circ}$。相加是 $102^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-9.png"
+  },
+  {
+   "s": 1,
+   "n": 10,
+   "stem": "如附圖，$\\triangle  ABC$ 中，$\\overline{AD}$ 平分 $\\angle  BAC$，$\\angle  C = 9{0}^{\\circ}$，$\\overline{AC} = 8$，$\\overline{BC} = 16$，則 $\\overline{CD} =$ ________。",
+   "answer": [
+    "$4\\sqrt{5} - 4$"
+   ],
+   "solution": "$\\overline{AB}=\\sqrt{8^2+16^2}=8\\sqrt{5}$。作 $\\overline{DE}\\perp\\overline{AB}$，$\\overline{DE}=\\overline{CD}=x$。用面積，$\\frac{8x}{2}+\\frac{8\\sqrt{5}x}{2}=\\frac{8\\times 16}{2}$，$x=\\frac{16}{1+\\sqrt{5}}=4\\sqrt{5}-4$。",
+   "figure": "mingdao-113-2-g8-1/1-10.png"
+  },
+  {
+   "s": 1,
+   "n": 11,
+   "stem": "如附圖，小久在八邊形公園練習騎車，由 $P$ 點出發，沿著公園經過 $A$、$B$、$C$、$D$、$E$、$F$、$G$ 七點，最後停在 $H$ 點休息。若 $\\angle  APH = \\angle  CDE = 13{5}^{\\circ}$，則小久共轉了 ________ 度。",
+   "answer": [
+    "$315$"
+   ],
+   "solution": "繞八邊形一圈共轉 $360^{\\circ}$。小久從 $P$ 出發，停在 $\\overline{PG}$ 上的 $H$，沒有轉 $P$ 點的外角 $45^{\\circ}$，所以轉了 $315^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-11.png"
+  },
+  {
+   "s": 1,
+   "n": 12,
+   "stem": "如附圖，長方形 $ABCD$ 中，$E$ 為 $\\overline{AD}$ 上一點，今分別以 $A$、$B$ 兩點為圓心，$\\overline{AE}$、$\\overline{BG}$ 為半徑畫弧，兩弧相交於 $F$ 點。若 $\\angle  AEF = 8{0}^{\\circ}$，則 $\\angle  BGF =$ ________ 度。",
+   "answer": [
+    "$65$"
+   ],
+   "solution": "$\\overline{AE}=\\overline{AF}$，$\\angle EAF=180^{\\circ}-80^{\\circ}\\times 2=20^{\\circ}$，$\\angle FAB=70^{\\circ}$。圖中以 $B$ 為圓心的弧通過 $A$，$\\overline{BA}=\\overline{BF}$，$\\angle ABF=40^{\\circ}$，$\\angle FBG=50^{\\circ}$。$\\overline{BF}=\\overline{BG}$，$\\angle BGF=65^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-12.png"
+  },
+  {
+   "s": 1,
+   "n": 13,
+   "stem": "某天數學課，庭恩依老師吩咐在 $\\triangle  ABC$ 畫上尺規作圖（ruler and compass construction）痕跡並將各交點標上字母如附圖所示，老師接著問庭恩：「如果 $\\angle  A$ 是 $5{0}^{\\circ}$，那麼 $\\angle  BEC + \\angle  BFC$ 為幾度？」庭恩頓時解不出來，麻煩各位同學幫忙解答：$\\angle  BEC + \\angle  BFC =$ ________ 度。",
+   "answer": [
+    "$165$"
+   ],
+   "solution": "圖上作的是 $\\angle B$ 和 $\\angle C$ 的角平分線。$\\angle BEC=\\angle A+\\frac{1}{2}\\angle C$，$\\angle BFC=\\angle A+\\frac{1}{2}\\angle B$，相加是 $100^{\\circ}+\\frac{1}{2}\\times 130^{\\circ}=165^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-13.png"
+  },
+  {
+   "s": 1,
+   "n": 14,
+   "stem": "附圖為 $12$ 個全等的正六邊形緊密排列在同一平面上的情形，請根據圖中標示的各點位置，判斷 $\\triangle  ABC \\cong  \\triangle$ ________。（答案僅有一個，$\\triangle  ABC$ 除外，須依對應點順序填寫）",
+   "answer": [
+    "$EGD$"
+   ],
+   "solution": "$\\overline{CD}$ 是水平的邊。以 $\\overline{CD}$ 的中垂線為對稱軸，$A$ 對應 $E$，$B$ 對應 $G$，$C$ 對應 $D$，所以是 $\\triangle EGD$。",
+   "figure": "mingdao-113-2-g8-1/1-14.png"
+  },
+  {
+   "s": 1,
+   "n": 15,
+   "stem": "如附圖，$\\triangle  ABC$ 中，$\\overline{AB} = \\overline{AC}$，今分別沿著 $\\overline{DH}$、$\\overline{EF}$ 摺疊，使 $A$ 點與 $C$ 點重合，$B$ 點與 $G$ 點重合且 $G$ 點落在 $\\overline{CD}$ 上。若 $\\angle  A = \\angle  DGE = 4{0}^{\\circ}$，則 $\\angle  EFG =$ ________ 度。",
+   "answer": [
+    "$50$"
+   ],
+   "solution": "$\\angle B=\\angle C=70^{\\circ}$。$\\overline{DA}=\\overline{DC}$，$\\angle BDC=40^{\\circ}\\times 2=80^{\\circ}$。$\\triangle DEG$ 中，$\\angle DEG=180^{\\circ}-80^{\\circ}-40^{\\circ}=60^{\\circ}$，所以 $\\angle BEG=120^{\\circ}$，$\\angle FEG=60^{\\circ}$。$\\angle EGF=\\angle B=70^{\\circ}$，$\\angle EFG=50^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-15.png"
+  },
+  {
+   "s": 1,
+   "n": 16,
+   "stem": "如附圖，四邊形 $ABCD$ 中，$\\overline{AC} = \\overline{BD}$，$\\overline{BC} = \\overline{BE}$，$\\angle  BAC = 3{0}^{\\circ}$，$\\angle  ACB = 6{5}^{\\circ}$，$\\angle  DBC = 2{0}^{\\circ}$，則 $\\angle  DFG =$ ________ 度。",
+   "answer": [
+    "$55$"
+   ],
+   "solution": "$\\angle ABC=85^{\\circ}$，$\\angle DBE=85^{\\circ}-20^{\\circ}=65^{\\circ}=\\angle ACB$。又 $\\overline{BD}=\\overline{CA}$、$\\overline{BE}=\\overline{CB}$，$\\triangle DBE\\cong\\triangle ACB$（SAS），$\\angle BDE=30^{\\circ}$。$\\angle DGF=\\angle BGC=180^{\\circ}-20^{\\circ}-65^{\\circ}=95^{\\circ}$，$\\angle DFG=180^{\\circ}-95^{\\circ}-30^{\\circ}=55^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/1-16.png"
+  },
+  {
+   "s": 1,
+   "n": 17,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 18,
+   "stem": "如附圖，已知 $\\overline{AD}$ 平分 $\\angle  BAC$，且 $\\overline{BD} = \\overline{CD}$。若 $\\overline{AB} = 16$，$\\overline{AC} = 20$，$\\angle  B = 12{0}^{\\circ}$，則 $\\triangle  ABD$ 的面積為 ________ 平方單位。",
+   "answer": [
+    "$16\\sqrt{3}$"
+   ],
+   "solution": "在 $\\overline{AC}$ 上取 $E$ 使 $\\overline{AE}=16$，$\\triangle ABD\\cong\\triangle AED$（SAS），$\\overline{ED}=\\overline{BD}=\\overline{CD}$，$\\angle AED=120^{\\circ}$，$\\angle DEC=60^{\\circ}$。$\\triangle DEC$ 是正三角形，邊長是 $20-16=4$，高 $2\\sqrt{3}$ 就是 $D$ 到 $\\overline{AC}$ 的距離，也是 $D$ 到 $\\overline{AB}$ 的距離。面積 $\\frac{16\\times 2\\sqrt{3}}{2}=16\\sqrt{3}$。",
+   "figure": "mingdao-113-2-g8-1/1-18.png"
+  },
+  {
+   "s": 2,
+   "n": 1,
+   "stem": "試利用尺規作圖完成以下圖形，務必留下作圖痕跡：\n(1) 給定一線段 $AB$，在 $\\overline{AB}$ 上取一點 $P$，使得 $\\overline{AP} : \\overline{BP} = 1 : 7$（2 分）；\n(2) 如附圖，$\\angle  BAC = 8{0}^{\\circ}$，利用尺規作圖，在「$\\angle  BAC$ 內」畫出 $5{0}^{\\circ}$（2 分）。",
+   "answer": [
+    "作圖步驟如下"
+   ],
+   "solution": "(1) $1+7=8=2^3$。作 $\\overline{AB}$ 的中垂線取中點，再取靠近 $A$ 那一半的中點，再取一次，第 3 次的中點就是 $P$。(2) 以 $\\overline{AB}$ 為邊向內作正三角形，得 $\\overline{AP}$，$\\angle PAC=20^{\\circ}$。作 $\\angle PAC$ 的角平分線 $\\overline{AQ}$，$\\angle QAC=10^{\\circ}$。以 $\\overline{AC}$ 為邊向內作正三角形，得 $\\overline{AR}$，$\\angle RAC=60^{\\circ}$。$\\angle RAQ=50^{\\circ}$ 即為所求。",
+   "figure": "mingdao-113-2-g8-1/2-1.svg",
+   "wide": true
+  },
+  {
+   "s": 2,
+   "n": 2,
+   "hold": true
+  },
+  {
+   "s": 3,
+   "n": 1,
+   "stem": "小花參加 2025 創意摺紙比賽，主題是利用長方形的色紙摺出動物的圖形。多才多藝的小花隨手就摺出一個左右對稱的小狐狸圖形，如附圖所示，若 $\\overline{AB} = 3$，$\\angle  1 = 12{0}^{\\circ}$，則 $\\triangle  EFG$ 的面積 $=$ ________ 平方單位。",
+   "answer": [
+    "$\\frac{9\\sqrt{3}}{2}$"
+   ],
+   "solution": "對頂角也是 $120^{\\circ}$，兩耳中間的小等腰三角形底角是 $30^{\\circ}$，所以 $\\angle FEG=30^{\\circ}$。$\\angle F$ 是色紙的直角，$\\overline{FG}=\\overline{AB}=3$。$30^{\\circ}$ 的對邊是 3，斜邊是 6，$\\overline{EF}=3\\sqrt{3}$，面積 $\\frac{9\\sqrt{3}}{2}$。",
+   "figure": "mingdao-113-2-g8-1/3-1.svg",
+   "wide": true
+  },
+  {
+   "s": 3,
+   "n": 2,
+   "stem": "設正 $m$ 邊形、正 $n$ 邊形、正 $k$ 邊形的一個內角分別為 ${A}^{\\circ}$、${B}^{\\circ}$、${C}^{\\circ}$，若 ${A}^{\\circ} + {B}^{\\circ} + {C}^{\\circ} = 27{0}^{\\circ}$，則 $\\frac{1}{m} + \\frac{1}{n} + \\frac{1}{k} =$ ________。",
+   "answer": [
+    "$\\frac{3}{4}$"
+   ],
+   "solution": "外角分別是 $\\frac{360^{\\circ}}{m}$、$\\frac{360^{\\circ}}{n}$、$\\frac{360^{\\circ}}{k}$，總和是 $540^{\\circ}-270^{\\circ}=270^{\\circ}$，所以 $\\frac{1}{m}+\\frac{1}{n}+\\frac{1}{k}=\\frac{270}{360}=\\frac{3}{4}$。"
+  },
+  {
+   "s": 3,
+   "n": 3,
+   "stem": "如附圖，$ABCD$ 為邊長 $20$ 公分的正方形，今延長 $\\overline{CD}$ 使得 $\\overline{CD} = \\overline{DE}$，點 $G$ 為 $\\overline{BC}$ 上的任一點，連接 $\\overline{GE}$ 交 $\\overline{AD}$ 於 $F$。設 $\\overline{BG} = x$，且 $\\triangle  DEF$ 與四邊形 $ABGF$ 的面積和為 $y$，若 $x$ 與 $y$ 的關係式為 $y = ax + b$，且 $a$、$b$ 皆為正整數，則數對 $(a, b) =$ ________。",
+   "answer": [
+    "$(10, 200)$"
+   ],
+   "solution": "$D$ 是 $\\overline{CE}$ 中點，$\\overline{DF}\\parallel\\overline{CG}$，$\\overline{DF}=\\frac{1}{2}\\overline{CG}=10-\\frac{x}{2}$，$\\overline{AF}=10+\\frac{x}{2}$。$\\triangle DEF$ 的面積是 $100-5x$，梯形 $ABGF$ 的面積是 $\\frac{20}{2}(x+10+\\frac{x}{2})=100+15x$，$y=10x+200$。",
+   "figure": "mingdao-113-2-g8-1/3-3.png"
+  },
+  {
+   "s": 3,
+   "n": 4,
+   "stem": "如附圖，$\\triangle  ABC$ 中，$\\overline{BC}$ 的中垂線會經過 $A$ 點，$\\overline{AB}$ 的中垂線會經過 $C$ 點，$\\triangle  CDE$ 中，$\\overline{CE}$ 的中垂線會經過 $D$ 點，$\\overline{CD}$ 的中垂線會經過 $E$ 點。若 $\\overline{AB} = 8$ 且 $\\triangle  ACE$ 的面積為 $16$ 平方單位，則 $\\triangle  BDE$ 的面積 $=$ ________ 平方單位。",
+   "answer": [
+    "$16+\\frac{16\\sqrt{3}}{3}$"
+   ],
+   "solution": "由中垂線性質，$\\triangle ABC$ 和 $\\triangle CDE$ 都是正三角形。$A$ 到 $\\overline{BE}$ 的高是 $4\\sqrt{3}$，$\\frac{1}{2}\\times\\overline{CE}\\times 4\\sqrt{3}=16$，$\\overline{CE}=\\frac{8\\sqrt{3}}{3}$，$D$ 的高是 $\\frac{\\sqrt{3}}{2}\\overline{CE}=4$。$\\triangle BDE=\\frac{1}{2}(8+\\frac{8\\sqrt{3}}{3})\\times 4=16+\\frac{16\\sqrt{3}}{3}$。",
+   "figure": "mingdao-113-2-g8-1/3-4.png"
+  },
+  {
+   "s": 3,
+   "n": 5,
+   "stem": "（一）以 $O$ 為圓心 $\\overline{OA}$ 為半徑畫弧 $AB$，連 $\\overline{OA}$，$\\overline{OB}$ 得扇形 $OAB$，且 $\\angle  AOB = 6{0}^{\\circ}$；（二）作 $\\angle  AOB$ 的角平分線（bisector of an angle），交 $\\overset{\\frown}{AB}$ 於 $C$ 點；（三）作 $\\overline{CE} \\perp  \\overline{OA}$，$\\overline{CF} \\perp  \\overline{OB}$，連 $\\overline{BE}$，$\\overline{AF}$。若 $\\overline{OE} = 5\\sqrt{3}$，$\\overline{OB} = 10$，則 ${\\overline{AF}}^{2} =$ ________。",
+   "answer": [
+    "$175 - 50\\sqrt{3}$"
+   ],
+   "solution": "$\\overline{OF}=\\overline{OE}=5\\sqrt{3}$。從 $A$ 作 $\\overline{OB}$ 的垂線，垂足 $M$，$\\overline{OA}=10$、$\\angle AOB=60^{\\circ}$，$\\overline{OM}=5$、$\\overline{AM}=5\\sqrt{3}$。$\\overline{AF}^2=(5\\sqrt{3})^2+(5\\sqrt{3}-5)^2=175-50\\sqrt{3}$。",
+   "figure": "mingdao-113-2-g8-1/3-5.svg"
+  },
+  {
+   "s": 3,
+   "n": 6,
+   "stem": "四邊形 $ABCD$ 中，$\\overline{AD} = \\overline{CD}$，$\\angle  ABC = \\angle  ADC = 9{0}^{\\circ}$，$\\overline{DE} \\perp  \\overline{BC}$。若 $\\overline{DE} = 11$，則四邊形 $ABCD$ 的面積 $=$ ________ 平方單位。",
+   "answer": [
+    "$121$"
+   ],
+   "solution": "從 $D$ 作 $\\overline{BA}$ 延長線的垂線，垂足 $H$。$\\triangle DAH\\cong\\triangle DCE$（AAS），$\\overline{DH}=\\overline{DE}=11$，把 $\\triangle DCE$ 移到 $\\triangle DAH$，四邊形變成邊長 11 的正方形，面積 121。",
+   "figure": "mingdao-113-2-g8-1/3-6.png"
+  },
+  {
+   "s": 3,
+   "n": 7,
+   "stem": "如附圖，在 $\\triangle  ABC$ 中，$\\angle  ABC = 4{5}^{\\circ}$，$D$ 點在 $\\overline{AB}$ 上，且 $\\overline{AD} = 2\\overline{BD}$，若 $\\angle  DCB = 1{5}^{\\circ}$，則 $\\angle  BAC =$ ________ 度。",
+   "answer": [
+    "$75$"
+   ],
+   "solution": "$\\angle ADC=45^{\\circ}+15^{\\circ}=60^{\\circ}$。作 $\\overline{AE}\\perp\\overline{CD}$，$\\overline{DE}=\\frac{1}{2}\\overline{AD}=\\overline{BD}$，所以 $\\angle DBE=\\angle DEB=30^{\\circ}$。$\\angle EBC=15^{\\circ}=\\angle ECB$，$\\overline{BE}=\\overline{CE}$。$\\angle BAE=30^{\\circ}=\\angle ABE$，$\\overline{AE}=\\overline{BE}$。所以 $\\overline{AE}=\\overline{CE}$，$\\angle EAC=45^{\\circ}$，$\\angle BAC=30^{\\circ}+45^{\\circ}=75^{\\circ}$。",
+   "figure": "mingdao-113-2-g8-1/3-7.png"
+  }
+ ]
+}

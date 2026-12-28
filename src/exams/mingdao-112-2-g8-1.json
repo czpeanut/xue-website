@@ -1,0 +1,268 @@
+{
+ "slug": "mingdao-112-2-g8-1",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 112,
+ "term": 2,
+ "grade": "國二",
+ "seq": 1,
+ "scope": "第四冊 3-1 至 3-4",
+ "units": "內角與外角、尺規作圖、三角形的全等、中垂線與角平分線",
+ "sections": [
+  {
+   "n": 1,
+   "name": "基礎填充題（每格 4 分，共 72 分）"
+  },
+  {
+   "n": 2,
+   "name": "進階填充題（每格 3 分，共 21 分）"
+  },
+  {
+   "n": 3,
+   "name": "基礎作圖題（須保留作圖痕跡，共 7 分）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 1,
+   "stem": "請問正八邊形的每一個內角為 ________ 度。",
+   "answer": [
+    "135"
+   ],
+   "solution": "外角是 $360^{\\circ}\\div 8=45^{\\circ}$，內角是 $180^{\\circ}-45^{\\circ}=135^{\\circ}$。"
+  },
+  {
+   "s": 1,
+   "n": 2,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 3,
+   "stem": "若芃芃想將 $\\overline{AB}$ 分成比例為 $17:47$ 兩段，至少需要作 ________ 次中垂線作圖。",
+   "answer": [
+    "6"
+   ],
+   "solution": "$17+47=64=2^6$，要把線段分成 64 等分，中垂線至少作 6 次。"
+  },
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "若 $\\overline{PQ}=10$ 公分，豪豪想作 $\\overline{PQ}$ 中垂線，分別以 $P$、$Q$ 為圓心，$r$ 為半徑畫弧，連接兩弧交點 $M$、$N$，$\\overline{MN}$ 即為所求，請問 $r$ 的長度至少要大於 ________ 公分。",
+   "answer": [
+    "5"
+   ],
+   "solution": "兩弧要相交，半徑必須大於線段的一半，也就是 5 公分。"
+  },
+  {
+   "s": 1,
+   "n": 5,
+   "stem": "$\\triangle  ABC$ 和 $\\triangle  DEF$ 中，若 $\\angle  A=\\angle  D=9{0}^{\\circ}$，$\\overline{AB}=\\overline{DE}$，$\\overline{AC}=\\overline{DF}$，則 $\\triangle  ABC \\cong  \\triangle  DEF$，是根據何種全等性質 ________ 。",
+   "answer": [
+    "SAS"
+   ],
+   "solution": "$\\angle A$ 和 $\\angle D$ 是兩組對應邊的夾角，兩邊和夾角對應相等，是 SAS。"
+  },
+  {
+   "s": 1,
+   "n": 6,
+   "stem": "已知 $\\triangle  ABC \\cong  \\triangle  DEF$，其中 $A$、$B$、$C$ 之對應點分別為 $D$、$E$、$F$。若 $\\overline{AB}=2x+y$，$\\overline{DE}=2$，$\\overline{BC}=3x+y$，$\\overline{EF}=5$，則 $x+y=$ ________ 。",
+   "answer": [
+    "$-1$"
+   ],
+   "solution": "對應邊相等，$2x+y=2$、$3x+y=5$，得 $x=3$、$y=-4$，$x+y=-1$。"
+  },
+  {
+   "s": 1,
+   "n": 7,
+   "stem": "如附圖，$\\angle A+\\angle B+\\angle C+\\angle D$ $+\\angle E+\\angle F+\\angle G+\\angle H=$ ________ 度。",
+   "answer": [
+    "720"
+   ],
+   "solution": "八個角剛好是兩個四邊形 $ACEG$ 和 $BDFH$ 的內角，$360^{\\circ}\\times 2=720^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/1-7.png"
+  },
+  {
+   "s": 1,
+   "n": 8,
+   "stem": "如附圖，已知 $\\overline{DA}\\perp \\overline{AB}$，$\\overline{DC}\\perp \\overline{CB}$，$\\overline{PE}\\perp \\overline{EB}$，$\\overline{PF}\\perp \\overline{FB}$，$\\overline{PE}=\\overline{PF}$。若 $\\overline{DA}=3$，$\\overline{BF}=11$，$\\overline{AE}=4$，則 $\\overline{BD}=$ ________ 。",
+   "answer": [
+    "$\\sqrt{58}$"
+   ],
+   "solution": "$\\overline{PE}=\\overline{PF}$、$\\overline{PB}$ 共用，兩個直角三角形全等（RHS），$\\overline{BE}=\\overline{BF}=11$。$\\overline{AB}=11-4=7$，$\\overline{BD}=\\sqrt{7^2+3^2}=\\sqrt{58}$。",
+   "figure": "mingdao-112-2-g8-1/1-8.png"
+  },
+  {
+   "s": 1,
+   "n": 9,
+   "stem": "新年時，豪豪在牆上貼了一張正方形 $ABCD$，上面寫一個春字，如圖所示，不小心貼歪了，如果 $A$ 點在直線 $L$ 上，以 $L$ 為直角坐標平面上的 $x$ 軸，且 $\\overline{AH}=6$，$\\overline{AG}=5$，$\\overline{BH}\\perp  L$，$\\overline{DG}\\perp  L$。已知 $A$ 為原點，則 $C$ 點的坐標為 ________ 。",
+   "answer": [
+    "$(-1,-11)$"
+   ],
+   "solution": "$\\triangle AHB\\cong\\triangle DGA$，所以 $\\overline{BH}=\\overline{AG}=5$、$\\overline{DG}=\\overline{AH}=6$，得 $B(-6,-5)$、$D(5,-6)$。從 $D$ 到 $C$ 和從 $A$ 到 $B$ 的移動相同，$C(5-6,-6-5)=(-1,-11)$。",
+   "figure": "mingdao-112-2-g8-1/1-9.png"
+  },
+  {
+   "s": 1,
+   "n": 10,
+   "stem": "在 $\\triangle  ABC$ 與 $\\triangle  DEF$ 中，$\\overline{AB}=\\overline{DE}$，$\\overline{AC}=\\overline{DF}$，且 $\\angle  B=\\angle  E$。若 $\\angle  C=6{5}^{\\circ}$，則 $\\angle  F=$ ________ 。",
+   "answer": [
+    "$6{5}^{\\circ}$ 或 $11{5}^{\\circ}$"
+   ],
+   "solution": "兩邊和其中一邊的對角相等，不一定全等。$\\angle F$ 可能等於 $\\angle C$，也可能和 $\\angle C$ 互補，所以是 $65^{\\circ}$ 或 $115^{\\circ}$。"
+  },
+  {
+   "s": 1,
+   "n": 11,
+   "stem": "如附圖，$\\triangle  ABC$ 和 $\\triangle  BDE$ 都是正三角形。若 $\\angle  BAE=2{2}^{\\circ}$，則 $\\angle  EDC=$ ________ 度。",
+   "answer": [
+    "38"
+   ],
+   "solution": "$\\overline{AB}=\\overline{CB}$、$\\overline{BE}=\\overline{BD}$，夾角都是 $60^{\\circ}$，$\\triangle ABE\\cong\\triangle CBD$，$\\angle BCD=22^{\\circ}$。$\\angle BDC=180^{\\circ}-60^{\\circ}-22^{\\circ}=98^{\\circ}$，$\\angle EDC=98^{\\circ}-60^{\\circ}=38^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/1-11.png"
+  },
+  {
+   "s": 1,
+   "n": 12,
+   "stem": "$\\triangle  ABC$ 中，已知 $\\angle  A=5{8}^{\\circ}$，$\\angle  ABC$ 和 $\\angle  BCA$ 的角平分線相交於 $I$ 點，求 $\\angle  BIC=$ ________ 度。",
+   "answer": [
+    "119"
+   ],
+   "solution": "$\\angle BIC=90^{\\circ}+\\frac{1}{2}\\angle A=90^{\\circ}+29^{\\circ}=119^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/1-12.png"
+  },
+  {
+   "s": 1,
+   "n": 13,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 14,
+   "stem": "如附圖，$\\overline{AB}=\\overline{AC}$。將 $\\triangle  ABC$ 以 $\\overline{DE}$ 為摺線沿 $\\overline{DE}$ 摺疊，使 $A$ 與 $B$ 重合。若 $\\angle  BDC=8{0}^{\\circ}$，則 $\\angle  A=$ ________ 度。",
+   "answer": [
+    "40"
+   ],
+   "solution": "摺疊後 $\\overline{DA}=\\overline{DB}$，$\\angle A=\\angle ABD$。$\\angle BDC$ 是 $\\triangle ABD$ 的外角，$2\\angle A=80^{\\circ}$，$\\angle A=40^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/1-14.png"
+  },
+  {
+   "s": 1,
+   "n": 15,
+   "stem": "如附圖，若 $\\angle  A+\\angle  ABF=13{5}^{\\circ}$，$\\angle  D+\\angle  ECF=5{5}^{\\circ}$，則 $\\angle  CED=$ ________ 度。",
+   "answer": [
+    "100"
+   ],
+   "solution": "$\\angle AFB=180^{\\circ}-135^{\\circ}=45^{\\circ}$，對頂角 $\\angle DFC=45^{\\circ}$。$\\angle CED=\\angle D+\\angle DFC+\\angle ECF=55^{\\circ}+45^{\\circ}=100^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/1-15.png"
+  },
+  {
+   "s": 1,
+   "n": 16,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 17,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 18,
+   "stem": "如附圖，在矩形 $DEFG$ 中，以 $D$ 點為圓心，$\\overline{DG}$ 為半徑畫弧，交 $\\overline{DE}$ 於 $H$ 點；再以 $F$ 點為圓心，$\\overline{GF}$ 為半徑畫弧，交 $\\overline{DE}$ 於 $C$ 點。若 $\\overline{DG}=3$，$\\overline{GF}=4$，則 $\\overline{CH}=$ ________ 。",
+   "answer": [
+    "$\\sqrt{7}-1$"
+   ],
+   "solution": "$\\overline{DH}=\\overline{DG}=3$。$\\overline{FC}=\\overline{GF}=4$、$\\overline{EF}=3$，$\\overline{EC}=\\sqrt{4^2-3^2}=\\sqrt{7}$，$\\overline{DC}=4-\\sqrt{7}$。$\\overline{CH}=3-(4-\\sqrt{7})=\\sqrt{7}-1$。",
+   "figure": "mingdao-112-2-g8-1/1-18.png"
+  },
+  {
+   "s": 2,
+   "n": 1,
+   "stem": "如圖，在長方形 $ABCD$ 中，$\\overline{AB}=5$，$\\overline{AD}=8$，$E$ 為 $\\overline{AD}$ 的中點，$G$ 點在 $\\overline{CD}$ 上。若將 $\\triangle  ABE$ 沿 $\\overline{BE}$ 摺疊，恰使 $A$ 點落在 $\\overline{BG}$ 上的 $F$ 點，則 $\\overline{CG}=$ ________ 。",
+   "answer": [
+    "$\\frac{9}{5}$"
+   ],
+   "solution": "$\\overline{EF}=\\overline{EA}=\\overline{ED}=4$，連 $\\overline{EG}$，$\\triangle EFG\\cong\\triangle EDG$（RHS），$\\overline{FG}=\\overline{DG}$。設 $\\overline{CG}=x$，$\\overline{DG}=5-x$，$\\overline{BG}=5+(5-x)=10-x$。$(10-x)^2=8^2+x^2$，$x=\\frac{9}{5}$。",
+   "figure": "mingdao-112-2-g8-1/2-1.png"
+  },
+  {
+   "s": 2,
+   "n": 2,
+   "stem": "如圖，$\\triangle  ABC$、$\\triangle  ADE$ 為平面上兩個大小不相等的等腰三角形，其中 $\\overline{AB}=\\overline{AC}$，$\\overline{AD}=\\overline{AE}$，$\\angle  BAC=\\angle  DAE=4{5}^{\\circ}$，連接 $\\overline{BD}$、$\\overline{CE}$ 後，若兩線段相交於 $P$ 點，且 $\\angle  CAD=7{0}^{\\circ}$，則 $\\angle  CPD=$ ________ 度。",
+   "answer": [
+    "135"
+   ],
+   "solution": "$\\angle BAD=\\angle CAE=45^{\\circ}+70^{\\circ}$，$\\triangle BAD\\cong\\triangle CAE$（SAS），$\\angle ABD=\\angle ACE$。$\\overline{AC}$ 和 $\\overline{BD}$ 的交點處對頂角相等，所以 $\\angle BPC=\\angle BAC=45^{\\circ}$，$\\angle CPD=135^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/2-2.png",
+   "wide": true
+  },
+  {
+   "s": 2,
+   "n": 3,
+   "hold": true
+  },
+  {
+   "s": 2,
+   "n": 4,
+   "stem": "如圖，長方形 $PQRS$ 的四個頂點分別在長方形 $ABCD$ 的四邊上，其中 $\\overline{PB}=4$，$\\overline{PR}=25$，$\\overline{RC}=11$，則長方形 $ABCD$ 的面積為 ________ 。",
+   "answer": [
+    "360"
+   ],
+   "solution": "長方形 $PQRS$ 對邊平行且相等，$\\triangle APS\\cong\\triangle CRQ$，$\\overline{AP}=\\overline{RC}=11$，$\\overline{AB}=15$。$P$、$R$ 的高度差是 $11-4=7$，$\\overline{BC}=\\sqrt{25^2-7^2}=24$，面積 $15\\times 24=360$。",
+   "figure": "mingdao-112-2-g8-1/2-4.png"
+  },
+  {
+   "s": 2,
+   "n": 5,
+   "stem": "如圖，$\\overline{AF}$ 為 $\\angle  BAC$ 的角平分線，$\\overline{DF}$ 為 $\\angle  BDE$ 的角平分線。若 $\\angle  ACD=15{0}^{\\circ}$，$\\angle  AFD=10{0}^{\\circ}$，則 $\\angle  BED=$ ________ 度。",
+   "answer": [
+    "50"
+   ],
+   "solution": "設 $\\angle BAF=\\angle CAF=a$、$\\angle BDF=\\angle EDF=d$。四邊形 $AFDC$ 在 $C$ 的內角是 $360^{\\circ}-150^{\\circ}=210^{\\circ}$，$a+d=360^{\\circ}-210^{\\circ}-100^{\\circ}=50^{\\circ}$。$\\angle ABD=150^{\\circ}-2a$，它也等於 $\\angle BED+2d$，所以 $\\angle BED=150^{\\circ}-2(a+d)=50^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/2-5.png"
+  },
+  {
+   "s": 2,
+   "n": 6,
+   "stem": "如圖，$A$、$B$、$C$ 三點在同一直線上，且 $\\overline{PB}\\perp \\overline{AB}$，$\\overline{QC}\\perp \\overline{AC}$，$\\overline{AD}\\perp \\overline{PQ}$，$\\overline{PA}$ 平分 $\\angle  BAD$，$\\overline{QA}$ 平分 $\\angle  CAD$，若 $\\overline{CQ}=8$，$\\overline{AD}=15$，則 $\\overline{BP}=$ ________ 。",
+   "answer": [
+    "$\\frac{225}{8}$"
+   ],
+   "solution": "角平分線上的點到兩邊等距離，$\\overline{PD}=\\overline{BP}$、$\\overline{QD}=\\overline{CQ}=8$。兩條角平分線的夾角 $\\angle PAQ=90^{\\circ}$。設 $\\overline{BP}=x$，$\\overline{PA}^2=x^2+15^2$，$\\overline{QA}^2=8^2+15^2$，兩者相加等於 $(x+8)^2$，$16x=450$，$x=\\frac{225}{8}$。",
+   "figure": "mingdao-112-2-g8-1/2-6.png"
+  },
+  {
+   "s": 2,
+   "n": 7,
+   "stem": "棋棋在公園裡散步，從一點 $O$ 出發，面向正東方走 $1$ 公尺後就向左轉 $6{0}^{\\circ}$，然後再向前走 $1$ 公尺後又向左轉 $6{0}^{\\circ}$，$\\cdots \\cdots$，以此類推。當棋棋走了 $2024$ 公尺時，她距離出發點 $O$ ________ 公尺。",
+   "answer": [
+    "$\\sqrt{3}$"
+   ],
+   "solution": "每走 6 公尺就繞完一個正六邊形回到 $O$。$2024\\div 6$ 餘 2，只看 2 公尺後的位置。兩段各 1 公尺，夾角 $120^{\\circ}$，距離是 $\\sqrt{3}$ 公尺。"
+  },
+  {
+   "s": 3,
+   "n": 1,
+   "stem": "試利用尺規作圖完成以下圖形（每小題 2 分）：\n(1) 給定線段 $\\overline{AB}$，取一點 $C$ 作一正三角形 $ABC$。\n(2) 若 $\\angle  A=9{0}^{\\circ}$，作 $\\angle  BAC=7{5}^{\\circ}$。",
+   "answer": [
+    "作圖步驟如下"
+   ],
+   "solution": "(1) 分別以 $A$、$B$ 為圓心，$\\overline{AB}$ 為半徑畫弧，兩弧交於 $C$，連 $\\overline{AC}$、$\\overline{BC}$。(2) $75^{\\circ}=60^{\\circ}+15^{\\circ}$。以直角的一邊作正三角形，得到 $60^{\\circ}$，剩下的 $30^{\\circ}$ 作角平分線，平分線和原來那一邊的夾角就是 $75^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-1/3-1.png",
+   "wide": true
+  },
+  {
+   "s": 3,
+   "n": 2,
+   "stem": "豪豪、棋棋、芃芃三人討論如何用尺規作圖作出 $\\sqrt{a}$ 單位的線段。豪豪說：也許能使用直角三角形的公式－畢氏定理 ${a}^{2}={b}^{2}+{c}^{2} \\Rightarrow  a=\\sqrt{{b}^{2}+{c}^{2}}$。棋棋說：豪豪的意思是，如果我想作出 $\\sqrt{13}$ 單位，因為 $13={2}^{2}+{3}^{2} \\Rightarrow  \\sqrt{13}=\\sqrt{{2}^{2}+{3}^{2}}$。芃芃說：所以我只要畫出兩股長分別為 $2$ 單位和 $3$ 單位的直角三角形，那斜邊的長度就是我想要的 $\\sqrt{13}$ 單位了！如附圖，已知 $34={3}^{2}+{5}^{2}$ 且 $\\overline{AB}=1$ 單位，試利用尺規作圖在直線 $L$ 上取 $C$、$D$ 滿足 $\\overline{CD}=\\sqrt{34}$ 單位。（3 分）",
+   "answer": [
+    "作圖步驟如下"
+   ],
+   "solution": "在 $L$ 上取一點 $O$，作過 $O$ 的垂線。以 $\\overline{AB}$ 為單位，在垂線上連續截 3 次得 $P$，在 $L$ 上連續截 5 次得 $C$，$\\overline{PC}=\\sqrt{34}$。再以 $C$ 為圓心、$\\overline{PC}$ 為半徑畫弧，交 $L$ 於 $D$，$\\overline{CD}=\\sqrt{34}$。",
+   "figure": "mingdao-112-2-g8-1/3-2.svg",
+   "wide": true
+  }
+ ]
+}
