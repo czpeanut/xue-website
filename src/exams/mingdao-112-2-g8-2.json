@@ -234,7 +234,13 @@
   {
    "s": 2,
    "n": 8,
-   "hold": true
+   "stem": "如圖，平行四邊形 $ABCD$ 中，$\\overline{BD}$ 平分 $\\angle  ABC$ 且 $\\overline{EA}\\perp \\overline{AD}$。若 $\\overline{ED}=10$，$\\overline{EA}=6$，則平行四邊形 $ABCD$ 的周長為 ________ 。",
+   "answer": [
+    "$32$"
+   ],
+   "solution": "$\\angle ABD=\\angle DBC=\\angle ADB$，所以 $\\overline{AB}=\\overline{AD}$，四邊都相等。$\\overline{AD}=\\sqrt{10^2-6^2}=8$，周長 $=4\\times 8=32$。",
+   "fixed": true,
+   "figure": "mingdao-112-2-g8-2/2-8.png"
   },
   {
    "s": 2,
@@ -298,7 +304,14 @@
   {
    "s": 3,
    "n": 2,
-   "hold": true
+   "stem": "如圖，矩形 $ABCD$ 的長為 $8$，寬為 $6$，$E$、$F$ 分別在 $\\overline{AB}$、$\\overline{BC}$ 上，連接 $\\overline{DE}$、$\\overline{EF}$、$\\overline{DF}$。如果 ${S}_{1}$、${S}_{2}$、${S}_{3}$、${S}_{4}$ 這四個區域面積滿足 ${S}_{1}={S}_{2}=\\frac{1}{2}({S}_{3}+{S}_{4})$，則 ${S}_{4}$ 的面積為 ________ 。",
+   "answer": [
+    "$18$"
+   ],
+   "solution": "矩形面積 $48$，$S_1+S_2=S_3+S_4=24$，所以 $S_1=S_2=12$。$\\frac{1}{2}\\times 6\\times\\overline{AE}=12$，$\\overline{AE}=4$，$\\overline{BE}=4$。$\\frac{1}{2}\\times 8\\times\\overline{CF}=12$，$\\overline{CF}=3$，$\\overline{BF}=3$。$S_3=\\frac{1}{2}\\times 4\\times 3=6$，$S_4=24-6=18$。",
+   "fixed": true,
+   "note": "重畫附圖，並補上 $E$、$F$ 兩點的位置。",
+   "figure": "mingdao-112-2-g8-2/3-2.svg"
   },
   {
    "s": 3,
@@ -343,7 +356,13 @@
   {
    "s": 3,
    "n": 7,
-   "hold": true
+   "stem": "如圖，$ABCD$ 為正方形，$\\triangle  ADE$ 為正三角形，$\\overline{AC}$ 與 $\\overline{DE}$ 交於 $F$ 點，若 $\\overline{AB}=2$，則 $\\triangle  CDF$ 的面積為 ________ 。",
+   "answer": [
+    "$\\sqrt{3}-1$"
+   ],
+   "solution": "從 $F$ 作 $\\overline{CD}$ 的垂線 $\\overline{FH}$，設長度是 $h$。$\\angle FCD=45^{\\circ}$，$\\overline{CH}=h$。$\\angle FDC=90^{\\circ}-60^{\\circ}=30^{\\circ}$，$\\overline{DH}=\\sqrt{3}h$。$h+\\sqrt{3}h=2$，$h=\\sqrt{3}-1$，面積 $=\\frac{1}{2}\\times 2\\times h=\\sqrt{3}-1$。",
+   "fixed": true,
+   "figure": "mingdao-112-2-g8-2/3-7.png"
   },
   {
    "s": 4,

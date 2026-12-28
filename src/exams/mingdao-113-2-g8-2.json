@@ -260,7 +260,15 @@
   {
    "s": 2,
    "n": 19,
-   "hold": true
+   "stem": "如右圖，四邊形 $ABCD$ 為平行四邊形，且 $\\overline{AB} \\parallel  \\overline{EF}$，$G$ 點在 $\\overline{AB}$ 上。已知 $\\overline{AB} = 16$、$\\overline{BF} = 8$、$\\overline{DE} = 2$，且 $\\angle  ADC = 12{0}^{\\circ}$，則四邊形 $DEGF$ 的面積為 ________。",
+   "answer": [
+    "$40\\sqrt{3}$"
+   ],
+   "solution": "$\\overline{EF}=\\overline{AB}=16$，$\\angle A=60^{\\circ}$，$\\overline{AE}=\\overline{BF}=8$。$D$ 到 $\\overline{EF}$ 的距離是 $2\\times\\frac{\\sqrt{3}}{2}=\\sqrt{3}$，$G$ 到 $\\overline{EF}$ 的距離是 $8\\times\\frac{\\sqrt{3}}{2}=4\\sqrt{3}$。面積 $=\\frac{1}{2}\\times 16\\times(\\sqrt{3}+4\\sqrt{3})$ $=40\\sqrt{3}$。",
+   "fixed": true,
+   "note": "補上「$G$ 點在 $\\overline{AB}$ 上」，並重畫附圖。",
+   "figure": "mingdao-113-2-g8-2/2-19.svg",
+   "wide": true
   },
   {
    "s": 2,

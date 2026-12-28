@@ -418,7 +418,14 @@
   {
    "s": 3,
    "n": 5,
-   "hold": true
+   "stem": "如右圖，$ABCD$、$BEFG$、$CEHI$ 和 $APQR$ 皆為正方形，$P$ 在直線 $AF$ 上，$D$ 在 $\\overline{PQ}$ 上，若正方形 $BEFG$ 和正方形 $CEHI$ 的面積分別為 $60$ 和 $15$，則正方形 $APQR$ 的面積為 ________。",
+   "answer": [
+    "$108$"
+   ],
+   "solution": "$\\overline{BE}=2\\sqrt{15}$，$\\overline{EC}=\\sqrt{15}$，所以 $\\overline{AD}=\\overline{AB}=3\\sqrt{15}$，$\\overline{AG}=\\sqrt{15}$，$\\overline{GF}=2\\sqrt{15}$。$\\angle P=90^{\\circ}$，$\\angle DAP=\\angle AFG$，所以 $\\triangle APD\\sim\\triangle FGA$，$\\overline{AP}:\\overline{PD}:\\overline{AD}=2:1:\\sqrt{5}$。$\\overline{AP}^2=\\frac{4}{5}\\times 135=108$。",
+   "fixed": true,
+   "note": "補上 $P$、$D$ 的位置，並重畫附圖。",
+   "figure": "mingdao-111-1-g9-3/3-5.svg"
   }
  ]
 }

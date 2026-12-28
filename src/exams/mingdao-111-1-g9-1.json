@@ -243,7 +243,15 @@
   {
    "s": 3,
    "n": 2,
-   "hold": true
+   "stem": "圓心為 $O$，半徑分別為 $1$ 與 $2$ 的兩半圓，如右圖所示，$A$ 為小半圓與 $\\overline{OC}$ 的交點，$\\overline{AR} \\perp  \\overline{OC}$，$\\overline{OR}$ 交兩半圓於 $P$ 與 $Q$，$\\overline{QC} \\perp  \\overline{OR}$，則 ${\\overline{OC}}^{2} - 4{\\overline{AR}}^{2}$ 的值為 ________。",
+   "answer": [
+    "$4$"
+   ],
+   "solution": "$\\overline{OA}=1$，$\\overline{OQ}=2$。$\\triangle OAR$ 和 $\\triangle OQC$ 都有直角，又共用 $\\angle O$，所以相似，$\\overline{OR}:\\overline{OC}=1:2$，$\\overline{OC}=2\\overline{OR}$。所求 $=4(\\overline{OR}^2-\\overline{AR}^2)$ $=4\\overline{OA}^2=4$。",
+   "fixed": true,
+   "note": "補上「$A$ 為小半圓與 $\\overline{OC}$ 的交點」，並重畫附圖。",
+   "figure": "mingdao-111-1-g9-1/3-2.svg",
+   "wide": true
   },
   {
    "s": 3,

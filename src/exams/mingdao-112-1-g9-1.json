@@ -519,7 +519,31 @@
   {
    "s": 1,
    "n": 19,
-   "hold": true
+   "stem": "如圖，正五邊形 $EFIHG$ 中有兩邊恰好與圓 $O$ 相切於 $I$ 和 $G$ 兩點，且 $M$ 為圓 $O$ 上一點，試求 $\\angle  IMG$ 的度數為何？",
+   "answer": [
+    "B"
+   ],
+   "solution": "連 $\\overline{OI}$、$\\overline{OG}$，切線和半徑垂直。五邊形 $OIFEG$ 中，$\\angle F=\\angle E=108^{\\circ}$，$\\angle IOG=540^{\\circ}-2\\times 90^{\\circ}-2\\times 108^{\\circ}$ $=144^{\\circ}$。$M$ 在劣弧上，$\\angle IMG$ 對的是優弧，$\\angle IMG=\\frac{1}{2}(360^{\\circ}-144^{\\circ})$ $=108^{\\circ}$。",
+   "fixed": true,
+   "options": [
+    [
+     "A",
+     "$72$ 度"
+    ],
+    [
+     "B",
+     "$108$ 度"
+    ],
+    [
+     "C",
+     "$126$ 度"
+    ],
+    [
+     "D",
+     "$144$ 度"
+    ]
+   ],
+   "figure": "mingdao-112-1-g9-1/1-19.png"
   },
   {
    "s": 1,

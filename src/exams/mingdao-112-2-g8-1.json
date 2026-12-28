@@ -35,7 +35,12 @@
   {
    "s": 1,
    "n": 2,
-   "hold": true
+   "stem": "若 $\\angle  A$ 的餘角與 $\\angle  A$ 補角的比為 $3:8$，則 $\\angle  A=$ ________ 度。",
+   "answer": [
+    "$36$"
+   ],
+   "solution": "$(90-A):(180-A)=3:8$，$720-8A=540-3A$，$A=36$。",
+   "fixed": true
   },
   {
    "s": 1,
@@ -135,7 +140,13 @@
   {
    "s": 1,
    "n": 13,
-   "hold": true
+   "stem": "如附圖，$\\triangle  ABG$ 和五邊形 $CDEFG$ 的 $B$、$G$、$C$ 三點共線，且 $A$、$G$、$F$ 三點共線。若 $\\angle  BGF=9{5}^{\\circ}$，則 $\\angle  A+\\angle  B+\\angle  C+\\angle  D+\\angle  E+\\angle  F=$ ________ 度。",
+   "answer": [
+    "$550$"
+   ],
+   "solution": "$\\angle AGB=180^{\\circ}-95^{\\circ}=85^{\\circ}$，$\\angle A+\\angle B=95^{\\circ}$。五邊形的 $\\angle CGF=85^{\\circ}$，其餘四個內角和是 $540^{\\circ}-85^{\\circ}=455^{\\circ}$。合計 $95^{\\circ}+455^{\\circ}=550^{\\circ}$。",
+   "fixed": true,
+   "figure": "mingdao-112-2-g8-1/1-13.png"
   },
   {
    "s": 1,
@@ -160,12 +171,25 @@
   {
    "s": 1,
    "n": 16,
-   "hold": true
+   "stem": "如附圖，$\\triangle  ABC$ 中，$\\overline{BD}$ 為 $\\angle  ABC$ 的角平分線，$\\overline{CD}$ 為 $\\angle  ACB$ 的角平分線，$\\overline{DE}\\perp \\overline{BC}$。若 $\\overline{AB}=15$，$\\overline{AC}=14$，$\\overline{BC}=13$，$\\overline{DE}=4$，則 $\\triangle  ABC$ 面積為 ________ 。",
+   "answer": [
+    "$84$"
+   ],
+   "solution": "$D$ 是兩條角平分線的交點，到三邊的距離都是 $4$。面積 $=\\frac{1}{2}\\times 4\\times(15+14+13)$ $=84$。",
+   "fixed": true,
+   "note": "三邊長由 $13$、$12$、$10$ 改為 $15$、$14$、$13$，$\\overline{DE}$ 由 $\\frac{12}{5}$ 改為 $4$，並重畫附圖。",
+   "figure": "mingdao-112-2-g8-1/1-16.svg"
   },
   {
    "s": 1,
    "n": 17,
-   "hold": true
+   "stem": "如附圖，直角 $\\triangle  ABC$ 中，分別以 $\\overline{AB}$、$\\overline{AC}$ 為邊長作正方形 $ABGF$ 及正方形 $ACDE$，若 $\\overline{BC}=7$，$\\overline{AB}=12$，求 $\\triangle  ABE$ 的面積 $=$ ________ 。",
+   "answer": [
+    "$72$"
+   ],
+   "solution": "從 $E$ 作直線 $AB$ 的垂線，垂足是 $K$。$\\overline{AE}=\\overline{AC}$，$\\angle EAK=\\angle ACB$，所以 $\\triangle EKA\\cong\\triangle ABC$（AAS），$\\overline{EK}=\\overline{AB}=12$。面積 $=\\frac{1}{2}\\times 12\\times 12=72$。",
+   "fixed": true,
+   "figure": "mingdao-112-2-g8-1/1-17.png"
   },
   {
    "s": 1,
@@ -201,7 +225,13 @@
   {
    "s": 2,
    "n": 3,
-   "hold": true
+   "stem": "在等腰 $\\triangle  ABC$ 中，$L$ 為 $\\overline{AB}$ 的垂直平分線，且交 $\\overline{AC}$、$\\overline{AB}$ 於 $D$、$E$ 兩點。若 $\\overline{AB}=\\overline{AC}=12$，$\\overline{AD}=10$，則四邊形 $EBCD$ 面積為 ________ 。",
+   "answer": [
+    "$33.6$"
+   ],
+   "solution": "$\\overline{AE}=6$，$\\overline{DE}=\\sqrt{10^2-6^2}=8$，$\\triangle ADE=24$，$\\triangle ABD=48$。$\\overline{AD}:\\overline{AC}=10:12$，$\\triangle ABC=48\\times\\frac{12}{10}=57.6$。四邊形 $EBCD=57.6-24=33.6$。",
+   "fixed": true,
+   "figure": "mingdao-112-2-g8-1/2-3.png"
   },
   {
    "s": 2,

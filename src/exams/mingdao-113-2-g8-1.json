@@ -182,7 +182,14 @@
   {
    "s": 1,
    "n": 17,
-   "hold": true
+   "stem": "如附圖，$D$ 點在 $\\overline{BC}$ 上，分別以 $B$、$C$ 為圓心，$\\overline{BC}$、$\\overline{CD}$ 為半徑畫弧，兩弧交於 $A$ 點，已知 $\\overline{BC} = 10$，$\\overline{BD} = 2$，則 $\\triangle  ACD$ 的面積為 ________ 平方單位。",
+   "answer": [
+    "$\\frac{32\\sqrt{21}}{5}$"
+   ],
+   "solution": "$\\overline{AB}=\\overline{BC}=10$，$\\overline{AC}=\\overline{CD}=8$。以 $\\overline{AC}$ 為底，等腰 $\\triangle ABC$ 的高是 $\\sqrt{10^2-4^2}=2\\sqrt{21}$，面積 $8\\sqrt{21}$。$\\overline{CD}:\\overline{BC}=8:10$，$\\triangle ACD=\\frac{4}{5}\\times 8\\sqrt{21}$ $=\\frac{32\\sqrt{21}}{5}$。",
+   "fixed": true,
+   "note": "刪除「$\\overline{AD}$ 為整數」這個和其他條件衝突的敘述。",
+   "figure": "mingdao-113-2-g8-1/1-17.png"
   },
   {
    "s": 1,
@@ -208,7 +215,15 @@
   {
    "s": 2,
    "n": 2,
-   "hold": true
+   "stem": "榲家今天上課時聽老師講解完「全等三角形（congruent triangles）」，回家想試著利用之前學到的「尺規作圖」以及剛學會的「三角形全等性質」自己畫出一模一樣的三角形，於是在家找到了一塊三角板，將其外框描繪下來如附圖一所示，試回答下列問題：\n(1) 若榲家使用尺規作圖並利用 $\\overline{AB}$、$\\overline{AC}$ 以及 $\\angle  B = 9{0}^{\\circ}$ 畫出一模一樣的三角形，請問榲家是利用哪一種三角形全等性質？（1 分）\n(2) 承上題，榲家將畫完的兩個全等三角形放在一起如附圖二所示，已知 $D$、$C$ 分別為 $\\overline{AB}$、$\\overline{EF}$ 的中點，且 $\\overline{BG} = \\overline{HE}$，請試著按提示說明 $\\triangle  BDG \\cong  \\triangle  ECH$，並標示運用哪一種三角形全等性質。（3 分）",
+   "answer": [
+    "(1) RHS",
+    "(2) SAS，說明見解析"
+   ],
+   "solution": "(1) $\\angle B$ 是直角，$\\overline{AC}$ 是斜邊，$\\overline{AB}$ 是一股，所以是 RHS。(2) 兩個三角形全等，$\\overline{AB}=\\overline{EF}$。$D$、$C$ 是中點，所以 $\\overline{BD}=\\overline{EC}$。又 $\\angle B=\\angle E=90^{\\circ}$，$\\overline{BG}=\\overline{EH}$，所以 $\\triangle BDG\\cong\\triangle ECH$（SAS）。",
+   "fixed": true,
+   "note": "「$C$、$D$ 分別為中點」改為「$D$、$C$ 分別為中點」，和附圖一致。",
+   "figure": "mingdao-113-2-g8-1/2-2.png"
   },
   {
    "s": 3,
