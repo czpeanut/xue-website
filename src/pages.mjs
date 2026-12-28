@@ -63,7 +63,7 @@ ${cta(root, site, '不確定該選哪一班？', '帶孩子最近一次的考卷
 });
 
 const guidesOf = (c, guides) => (c.guides || []).map((s) => guides.find((g) => g.slug === s)).filter(Boolean);
-export const course = (c, { site, courses, guides }) => ({
+export const course = (c, { site, courses, guides, exams }) => ({
   path: `courses/${c.slug}/`, h1: c.h1, crumb: c.name, crumbs: [['課程介紹', 'courses/']], title: c.title, desc: c.desc,
   ld: (url) => [{ '@type': 'Course', name: c.name, description: c.desc, url, inLanguage: 'zh-Hant-TW', provider: { '@id': `${site.url}/#mingdao` }, audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: c.who } }],
   body: (root) => `
@@ -72,6 +72,7 @@ export const course = (c, { site, courses, guides }) => ({
 <article class="prose">
 ${c.sections.map((s) => `<section><h2>${s.h}</h2>${s.list ? `<ul>${s.list.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}${s.items ? s.items.map(([h, t]) => `<h3>${h}</h3><p>${t}</p>`).join('') : ''}${s.table ? `<div class="scroll"><table><thead><tr>${s.table.head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(([h, ...r]) => `<tr><th scope="row">${h}</th>${r.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</section>`).join('\n')}
 <section><h2>常見問題</h2>${faqList(c.faq)}</section>
+${c.slug === 'mingdao-junior' && exams.length ? `<section><h2>段考考古題</h2><p>歷年明道國中數學段考題，附答案與解析，可以線上看或列印。</p><p><a href="${root}exams/">看明道國中數學段考考古題</a></p></section>` : ''}
 ${guidesOf(c, guides).length ? `<section><h2>延伸閱讀</h2><ul>${guidesOf(c, guides).map((g) => `<li><a href="${root}news/${g.slug}/">${esc(g.title)}</a></li>`).join('')}</ul></section>` : ''}
 </article>
 <aside class="side"><h2>上課地點</h2><p><a href="${root}branches/mingdao/">明道校</a><br>${address(site.mingdao)}</p>${hoursTable(site.mingdao)}<p>居仁校的開班狀況，請洽 <a href="tel:${site.juren.phoneIntl}">${site.juren.phone}</a>。</p><p class="btns"><a class="btn" href="${root}contact/?course=${c.slug}">詢問這門課</a><a class="btn ghost" href="tel:${site.mingdao.phoneIntl}">${site.mingdao.phone}</a></p><h2>其他課程</h2><ul>${c.related.map((s) => courses.find((x) => x.slug === s)).map((x) => `<li><a href="${root}courses/${x.slug}/">${x.name}</a></li>`).join('')}</ul></aside>
