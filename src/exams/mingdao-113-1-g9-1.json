@@ -1,0 +1,684 @@
+{
+ "slug": "mingdao-113-1-g9-1",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 113,
+ "term": 1,
+ "grade": "國三",
+ "seq": 1,
+ "scope": "第四冊、第五冊 1-4 至 2-2",
+ "units": "數列與函數、三角形與平行四邊形、相似形的應用、圓",
+ "sections": [
+  {
+   "n": 1,
+   "name": "選擇題（第 1 至 13 題每題 4 分，第 14 至 25 題每題 3 分，共 88 分）"
+  },
+  {
+   "n": 2,
+   "name": "非選擇題（每題 6 分，共 12 分）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 1,
+   "stem": "若有一點 $P$ 在圓 $O$ 外，且量得 $\\overline{OP}=7$ 公分，則下列何者不可能為圓 $O$ 的直徑？",
+   "answer": [
+    "D"
+   ],
+   "solution": "$P$ 在圓外，半徑小於 7，直徑小於 14。",
+   "options": [
+    [
+     "A",
+     "$6$ 公分"
+    ],
+    [
+     "B",
+     "$7$ 公分"
+    ],
+    [
+     "C",
+     "$13$ 公分"
+    ],
+    [
+     "D",
+     "$15$ 公分"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 2,
+   "stem": "若一三角形的三內角度數比為 $1:2:3$，則以此三角形之三邊長為邊，各作一個正三角形，其周長之比為何？",
+   "answer": [
+    "B"
+   ],
+   "solution": "三內角是 $30^{\\circ}$、$60^{\\circ}$、$90^{\\circ}$，三邊比 $1:\\sqrt{3}:2$，正三角形的周長比相同。",
+   "options": [
+    [
+     "A",
+     "$1:2:3$"
+    ],
+    [
+     "B",
+     "$1:\\sqrt{3}:2$"
+    ],
+    [
+     "C",
+     "$1:\\sqrt{2}:\\sqrt{3}$"
+    ],
+    [
+     "D",
+     "$1:4:9$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 3,
+   "stem": "兩同心圓中，若 $\\overset{\\frown}{AB}$ 的長為 $12\\pi$ 公分，$\\overset{\\frown}{CD}$ 的長為 $8\\pi$ 公分，小圓的半徑為 $24$ 公分，則大圓的半徑為多少公分？",
+   "answer": [
+    "C"
+   ],
+   "solution": "圓心角相同，弧長和半徑成正比，$24\\times\\frac{12}{8}=36$。",
+   "options": [
+    [
+     "A",
+     "$30$ 公分"
+    ],
+    [
+     "B",
+     "$32$ 公分"
+    ],
+    [
+     "C",
+     "$36$ 公分"
+    ],
+    [
+     "D",
+     "$40$ 公分"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-3.png"
+  },
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "如圖，${L}_{1} \\parallel  {L}_{2}$，且 ${L}_{1}$ 與 ${L}_{2}$ 距離為 $4$。若 $\\overline{DE}=2$，$\\overline{BC}=6$，則 $\\triangle  ABC$ 面積為多少平方單位？",
+   "answer": [
+    "A"
+   ],
+   "solution": "$\\overline{DE}:\\overline{BC}=1:3$。設 $\\triangle ABC$ 的高是 $h$，$\\frac{h-4}{h}=\\frac{1}{3}$，$h=6$，面積 18。",
+   "options": [
+    [
+     "A",
+     "$18$"
+    ],
+    [
+     "B",
+     "$20$"
+    ],
+    [
+     "C",
+     "$22$"
+    ],
+    [
+     "D",
+     "$24$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-4.png"
+  },
+  {
+   "s": 1,
+   "n": 5,
+   "stem": "如圖，原點為圓 $O$ 之圓心，圓 $O$ 的半徑為 $1$，自 $A$ 點 $(2,0)$ 作圓 $O$ 的切線，切點為 $B(a,b)$，則 $\\frac{b}{a}=$？",
+   "answer": [
+    "D"
+   ],
+   "solution": "$\\frac{b}{a}=\\tan\\angle BOA$。$\\overline{OB}=1$、$\\overline{OA}=2$、$\\angle OBA=90^{\\circ}$，$\\angle BOA=60^{\\circ}$。",
+   "options": [
+    [
+     "A",
+     "$\\sin 4{5}^{\\circ}$"
+    ],
+    [
+     "B",
+     "$\\sin 6{0}^{\\circ}$"
+    ],
+    [
+     "C",
+     "$\\cos 6{0}^{\\circ}$"
+    ],
+    [
+     "D",
+     "$\\tan 6{0}^{\\circ}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-5.png"
+  },
+  {
+   "s": 1,
+   "n": 6,
+   "stem": "如圖，在距離牆面 $3$ 公尺處的地面上垂直立一根 $2.5$ 公尺長的竹竿，此時，地面上的影長恰好為 $3$ 公尺。若同時在距離牆面 $8$ 公尺遠的地面有一盞長為 $10$ 公尺的路燈，則路燈在牆面上的影長為多少公尺？",
+   "answer": [
+    "B"
+   ],
+   "solution": "影子落在牆上時，8 公尺的水平距離對應 $8\\times\\frac{2.5}{3}=\\frac{20}{3}$ 公尺的高度。$10-\\frac{20}{3}=3\\frac{1}{3}$ 公尺。",
+   "options": [
+    [
+     "A",
+     "$3$"
+    ],
+    [
+     "B",
+     "$3\\frac{1}{3}$"
+    ],
+    [
+     "C",
+     "$4$"
+    ],
+    [
+     "D",
+     "$4\\frac{2}{3}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-6.png"
+  },
+  {
+   "s": 1,
+   "n": 7,
+   "stem": "如圖，直線 $L$ 為 $y=ax+b$ 的圖形，直線 $M$ 為 $y=cx+d$ 的圖形，且直線 $L$ 與直線 $M$ 相交於 $P(-4,2)$，則下列何者正確？",
+   "answer": [
+    "C"
+   ],
+   "solution": "兩直線都過 $(-4,2)$，$-4a+b=2$、$-4c+d=2$，乘積 4。$x=-3$ 時 $L$ 在上面，$x=-5$ 時 $M$ 在上面，(A)、(B) 都錯。$b$ 和 $d$ 是兩線和 $y$ 軸的交點，不相等。",
+   "options": [
+    [
+     "A",
+     "$-3a+b<-3c+d$"
+    ],
+    [
+     "B",
+     "$-5a+b>-5c+d$"
+    ],
+    [
+     "C",
+     "$(-4a+b)\\times (-4c+d)=4$"
+    ],
+    [
+     "D",
+     "$b-d=0$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-7.png"
+  },
+  {
+   "s": 1,
+   "n": 8,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 9,
+   "stem": "下圖有 $6$ 個三角形不慎被汙損了，請問哪一個三角形可以根據全等的性質進行還原？",
+   "answer": [
+    "D"
+   ],
+   "solution": "(6) 看得到兩個角，兩角的夾邊也能由兩個頂點確定，可以用 ASA 還原。",
+   "options": [
+    [
+     "A",
+     "(1)，$SAS$"
+    ],
+    [
+     "B",
+     "(4)，$SSS$"
+    ],
+    [
+     "C",
+     "(5)，$SAS$"
+    ],
+    [
+     "D",
+     "(6)，$ASA$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-9.png",
+   "wide": true
+  },
+  {
+   "s": 1,
+   "n": 10,
+   "stem": "如圖，圓 $O$ 中，$\\overline{AB}$ 為直徑，直線 $L$ 切圓 $O$ 於 $C$ 點，且交 $\\overrightarrow{BA}$ 於 $D$ 點。若 $\\angle  1=3\\angle  2$，則 $\\angle  1=$？",
+   "answer": [
+    "A"
+   ],
+   "solution": "設 $\\angle 2=x$，$\\angle OCD=90^{\\circ}$，$\\angle COD=90^{\\circ}-x$，$\\angle B=\\frac{90^{\\circ}-x}{2}$。$\\angle 1=\\angle 2+\\angle B$，$3x=x+\\frac{90^{\\circ}-x}{2}$，$x=18^{\\circ}$，$\\angle 1=54^{\\circ}$。",
+   "options": [
+    [
+     "A",
+     "$5{4}^{\\circ}$"
+    ],
+    [
+     "B",
+     "$5{6}^{\\circ}$"
+    ],
+    [
+     "C",
+     "$6{0}^{\\circ}$"
+    ],
+    [
+     "D",
+     "$6{2}^{\\circ}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-10.svg"
+  },
+  {
+   "s": 1,
+   "n": 11,
+   "stem": "如圖，$\\overline{AB}$ 為圓 $O$ 的一弦，過 $B$ 點作圓 $O$ 的切線與 $\\overline{AB}$ 的中垂線相交於 $P$。若圓 $O$ 的半徑為 $8$，$\\overline{PB}=15$，則 $\\overline{AB}=$？",
+   "answer": [
+    "B"
+   ],
+   "solution": "$\\angle PBO=90^{\\circ}$，$\\overline{PO}=17$。$\\overline{AB}$ 的一半是 $\\frac{8\\times 15}{17}=\\frac{120}{17}$，$\\overline{AB}=\\frac{240}{17}$。",
+   "options": [
+    [
+     "A",
+     "$\\frac{120}{17}$"
+    ],
+    [
+     "B",
+     "$\\frac{240}{17}$"
+    ],
+    [
+     "C",
+     "$\\frac{120}{15}$"
+    ],
+    [
+     "D",
+     "$\\frac{240}{15}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-11.png"
+  },
+  {
+   "s": 1,
+   "n": 12,
+   "stem": "如圖，有一圓 $P$ 在坐標平面上，圓心為 $P$，原點 $O$ 恰為弦 $\\overline{AB}$ 的中點，若 $\\overline{AB}=6$，$\\overline{OE}=1$，則 $D$ 點的坐標為何？",
+   "answer": [
+    "C"
+   ],
+   "solution": "$\\overline{DE}$ 是直徑，$\\overline{OA}\\times\\overline{OB}=\\overline{OE}\\times\\overline{OD}$，$3\\times 3=1\\times\\overline{OD}$，$\\overline{OD}=9$。",
+   "options": [
+    [
+     "A",
+     "$(0,-4)$"
+    ],
+    [
+     "B",
+     "$(0,-6)$"
+    ],
+    [
+     "C",
+     "$(0,-9)$"
+    ],
+    [
+     "D",
+     "$(0,-12)$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-12.png"
+  },
+  {
+   "s": 1,
+   "n": 13,
+   "stem": "如圖，甲、乙均是邊長為 $2$ 的正三角形，丙為梯形，若甲、乙、丙的一邊同在直線 $L$ 上，且甲、乙的面積和等於丙的面積，則 $\\overline{AB}=$？",
+   "answer": [
+    "D"
+   ],
+   "solution": "設 $\\overline{AB}=x$，丙的上底是 $x+2$，高 $\\sqrt{3}$。$\\frac{(2x+2)\\sqrt{3}}{2}=2\\sqrt{3}$，$x=1$。",
+   "options": [
+    [
+     "A",
+     "$\\frac{1}{2}$"
+    ],
+    [
+     "B",
+     "$\\frac{3}{5}$"
+    ],
+    [
+     "C",
+     "$\\frac{3}{4}$"
+    ],
+    [
+     "D",
+     "$1$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-13.png",
+   "wide": true
+  },
+  {
+   "s": 1,
+   "n": 14,
+   "stem": "小翊的爸爸連續 $n$ 天給他零用錢，而且這 $n$ 天所給的錢數恰好成一等差數列。已知最初兩天給的零用錢的和為 $100$ 元，最後兩天給的零用錢的和為 $300$ 元，且這 $n$ 天給的零用錢總數為 $1200$ 元，則 $n=$？",
+   "answer": [
+    "D"
+   ],
+   "solution": "前兩天和後兩天共 400 元，所以首末兩天的和是 200 元。$\\frac{200n}{2}=1200$，$n=12$。",
+   "options": [
+    [
+     "A",
+     "$9$"
+    ],
+    [
+     "B",
+     "$10$"
+    ],
+    [
+     "C",
+     "$11$"
+    ],
+    [
+     "D",
+     "$12$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 15,
+   "stem": "已知等腰梯形 $ABCD$ 有一內切圓，若 $\\overline{AB}=10$，$\\overline{BC}=x$，$\\overline{CD}=10$，$\\overline{AD}=x+12$，則此等腰梯形 $ABCD$ 面積為多少平方單位？",
+   "answer": [
+    "C"
+   ],
+   "solution": "兩雙對邊的和相等，$x+x+12=20$，$x=4$。上底 4、下底 16、腰 10，高 $\\sqrt{10^2-6^2}=8$，面積 80。",
+   "options": [
+    [
+     "A",
+     "$60$"
+    ],
+    [
+     "B",
+     "$72$"
+    ],
+    [
+     "C",
+     "$80$"
+    ],
+    [
+     "D",
+     "$96$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 16,
+   "stem": "如圖，$A$、$B$、$C$ 三點皆在圓 $O$ 上，若 $\\angle  ACB=13{5}^{\\circ}$，且圓 $O$ 的半徑為 $6$，則 $\\overline{AB}=$？",
+   "answer": [
+    "B"
+   ],
+   "solution": "$\\angle ACB=135^{\\circ}$，所對的大弧是 $270^{\\circ}$，$\\angle AOB=90^{\\circ}$，$\\overline{AB}=6\\sqrt{2}$。",
+   "options": [
+    [
+     "A",
+     "$6$"
+    ],
+    [
+     "B",
+     "$6\\sqrt{2}$"
+    ],
+    [
+     "C",
+     "$8$"
+    ],
+    [
+     "D",
+     "$8\\sqrt{2}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-16.png"
+  },
+  {
+   "s": 1,
+   "n": 17,
+   "hold": true
+  },
+  {
+   "s": 1,
+   "n": 18,
+   "stem": "老師準備 $15$ 根等長的木棒，請小惠用全部的木棒排成一個 $\\triangle  ABC$，且不可以折斷木棒，並要求在 $\\triangle  ABC$，三邊長滿足 $\\overline{AB}>\\overline{BC}>\\overline{CA}$ 的關係。請問按照老師提出的條件，小惠最多可排出多少組不同的三角形？",
+   "answer": [
+    "A"
+   ],
+   "solution": "周長 15，最長邊小於 7.5。三邊都不同的有 $(7,6,2)$、$(7,5,3)$、$(6,5,4)$，共 3 組。",
+   "options": [
+    [
+     "A",
+     "$3$"
+    ],
+    [
+     "B",
+     "$4$"
+    ],
+    [
+     "C",
+     "$5$"
+    ],
+    [
+     "D",
+     "$6$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 19,
+   "stem": "利用兩個全等的直角三角形和一個矩形拼成一個等腰梯形 $ABCD$，如圖所示，其中上底 $\\overline{AD}$、高 $\\overline{AH}$、下底 $\\overline{BC}$ 的長度恰好是一個公差為 $1$ 的等差數列，且兩腰長 $\\overline{AB}+\\overline{CD}=10\\sqrt{2}$。請問等腰梯形 $ABCD$ 的面積為多少平方單位？",
+   "answer": [
+    "D"
+   ],
+   "solution": "設 $\\overline{AH}=x$，上底 $x-1$、下底 $x+1$，$\\overline{BH}=1$。腰長 $5\\sqrt{2}$，$x^2+1=50$，$x=7$。面積 $\\frac{(6+8)\\times 7}{2}=49$。",
+   "options": [
+    [
+     "A",
+     "$25$"
+    ],
+    [
+     "B",
+     "$36$"
+    ],
+    [
+     "C",
+     "$36\\sqrt{2}$"
+    ],
+    [
+     "D",
+     "$49$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-19.png"
+  },
+  {
+   "s": 1,
+   "n": 20,
+   "stem": "如下圖，若 $\\angle  E=3{8}^{\\circ}$，$\\angle  F=3{2}^{\\circ}$，則 $\\angle  A$ 的度數為何？",
+   "answer": [
+    "A"
+   ],
+   "solution": "$\\angle FCD=\\angle A$（圓內接四邊形），$\\angle FDC=\\angle A+\\angle E$（外角）。$\\triangle FCD$ 內角和，$2\\angle A+38^{\\circ}+32^{\\circ}=180^{\\circ}$，$\\angle A=55^{\\circ}$。",
+   "options": [
+    [
+     "A",
+     "$5{5}^{\\circ}$"
+    ],
+    [
+     "B",
+     "$6{0}^{\\circ}$"
+    ],
+    [
+     "C",
+     "$6{5}^{\\circ}$"
+    ],
+    [
+     "D",
+     "$7{0}^{\\circ}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-20.svg"
+  },
+  {
+   "s": 1,
+   "n": 21,
+   "stem": "如圖，$\\overset{\\frown}{AB}$ 是半圓，$O$ 為 $\\overline{AB}$ 中點，$C$、$D$ 兩點在 $\\overset{\\frown}{AB}$ 上，且 $\\overline{AD}\\parallel \\overline{OC}$，連接 $\\overline{BC}$、$\\overline{BD}$。若 $\\overset{\\frown}{CD}=6{2}^{\\circ}$，則 $\\overset{\\frown}{AD}$ 的度數為何？",
+   "answer": [
+    "C"
+   ],
+   "solution": "$\\angle COD=62^{\\circ}$，$\\overline{AD}\\parallel\\overline{OC}$，內錯角 $\\angle ADO=62^{\\circ}$。$\\overline{OA}=\\overline{OD}$，$\\angle AOD=180^{\\circ}-124^{\\circ}=56^{\\circ}$。",
+   "options": [
+    [
+     "A",
+     "$4{8}^{\\circ}$"
+    ],
+    [
+     "B",
+     "$5{0}^{\\circ}$"
+    ],
+    [
+     "C",
+     "$5{6}^{\\circ}$"
+    ],
+    [
+     "D",
+     "$6{0}^{\\circ}$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-21.png"
+  },
+  {
+   "s": 1,
+   "n": 22,
+   "stem": "課堂上，老師為了加強學生尺規作圖的印象，請小惠上臺使用教具，依下列步驟在黑板上畫出圖形：（1）步驟一：畫一直線 $L$，並在 $L$ 上取相異兩點 $A$、$B$。（2）步驟二：分別以 $A$、$B$ 兩點為圓心，$\\overline{AB}$ 長為半徑畫弧，兩弧交於 $P$、$Q$ 兩點。（3）步驟三：以 $P$ 點為圓心，$\\overline{PQ}$ 長為半徑畫弧，交 $L$ 於 $C$、$D$ 兩點。（4）步驟四：分別以 $C$、$D$ 兩點為圓心，大於 $\\frac{1}{2}\\overline{CD}$ 的相同長度為半徑畫弧，兩弧交於 $E$ 點。（5）步驟五：連接 $\\overline{PE}$，交 $L$ 於 $M$ 點。請問依上述步驟完成作圖後，下列敘述何者正確？",
+   "answer": [
+    "D"
+   ],
+   "solution": "$\\overline{PC}=\\overline{PD}$、$\\overline{EC}=\\overline{ED}$，所以 $\\overline{PE}$ 是 $\\overline{CD}$ 的中垂線。",
+   "options": [
+    [
+     "A",
+     "$\\overline{PE}=\\overline{ED}$"
+    ],
+    [
+     "B",
+     "$\\triangle  APM$ 中，$\\frac{\\overline{AM}}{\\overline{PM}}=\\frac{1}{2}$"
+    ],
+    [
+     "C",
+     "$\\overline{CE}$ 必大於 $\\overline{CQ}$"
+    ],
+    [
+     "D",
+     "$\\overline{PE}$ 為 $\\overline{CD}$ 的中垂線"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-22.png"
+  },
+  {
+   "s": 1,
+   "n": 23,
+   "stem": "如圖，在 $\\triangle  ABC$ 中，$\\overline{AB}=\\overline{AC}=6$，$\\angle  A=9{0}^{\\circ}$，$D$ 為 $\\overline{AC}$ 的中點，$E$ 在 $\\overline{BC}$ 上，且 $\\overline{BD}\\perp \\overline{DE}$，則 $\\overline{DE}=$？",
+   "answer": [
+    "C"
+   ],
+   "solution": "過 $E$ 作 $\\overline{AC}$ 的垂線，垂足 $F$。$\\triangle ABD\\sim\\triangle FDE$，$\\overline{DF}:\\overline{EF}=2:1$。$\\angle C=45^{\\circ}$，$\\overline{FC}=\\overline{EF}$，$\\overline{DC}=3\\overline{EF}=3$，$\\overline{EF}=1$、$\\overline{DF}=2$，$\\overline{DE}=\\sqrt{5}$。",
+   "options": [
+    [
+     "A",
+     "$1$"
+    ],
+    [
+     "B",
+     "$\\sqrt{3}$"
+    ],
+    [
+     "C",
+     "$\\sqrt{5}$"
+    ],
+    [
+     "D",
+     "$2.5$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-23.png"
+  },
+  {
+   "s": 1,
+   "n": 24,
+   "stem": "【題組 24～25】小惠從紙板上剪了一個直徑為 $2$ 公分的小圓，和一個圓心角為 $\\theta $ 度、半徑為 $8$ 公分的大扇形。剪完後將其圓心對圓心疊合並黏貼組合成一個晴天娃娃，如附圖所示，已知 $\\cos\\theta =\\frac{\\sqrt{2}}{2}$。請問小惠共用掉多少平方公分的紙板？",
+   "answer": [
+    "A"
+   ],
+   "solution": "$\\theta=45$。圓面積 $\\pi$，扇形面積 $64\\pi\\times\\frac{45}{360}=8\\pi$，共 $9\\pi$。",
+   "options": [
+    [
+     "A",
+     "$9\\pi$"
+    ],
+    [
+     "B",
+     "$9\\frac{1}{2}\\pi$"
+    ],
+    [
+     "C",
+     "$9\\frac{3}{4}\\pi$"
+    ],
+    [
+     "D",
+     "$10\\pi$"
+    ]
+   ],
+   "figure": "mingdao-113-1-g9-1/1-24.png",
+   "wide": true
+  },
+  {
+   "s": 1,
+   "n": 25,
+   "stem": "承第 24 題，若拿著一條繩子沿著晴天娃娃的外圍繞一圈，請問繩長至少需要多少公分？",
+   "answer": [
+    "B"
+   ],
+   "solution": "小圓露在外面的弧是 $2\\pi\\times\\frac{315}{360}=\\frac{7}{4}\\pi$。兩條直邊各露出 $8-1=7$ 公分。扇形的弧是 $16\\pi\\times\\frac{45}{360}=2\\pi$。總長 $\\frac{15}{4}\\pi+14$。",
+   "options": [
+    [
+     "A",
+     "$\\frac{11}{2}\\pi +14$"
+    ],
+    [
+     "B",
+     "$\\frac{15}{4}\\pi +14$"
+    ],
+    [
+     "C",
+     "$\\frac{15}{2}\\pi +16$"
+    ],
+    [
+     "D",
+     "$\\frac{11}{4}\\pi +16$"
+    ]
+   ]
+  },
+  {
+   "s": 2,
+   "n": 1,
+   "hold": true
+  },
+  {
+   "s": 2,
+   "n": 2,
+   "hold": true
+  }
+ ]
+}

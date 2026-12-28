@@ -1,0 +1,304 @@
+{
+ "slug": "mingdao-111-1-g9-1",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 111,
+ "term": 1,
+ "grade": "國三",
+ "seq": 1,
+ "scope": "第四冊、第五冊 1-3、1-4 與第二章",
+ "units": "數列與函數、平行四邊形、相似形的應用、圓",
+ "sections": [
+  {
+   "n": 1,
+   "name": "基礎選擇題（每題 4 分，共 8 分）"
+  },
+  {
+   "n": 2,
+   "name": "基礎填充題（每題 4 分，共 60 分）"
+  },
+  {
+   "n": 3,
+   "name": "進階填充題（每題 3 分，共 15 分）"
+  },
+  {
+   "n": 4,
+   "name": "手寫計算題（共 17 分）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "如右圖，$\\triangle  ABC$ 中，$\\overline{AD} \\perp  \\overline{BC}$，已知 $\\angle  B = 4{5}^{\\circ}$，$\\angle  C = 6{0}^{\\circ}$，且 $\\overline{AC} = 6$，則 $\\overline{AD}$ 與 $\\overline{AB}$ 分別為何？",
+   "answer": [
+    "A"
+   ],
+   "solution": "$\\triangle ADC$ 是 $30^{\\circ}$、$60^{\\circ}$、$90^{\\circ}$，$\\overline{AD}=6\\times\\frac{\\sqrt{3}}{2}=3\\sqrt{3}$。$\\triangle ABD$ 是等腰直角，$\\overline{AB}=\\sqrt{2}\\times 3\\sqrt{3}=3\\sqrt{6}$。",
+   "options": [
+    [
+     "A",
+     "$\\overline{AD} = 3\\sqrt{3}$，$\\overline{AB} = 3\\sqrt{6}$"
+    ],
+    [
+     "B",
+     "$\\overline{AD} = 3\\sqrt{6}$，$\\overline{AB} = 6\\sqrt{3}$"
+    ],
+    [
+     "C",
+     "$\\overline{AD} = 3\\sqrt{2}$，$\\overline{AB} = 6$"
+    ],
+    [
+     "D",
+     "$\\overline{AD} = 3$，$\\overline{AB} = 3\\sqrt{2}$"
+    ]
+   ],
+   "figure": "mingdao-111-1-g9-1/1-4.png"
+  },
+  {
+   "s": 1,
+   "n": 6,
+   "stem": "下列各圖形中哪一個四邊形與附圖的四邊形相似？",
+   "answer": [
+    "B"
+   ],
+   "solution": "附圖四邊依序是 $\\sqrt{10}$、$\\sqrt{5}$、$\\sqrt{5}$、$2\\sqrt{5}$，比是 $\\sqrt{2}:1:1:2$，有兩個直角。圖(B) 四邊是 $2\\sqrt{2}$、2、2、4，比和角度都相同。",
+   "options": [
+    [
+     "A",
+     "圖(A)"
+    ],
+    [
+     "B",
+     "圖(B)"
+    ],
+    [
+     "C",
+     "圖(C)"
+    ],
+    [
+     "D",
+     "圖(D)"
+    ]
+   ],
+   "figure": "mingdao-111-1-g9-1/1-6.png",
+   "wide": true
+  },
+  {
+   "s": 2,
+   "n": 1,
+   "stem": "如右圖是某百貨公司的一樓平面圖，其中四邊形 $ABCD$ 為邊長 $100$ 公尺的正方形，$\\overset{\\frown}{PQR}$ 是以 $A$ 點為圓心、半徑為 $40$ 公尺的弧。試問此百貨公司一樓的占地面積為 ________ 平方公尺。",
+   "answer": [
+    "$10000+1200\\pi$"
+   ],
+   "solution": "正方形 10000，加上 $\\frac{3}{4}$ 個圓 $1600\\pi\\times\\frac{3}{4}=1200\\pi$。",
+   "figure": "mingdao-111-1-g9-1/2-1.png"
+  },
+  {
+   "s": 2,
+   "n": 2,
+   "stem": "公園裡的圓形池塘原本有一條直徑 $60$ 公尺的步道，若要在步道三等分點位置增建兩條新步道，且新步道與原步道垂直。請問兩條新步道長度總和為 ________ 公尺。",
+   "answer": [
+    "$80\\sqrt{2}$"
+   ],
+   "solution": "半徑 30，三等分點離圓心 10。一條新步道長 $2\\sqrt{30^2-10^2}=40\\sqrt{2}$，兩條共 $80\\sqrt{2}$。",
+   "figure": "mingdao-111-1-g9-1/2-2.png"
+  },
+  {
+   "s": 2,
+   "n": 3,
+   "stem": "如右圖，$\\overset{\\frown}{AB}$ 是半圓，$O$ 為圓心，$C$、$D$ 兩點在 $\\overset{\\frown}{AB}$ 上，且 $\\overline{AC} \\parallel  \\overline{OD}$。若 $\\overset{\\frown}{AC} = 5{0}^{\\circ}$，則 $\\overset{\\frown}{CD}$ 的度數 $=$ ________ 度。",
+   "answer": [
+    "65"
+   ],
+   "solution": "$\\angle AOC=50^{\\circ}$，$\\angle OAC=65^{\\circ}$。$\\overline{AC}\\parallel\\overline{OD}$，$\\angle BOD=65^{\\circ}$。$\\overset{\\frown}{CD}=180^{\\circ}-50^{\\circ}-65^{\\circ}=65^{\\circ}$。",
+   "figure": "mingdao-111-1-g9-1/2-3.png"
+  },
+  {
+   "s": 2,
+   "n": 5,
+   "stem": "如右圖，設計師欲在河流的 $A$、$B$ 兩點間架設橋樑，在 $B$ 點的北邊 $10$ 公尺設立 $C$ 點，從 $B$ 點向西走 $30$ 公尺到 $D$ 點，接著再往北走 $25$ 公尺到 $E$ 點。此時 $A$、$C$、$E$ 在同一直線，則橋樑長 $\\overline{AB}$ 為 ________ 公尺。",
+   "answer": [
+    "20"
+   ],
+   "solution": "$\\overline{BC}\\parallel\\overline{DE}$，$\\frac{\\overline{AB}}{\\overline{AB}+30}=\\frac{10}{25}$，$\\overline{AB}=20$。",
+   "figure": "mingdao-111-1-g9-1/2-5.png"
+  },
+  {
+   "s": 2,
+   "n": 7,
+   "stem": "如右圖，$A$、$B$、$C$、$D$ 四點都在圓上，$\\overset{\\frown}{BC} = \\overset{\\frown}{CD}$，若 $\\angle  A = 9{0}^{\\circ}$，$\\angle  B = 7{5}^{\\circ}$，則 $\\overset{\\frown}{AB} =$ ________ 度。",
+   "answer": [
+    "120"
+   ],
+   "solution": "$\\angle A=90^{\\circ}$，$\\overset{\\frown}{BCD}=180^{\\circ}$，$\\overset{\\frown}{BC}=\\overset{\\frown}{CD}=90^{\\circ}$。$\\angle B=75^{\\circ}$，$\\overset{\\frown}{ADC}=150^{\\circ}$，$\\overset{\\frown}{AD}=60^{\\circ}$。$\\overset{\\frown}{AB}=180^{\\circ}-60^{\\circ}=120^{\\circ}$。",
+   "figure": "mingdao-111-1-g9-1/2-7.png"
+  },
+  {
+   "s": 2,
+   "n": 8,
+   "stem": "圓周上相異 $4$ 個點可決定 $a$ 條弦，$b$ 個弧，則 $2a - b =$ ________。",
+   "answer": [
+    "0"
+   ],
+   "solution": "弦有 $\\frac{4\\times 3}{2}=6$ 條，每條弦對應 2 個弧，弧有 12 個。$2\\times 6-12=0$。"
+  },
+  {
+   "s": 2,
+   "n": 9,
+   "stem": "如右圖，$\\triangle  ADE$ 與 $\\triangle  ABC$ 相似，但 $\\overline{DE}$ 不平行於 $\\overline{BC}$，若 $\\overline{AE} = x$，$\\overline{AC} = 10$，$\\overline{AD} = \\frac{5}{4}x$，$\\overline{BD} = 2$，則 $x$ 值為 ________。",
+   "answer": [
+    "4.8"
+   ],
+   "solution": "$\\overline{DE}$ 不平行 $\\overline{BC}$，所以 $\\angle ADE=\\angle C$。$\\overline{AD}:\\overline{AC}=\\overline{AE}:\\overline{AB}$，$\\frac{5}{4}x:10=x:(\\frac{5}{4}x+2)$，$\\frac{5}{4}x+2=8$，$x=4.8$。",
+   "figure": "mingdao-111-1-g9-1/2-9.png"
+  },
+  {
+   "s": 2,
+   "n": 10,
+   "stem": "如右圖，直角 $\\triangle  ABC$ 中，$\\angle  ACB = 9{0}^{\\circ}$、$\\angle  B = 3{0}^{\\circ}$、$\\angle  ADC = 6{0}^{\\circ}$，$\\overline{BD} = 20$ 公分，則 $\\triangle  ABC$ 面積為 ________ 平方公分。",
+   "answer": [
+    "$150\\sqrt{3}$"
+   ],
+   "solution": "$\\angle BAD=60^{\\circ}-30^{\\circ}=30^{\\circ}$，$\\overline{AD}=\\overline{BD}=20$。$\\overline{DC}=10$，$\\overline{AC}=10\\sqrt{3}$，面積 $\\frac{30\\times 10\\sqrt{3}}{2}=150\\sqrt{3}$。",
+   "figure": "mingdao-111-1-g9-1/2-10.png"
+  },
+  {
+   "s": 2,
+   "n": 11,
+   "stem": "如右圖，長方形 $ABCD$ 與長方形 $ABEF$ 相似，且 $\\overline{AF} = 10$，$\\overline{AB} = 6$，則 $\\overline{BC} =$ ________。",
+   "answer": [
+    "3.6"
+   ],
+   "solution": "對應邊成比例，$\\overline{BC}:6=6:10$，$\\overline{BC}=3.6$。",
+   "figure": "mingdao-111-1-g9-1/2-11.png"
+  },
+  {
+   "s": 2,
+   "n": 12,
+   "stem": "如右圖，$\\overline{AP}$ 和圓 $O$ 相切於 $A$，圓 $O$ 的半徑為 $10$，$\\overline{OP} = 26$，$\\overline{AB}$ 的弦心距 $\\overline{OC} = 8$，則四邊形 $OBAP$ 的面積為 ________。",
+   "answer": [
+    "168"
+   ],
+   "solution": "$\\overline{AP}=\\sqrt{26^2-10^2}=24$，$\\triangle OAP=120$。$\\overline{AC}=\\sqrt{10^2-8^2}=6$，$\\overline{AB}=12$，$\\triangle OAB=48$。和是 168。",
+   "figure": "mingdao-111-1-g9-1/2-12.png"
+  },
+  {
+   "s": 2,
+   "n": 13,
+   "stem": "如右圖，在坐標平面上，圓 $K$ 通過原點 $O$、$A(18, 0)$、$B(0, 12)$ 三點，則圓心 $K$ 點的坐標為 ________。",
+   "answer": [
+    "(9, 6)"
+   ],
+   "solution": "$\\angle AOB=90^{\\circ}$，$\\overline{AB}$ 是直徑，圓心是中點 $(9,6)$。",
+   "figure": "mingdao-111-1-g9-1/2-13.png"
+  },
+  {
+   "s": 2,
+   "n": 14,
+   "stem": "如右圖，$\\overline{PA}$、$\\overline{PB}$ 分別切圓 $O$ 於 $A$、$B$ 兩點，已知 $\\overline{PA} = 12$，圓半徑為 $5$，則 $\\overline{AB} =$ ________。",
+   "answer": [
+    "$\\frac{120}{13}$"
+   ],
+   "solution": "$\\overline{OP}=13$，$\\overline{AB}$ 的一半是 $\\frac{5\\times 12}{13}=\\frac{60}{13}$，$\\overline{AB}=\\frac{120}{13}$。",
+   "figure": "mingdao-111-1-g9-1/2-14.png"
+  },
+  {
+   "s": 2,
+   "n": 15,
+   "stem": "在 $\\triangle  ABC$ 中，作 $\\angle  A$ 角平分線交 $\\overline{BC}$ 於 $D$ 點，已知 $\\overline{BC} = 8$、$\\overline{AB} = 9$、$\\overline{AC} = 6$，則 $\\triangle  ABD\\text{ 面積} : \\triangle  ABC\\text{ 面積} =$ ________。",
+   "answer": [
+    "3:5"
+   ],
+   "solution": "$\\overline{BD}:\\overline{CD}=\\overline{AB}:\\overline{AC}=3:2$，$\\triangle ABD:\\triangle ABC=3:5$。"
+  },
+  {
+   "s": 2,
+   "n": 16,
+   "stem": "已知兩線型函數 $y = -2x + 4$、$y = x + 1$，則此兩線型函數與兩軸在第一象限所圍成的面積為 ________。",
+   "answer": [
+    "$\\frac{5}{2}$"
+   ],
+   "solution": "兩線交於 $(1,2)$。區域的頂點是 $(0,0)$、$(2,0)$、$(1,2)$、$(0,1)$。分成底 2 高 2 和底 1 高 1 的兩個三角形，$2+\\frac{1}{2}=\\frac{5}{2}$。"
+  },
+  {
+   "s": 2,
+   "n": 17,
+   "stem": "已知某棒球場外野區共有 $21$ 排座位，而且每一排都比前一排多 $2$ 個座位，已知第 $11$ 排總共有 $70$ 個座位，則此外野總共有 ________ 個座位。",
+   "answer": [
+    "1470"
+   ],
+   "solution": "第 11 排在正中間，等於平均數，$70\\times 21=1470$。"
+  },
+  {
+   "s": 3,
+   "n": 1,
+   "stem": "如右圖，$ABCD$ 是邊長為 $10$ 的正方形，$\\overline{BF} \\parallel  \\overline{AC}$，$AEFC$ 是菱形，若 $\\angle  ACF = {x}^{\\circ}$，且菱形 $AEFC$ 面積為 $y$，則 $x + y =$ ________。",
+   "answer": [
+    "250"
+   ],
+   "solution": "$B$ 到 $\\overline{AC}$ 的距離是 $5\\sqrt{2}$，$\\overline{AC}=10\\sqrt{2}$，菱形面積 $y=100$。菱形邊長 $10\\sqrt{2}$，高 $5\\sqrt{2}$ 是邊長的一半，銳角 $30^{\\circ}$，鈍角 $\\angle ACF=150^{\\circ}$。和是 250。",
+   "figure": "mingdao-111-1-g9-1/3-1.png"
+  },
+  {
+   "s": 3,
+   "n": 2,
+   "hold": true
+  },
+  {
+   "s": 3,
+   "n": 3,
+   "stem": "如右圖，四邊形 $ABCD$ 為平行四邊形，$E$ 為 $\\overline{BC}$ 上一點，且 $AEFG$ 為長方形，$D$ 在 $\\overline{FG}$ 上，若 $\\overline{AB} = 10$，$\\overline{BC} = 18$，$\\angle  B = 3{0}^{\\circ}$，$\\overline{DG} : \\overline{DF} = 4 : 1$，則 $\\triangle  ADG$ 的面積為 ________。",
+   "answer": [
+    "36"
+   ],
+   "solution": "平行四邊形的高是 5，面積 90。$\\triangle AED$ 是平行四邊形的一半，也是長方形 $AEFG$ 的一半，長方形面積 90。$\\triangle ADG=\\frac{1}{2}\\times\\frac{4}{5}\\times 90=36$。",
+   "figure": "mingdao-111-1-g9-1/3-3.png",
+   "wide": true
+  },
+  {
+   "s": 3,
+   "n": 4,
+   "stem": "一圓上相異三點 $A$、$B$、$C$，已知 $\\overline{AB} = \\overline{AC} = 10$，$\\overline{BC} = 12$，則圓心到 $\\overline{BC}$ 的距離為 ________。",
+   "answer": [
+    "$\\frac{7}{4}$"
+   ],
+   "solution": "$\\overline{BC}$ 上的高是 8。設圓心到 $\\overline{BC}$ 的距離是 $x$，$x^2+6^2=(8-x)^2$，$x=\\frac{7}{4}$。"
+  },
+  {
+   "s": 3,
+   "n": 5,
+   "stem": "如右圖，在直角 $\\triangle  ABC$ 中，$\\overline{AC} = \\overline{BC}$，$\\overset{\\frown}{DEF}$ 的圓心為 $A$，如果圖中兩個著深色部分（$BDE$、$CEF$）的面積相等，則 $\\overline{AD} : \\overline{AC} =$ ________。",
+   "answer": [
+    "$2:\\sqrt{\\pi }$"
+   ],
+   "solution": "兩塊深色面積相等，扇形 $ADF$ 的面積等於 $\\triangle ABC$。$\\frac{1}{8}\\pi\\overline{AD}^2=\\frac{1}{2}\\overline{AC}^2$，$\\overline{AD}:\\overline{AC}=2:\\sqrt{\\pi}$。",
+   "figure": "mingdao-111-1-g9-1/3-5.png"
+  },
+  {
+   "s": 4,
+   "n": 1,
+   "stem": "坐落在高雄夢時代頂樓的摩天輪，高度有 $102.5$ 公尺，直徑為 $50$ 公尺，總共有 $36$ 個車廂，是全臺灣購物中心最高的摩天輪，也是唯一能同時欣賞海景、市景的摩天輪！請回答下列問題：\n(1) 週末假日，大雄一家人去高雄夢時代搭乘摩天輪。因為人數太多，所以無法全家人坐在同一個車廂，於是爸爸帶著大雄坐同一個車廂，媽媽、妹妹以及其他人一起坐下一個車廂。試問前後兩個車廂所夾的圓心角為多少度？（2 分）\n(2) 小華和班上同學共 $30$ 人一起去搭摩天輪，因為每個車廂只能坐 $6$ 個人，所以他們就分別搭乘 $5$ 個車廂。\n① 若小華排第一個且坐到車廂 $A$，且摩天輪依順時針旋轉，則最後一個同學坐到哪一個顏色的車廂？（2 分）\n② 第一個同學與最後一個同學搭的車廂所夾的圓心角為多少度？（3 分）",
+   "answer": [
+    "(1) $10^{\\circ}$",
+    "(2) ① 綠色 ② $40^{\\circ}$"
+   ],
+   "solution": "(1) $360^{\\circ}\\div 36=10^{\\circ}$。(2) ① 摩天輪順時針轉，後面的車廂在 $A$ 的逆時針方向。從 $A$ 起算第 5 個車廂是綠色。② 第 1 個和第 5 個車廂隔 4 格，$4\\times 10^{\\circ}=40^{\\circ}$。",
+   "figure": "mingdao-111-1-g9-1/4-1.png",
+   "wide": true
+  },
+  {
+   "s": 4,
+   "n": 2,
+   "stem": "(1) 退休族想過田園生活大多會選擇買農地、山坡地農耕，過著自給自足休閒生活。老王在宜蘭有一塊梯形農地 $ABCD$，附近交通便利，水電設施完善，空氣清新，景觀怡人。已知 $\\overline{AD} \\parallel  \\overline{BC}$，$\\overline{AB} = 10$，$\\overline{BC} = 33$，$\\overline{CD} = 17$，$\\overline{AD} = 12$，則此農地的面積為何？（3 分）\n(2) 承 1.，老王將 $\\overline{AB}$、$\\overline{CD}$ 分成四等分，形成四個梯形，分別為流泉區、植栽區、寵物區與農舍區，則寵物區的面積比流泉區的面積多了多少？（3 分）\n(3) 老王後來改變心意，他想在 $\\overline{AD}$ 上取一點 $Q$，在 $\\overline{BC}$ 上取一點 $R$，梯形 $ABRQ$ 蓋一座農舍，它的面積為梯形 $CDQR$ 的一半，將比較大面積的梯形 $CDQR$ 作為休閒泡茶賞花區，請你使用尺規作圖幫老王找出 $R$ 點的位置。（4 分）",
+   "answer": [
+    "(1) $180$",
+    "(2) $21$",
+    "(3) $\\overline{AQ}+\\overline{BR}=\\frac{1}{3}(\\overline{AD}+\\overline{BC})$，作法見解析"
+   ],
+   "solution": "(1) 過 $A$ 作 $\\overline{CD}$ 的平行線，得到三邊 10、17、21 的三角形，高是 8。面積 $\\frac{(12+33)\\times 8}{2}=180$。(2) 四條分割後各底長是 12、17.25、22.5、27.75、33，每塊高 2。寵物區 $22.5+27.75=50.25$，流泉區 $12+17.25=29.25$，相差 21。(3) 兩個梯形等高，$\\overline{AQ}+\\overline{BR}$ 要等於 $\\frac{\\overline{AD}+\\overline{BC}}{3}$。在 $\\overline{BC}$ 的延長線上取 $\\overline{CE}=\\overline{AD}$，把 $\\overline{BE}$ 三等分，靠近 $B$ 的分點是 $F$。從 $F$ 往 $B$ 取 $\\overline{FR}=\\overline{AQ}$，$R$ 就是所求。",
+   "figure": "mingdao-111-1-g9-1/4-2.svg",
+   "wide": true
+  }
+ ]
+}

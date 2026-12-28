@@ -1,0 +1,416 @@
+{
+ "slug": "mingdao-111-1-g9-2",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 111,
+ "term": 1,
+ "grade": "國三",
+ "seq": 2,
+ "scope": "第三冊、第五冊 3-1、3-2",
+ "units": "國二上複習、推理證明、三角形的外心、內心與重心",
+ "sections": [
+  {
+   "n": 1,
+   "name": "基礎選擇題（每題 4 分，共 32 分）"
+  },
+  {
+   "n": 2,
+   "name": "基礎填充題（每題 4 分，共 36 分）"
+  },
+  {
+   "n": 3,
+   "name": "進階填充題（每題 4 分，共 20 分）"
+  },
+  {
+   "n": 4,
+   "name": "基礎手寫題（每大題 4 分，共 12 分）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 1,
+   "stem": "$\\triangle  ABC$ 中，$\\overline{AB} = 7$，$\\overline{BC} = 8$，$\\overline{CA} = 9$，其內切圓與 $\\overline{AB}$ 相切於 $P$，則 $\\overline{AP} =$？",
+   "answer": [
+    "D"
+   ],
+   "solution": "切線段等長，$\\overline{AP}=\\frac{7+9-8}{2}=4$。",
+   "options": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "4"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 2,
+   "stem": "圓 $O$ 為 $\\triangle  ABC$ 的外接圓，$\\angle  AOB = 9{0}^{\\circ}$，$\\angle  BOC = 9{0}^{\\circ}$，則 $\\angle  ABC =$？",
+   "answer": [
+    "C"
+   ],
+   "solution": "$\\angle AOC=180^{\\circ}$，$\\overline{AC}$ 是直徑，$\\angle ABC=90^{\\circ}$。",
+   "options": [
+    [
+     "A",
+     "$4{5}^{\\circ}$"
+    ],
+    [
+     "B",
+     "$6{0}^{\\circ}$"
+    ],
+    [
+     "C",
+     "$9{0}^{\\circ}$"
+    ],
+    [
+     "D",
+     "$12{0}^{\\circ}$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 3,
+   "stem": "$\\triangle  ABC$ 中，$\\overline{AB} = 12$，$\\overline{BC} = 15$，$\\overline{AC} = 9$，點 $G$ 為 $\\triangle  ABC$ 的重心，點 $D$ 在 $\\overline{AB}$ 上，點 $E$ 在 $\\overline{AC}$ 上，$ADGE$ 為一矩形，如右圖所示。則 $ADGE$ 的面積為何？",
+   "answer": [
+    "B"
+   ],
+   "solution": "三邊 9、12、15，$\\angle A=90^{\\circ}$。重心到兩股的距離是兩股的 $\\frac{1}{3}$，面積 $4\\times 3=12$。",
+   "options": [
+    [
+     "A",
+     "9"
+    ],
+    [
+     "B",
+     "12"
+    ],
+    [
+     "C",
+     "15"
+    ],
+    [
+     "D",
+     "7.5"
+    ]
+   ],
+   "figure": "mingdao-111-1-g9-2/1-3.png"
+  },
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "下列哪一個多項式可以整除 $2{x}^{3} + 8{x}^{2} - 3x - 12$？",
+   "answer": [
+    "A"
+   ],
+   "solution": "$2x^2(x+4)-3(x+4)=(x+4)(2x^2-3)$。",
+   "options": [
+    [
+     "A",
+     "$2{x}^{2} - 3$"
+    ],
+    [
+     "B",
+     "${x}^{2} - x + 6$"
+    ],
+    [
+     "C",
+     "$x - 4$"
+    ],
+    [
+     "D",
+     "$2x + 3$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 5,
+   "stem": "想要使 ${m}^{2} + {n}^{2}$ 大於 $2mn$ 需要什麼先決條件？",
+   "answer": [
+    "C"
+   ],
+   "solution": "$m^2+n^2-2mn=(m-n)^2$，要大於 0，$m\\neq n$。",
+   "options": [
+    [
+     "A",
+     "$m$、$n$ 皆為正整數"
+    ],
+    [
+     "B",
+     "$m$、$n$ 皆為正數"
+    ],
+    [
+     "C",
+     "$m \\neq  n$"
+    ],
+    [
+     "D",
+     "不需要條件"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 6,
+   "stem": "下列哪一個數是方程式 ${x}^{2} + 3x - 10 = 0$ 的根？",
+   "answer": [
+    "B"
+   ],
+   "solution": "$(x+5)(x-2)=0$，根是 $-5$ 和 2。",
+   "options": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "5"
+    ],
+    [
+     "D",
+     "10"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 7,
+   "stem": "如右圖是 $480$ 位學生每分鐘心跳次數的相對次數分配折線圖。每分鐘心跳次數在 $90 ～ 100$ 次的有幾人？",
+   "answer": [
+    "A"
+   ],
+   "solution": "90 到 100 次的相對次數是 $12.5\\%$，$480\\times 12.5\\%=60$ 人。",
+   "options": [
+    [
+     "A",
+     "60 人"
+    ],
+    [
+     "B",
+     "12.5 人"
+    ],
+    [
+     "C",
+     "420 人"
+    ],
+    [
+     "D",
+     "72 人"
+    ]
+   ],
+   "figure": "mingdao-111-1-g9-2/1-7.png",
+   "wide": true
+  },
+  {
+   "s": 1,
+   "n": 8,
+   "stem": "設 $m$、$n$ 為連續的兩個整數，且 $m > n$，下列哪一個敘述是正確的？",
+   "answer": [
+    "D"
+   ],
+   "solution": "(D) $m+n$ 是奇數，原式 $=(m+n+1)^2$，是偶數的平方，一定是 4 的倍數。(C) $m=-1$ 時是 0。",
+   "options": [
+    [
+     "A",
+     "$mn$ 一定是奇數"
+    ],
+    [
+     "B",
+     "$mn$ 一定是 $3$ 的倍數"
+    ],
+    [
+     "C",
+     "$m(m + 2) + 1$ 一定是正數"
+    ],
+    [
+     "D",
+     "$(m + n)(m + n + 2) + 1$ 一定是 $4$ 的倍數"
+    ]
+   ]
+  },
+  {
+   "s": 2,
+   "n": 9,
+   "stem": "化簡：$(\\sqrt{12} + \\sqrt{18})(\\sqrt{24} - \\sqrt{36}) =$ ________。",
+   "answer": [
+    "$-6\\sqrt{2}$"
+   ],
+   "solution": "$(2\\sqrt{3}+3\\sqrt{2})(2\\sqrt{6}-6)=12\\sqrt{2}-12\\sqrt{3}+12\\sqrt{3}-18\\sqrt{2}=-6\\sqrt{2}$。"
+  },
+  {
+   "s": 2,
+   "n": 10,
+   "stem": "解方程式：$2{x}^{2} + 11x + 15 = 0$，$x =$ ________。（有二解，全對才給分。）",
+   "answer": [
+    "$-\\frac{5}{2}, -3$"
+   ],
+   "solution": "$(2x+5)(x+3)=0$。"
+  },
+  {
+   "s": 2,
+   "n": 11,
+   "stem": "若 $\\alpha $ 為 ${x}^{2} - 999x - 100 = 0$ 之一根，$\\beta $ 為 ${x}^{2} + 599x - 200 = 0$ 之一根，則 $(2\\alpha ^{2} - 1998\\alpha  + 300) - (\\beta ^{2} + 599\\beta  - 100) =$ ________。",
+   "answer": [
+    "400"
+   ],
+   "solution": "$\\alpha^2-999\\alpha=100$，$\\beta^2+599\\beta=200$。$(2\\times 100+300)-(200-100)=400$。"
+  },
+  {
+   "s": 2,
+   "n": 12,
+   "stem": "如右圖中有一個正三角形 $\\triangle  ABC$ 和三個圓，三個圓依面積大小分別稱作大圓、中圓和小圓。大圓是正三角形的外接圓，小圓是正三角形的內切圓；中圓通過頂點 $C$，且與 $\\overline{AB}$ 邊相切於 $\\overline{AB}$ 的中點 $M$。大圓內部、中圓外部的區域（即著色區域）面積是小圓面積的 ________ 倍。",
+   "answer": [
+    "$\\frac{7}{4}$"
+   ],
+   "solution": "設小圓半徑 $r$，大圓半徑 $2r$，中圓直徑 $\\overline{CM}=3r$、半徑 $\\frac{3}{2}r$。$(4-\\frac{9}{4})\\div 1=\\frac{7}{4}$。",
+   "figure": "mingdao-111-1-g9-2/2-12.svg"
+  },
+  {
+   "s": 2,
+   "n": 13,
+   "stem": "如右圖，$\\triangle  ABC$ 中，$\\overline{AD} \\perp  \\overline{BC}$，點 $G$ 為重心，$\\overline{GH} \\perp  \\overline{BC}$，若 $\\overline{GH} = 12$，則 $\\overline{AD} =$ ________。",
+   "answer": [
+    "36"
+   ],
+   "solution": "重心到底邊的距離是高的 $\\frac{1}{3}$，$\\overline{AD}=36$。",
+   "figure": "mingdao-111-1-g9-2/2-13.png"
+  },
+  {
+   "s": 2,
+   "n": 14,
+   "stem": "已知坐標平面上三點：$A(0, 12)$、$B(-9, 0)$、$C(16, 0)$，則 $\\triangle  ABC$ 的內切圓半徑為 ________。",
+   "answer": [
+    "5"
+   ],
+   "solution": "三邊是 15、20、25，$\\angle A=90^{\\circ}$，內切圓半徑 $\\frac{15+20-25}{2}=5$。"
+  },
+  {
+   "s": 2,
+   "n": 15,
+   "stem": "點 $O$ 為 $\\triangle  ABC$ 的外心，已知 $\\overline{OA} = {x}^{2} - 18$，$\\overline{OB} = 2x + 6$，則 $\\overline{OC} =$ ________。（須以數值作答）",
+   "answer": [
+    "18"
+   ],
+   "solution": "外心到三頂點等距，$x^2-18=2x+6$，$x=6$ 或 $-4$。$x=-4$ 時長度是負的，不合。$\\overline{OC}=18$。"
+  },
+  {
+   "s": 2,
+   "n": 16,
+   "stem": "如右圖，已知 $\\overline{AB}$ 與 $\\overline{AB}$ 的中垂線 $\\overline{CD}$ 交於點 $D$，點 $E$ 是 $\\overline{AC}$ 的中點，$\\overline{BE}$ 與 $\\overline{CD}$ 交於點 $F$。若 $\\overline{AD} = 18$，$\\overline{AE} = 15$，則 $\\triangle  ADF$ 的面積 $=$ ________。",
+   "answer": [
+    "72"
+   ],
+   "solution": "$\\overline{AC}=30$，$\\overline{CD}=\\sqrt{30^2-18^2}=24$。$F$ 是重心，$\\overline{FD}=8$，面積 $\\frac{18\\times 8}{2}=72$。",
+   "figure": "mingdao-111-1-g9-2/2-16.png"
+  },
+  {
+   "s": 2,
+   "n": 17,
+   "stem": "如右圖，已知 $\\overline{BC}$ 是圓 $A$ 的直徑，點 $D$ 在圓 $A$ 上，圓 $O$ 是 $\\triangle  BCD$ 的內切圓，$E$、$F$、$G$ 為切點。則 $\\angle  FEG =$ ________ 度。",
+   "answer": [
+    "45"
+   ],
+   "solution": "$\\overline{BC}$ 是直徑，$\\angle D=90^{\\circ}$。$OFDG$ 是正方形，$\\angle FOG=90^{\\circ}$，$\\angle FEG=45^{\\circ}$。",
+   "figure": "mingdao-111-1-g9-2/2-17.png"
+  },
+  {
+   "s": 3,
+   "n": 1,
+   "stem": "$\\triangle  ABC$ 中，$\\angle  A = 9{0}^{\\circ}$，斜邊 $\\overline{BC} = (\\sqrt{5} + \\sqrt{3}{)}^{2} + (\\sqrt{5} - \\sqrt{3}{)}^{2}$，一股 $\\overline{AB} = (\\sqrt{5} + \\sqrt{3}{)}^{2} - (\\sqrt{5} - \\sqrt{3}{)}^{2}$，則另一股為 ________。",
+   "answer": [
+    "4"
+   ],
+   "solution": "$\\overline{BC}=2(5+3)=16$，$\\overline{AB}=4\\sqrt{15}$。另一股 $\\sqrt{256-240}=4$。"
+  },
+  {
+   "s": 3,
+   "n": 2,
+   "stem": "如右圖，$O$ 為 $\\triangle  ABC$ 之外心，$\\overline{OA} \\perp  \\overline{OB}$，且 $\\angle  AOC : \\angle  BOC = 5 : 4$，$\\overline{AB} = 2\\sqrt{2}$，則 $\\overline{BC} =$ ________。",
+   "answer": [
+    "$2\\sqrt{3}$"
+   ],
+   "solution": "$\\angle AOB=90^{\\circ}$，$\\overline{OA}=2$。其餘 $270^{\\circ}$ 分成 $5:4$，$\\angle BOC=120^{\\circ}$，$\\overline{BC}=2\\sqrt{3}$。",
+   "figure": "mingdao-111-1-g9-2/3-2.png"
+  },
+  {
+   "s": 3,
+   "n": 3,
+   "stem": "如右圖，$\\triangle  ABC$ 為直角三角形，$\\angle  BAC = 9{0}^{\\circ}$，$\\overline{AD} \\perp  \\overline{BC}$，在直角三角形 $\\triangle  ABD$ 與 $\\triangle  ACD$ 中分別作內切圓，已知 $\\overline{BD} = 9$，$\\overline{CD} = 16$，則兩圓圓心之間的距離 $=$ ________。",
+   "answer": [
+    "$5\\sqrt{2}$"
+   ],
+   "solution": "$\\overline{AD}=12$，$\\overline{AB}=15$，$\\overline{AC}=20$。兩圓半徑是 3 和 4。圓心水平相距 7、垂直相差 1，距離 $\\sqrt{50}=5\\sqrt{2}$。",
+   "figure": "mingdao-111-1-g9-2/3-3.png"
+  },
+  {
+   "s": 3,
+   "n": 4,
+   "stem": "如右圖，$O$ 為 $\\triangle  ABC$ 之外接圓圓心，$\\overline{AD} \\perp  \\overline{BC}$，$\\overline{AD} = 4$，$\\overline{AC} = 5$，$\\overline{AB} = 7$，則圓之半徑 $=$ ________。",
+   "answer": [
+    "$\\frac{35}{8}$"
+   ],
+   "solution": "作直徑 $\\overline{AE}$，$\\angle ABE=90^{\\circ}$，$\\angle E=\\angle C$，$\\triangle ABE\\sim\\triangle ADC$。$\\overline{AE}=\\frac{7\\times 5}{4}=\\frac{35}{4}$，半徑 $\\frac{35}{8}$。",
+   "figure": "mingdao-111-1-g9-2/3-4.png"
+  },
+  {
+   "s": 3,
+   "n": 5,
+   "stem": "如右圖，大正三角形內部放置三個全等的正方形，四個全等的小正三角形及三個全等的鈍角等腰三角形，已知大正三角形的邊長為 $8 + 4\\sqrt{3}$，則三個全等的正方形面積和為 ________。",
+   "answer": [
+    "48"
+   ],
+   "solution": "設正方形邊長 $a$。鈍角是 $360^{\\circ}-60^{\\circ}-90^{\\circ}\\times 2=120^{\\circ}$，等腰三角形的底是 $\\sqrt{3}a$。大三角形邊長 $2a+\\sqrt{3}a=8+4\\sqrt{3}$，$a=4$，面積和 $3\\times 16=48$。",
+   "figure": "mingdao-111-1-g9-2/3-5.png"
+  },
+  {
+   "s": 4,
+   "n": 1,
+   "stem": "設 $n$ 為整數，試說明：若 $n$ 為偶數，則 ${n}^{2}$ 為偶數。（4 分）",
+   "answer": [
+    "設 $n=2k$（$k$ 為整數），則 ${n}^{2}=(2k{)}^{2}=2(2{k}^{2})$，故 ${n}^{2}$ 為偶數"
+   ],
+   "solution": "偶數可以寫成 $2k$，平方後是 $4k^2=2(2k^2)$，仍是 2 的倍數。"
+  },
+  {
+   "s": 4,
+   "n": 2,
+   "stem": "已知 $\\triangle  ABC$ 為等腰三角形，$\\overline{AB} = \\overline{AC}$，其中 $\\overline{CD} \\perp  \\overline{AB}$，$\\overline{BE} \\perp  \\overline{AC}$，試說明：$\\overline{CD} = \\overline{BE}$。（4 分）",
+   "answer": [
+    "由 $\\overline{AB}=\\overline{AC}$ 得 $\\angle  ABC=\\angle  ACB$，又 $\\angle  BDC=\\angle  CEB=9{0}^{\\circ}$，$\\overline{BC}=\\overline{CB}$，故 $\\triangle  DBC \\cong  \\triangle  ECB$（AAS），得 $\\overline{CD}=\\overline{BE}$"
+   ],
+   "solution": "找出含有這兩段的 $\\triangle DBC$ 和 $\\triangle ECB$，用 AAS 證明全等。",
+   "figure": "mingdao-111-1-g9-2/4-2.png"
+  },
+  {
+   "s": 4,
+   "n": 3,
+   "stem": "傑克船長獲得一張藏寶圖，圖中有一直角坐標系統，以教堂位置為原點 $O$，正東方為 $x$ 軸正向，正北方為 $y$ 軸正向，$1$ 公里為 $1$ 單位長。墓碑（點 $A$）位在教堂東方 $6$ 公里處，而教堂（點 $O$）位在雕像（點 $B$）南方 $8$ 公里處（如右圖示）。藏寶的位置（點 $P$）在教堂、墓碑、雕像所圍成的三角形區域中的某個地點。藏寶圖上有三點指示：(a) 由墓碑向著教堂與雕像的中點 $N$ 作一條直線 $AN$。(b) 由教堂向著雕像與墓碑的中點 $M$ 作一條直線 $OM$。(c) 直線 $AN$ 與直線 $OM$ 相交的點就是藏寶的位置 $P$。請為傑克船長解答下列問題：\n(1) 設直線 $AN$ 方程式為 $y = ax + b$，試求直線 $AN$ 方程式，須寫出求解過程。（1 分）\n(2) 設直線 $OM$ 方程式為 $y = cx + d$，試求直線 $OM$ 方程式，須寫出求解過程。（1 分）\n(3) 試求點 $P$ 的坐標，須寫出求解過程。（1 分）\n(4) 點 $P$ 是 $\\triangle  OAB$ 的內心、外心、重心中的哪一個？要說明理由。（1 分）",
+   "answer": [
+    "(1) $y=-\\frac{2}{3}x+4$",
+    "(2) $y=\\frac{4}{3}x$",
+    "(3) $(2,\\frac{8}{3})$",
+    "(4) 重心，因為 $P$ 是兩條中線的交點"
+   ],
+   "solution": "(1) $N(0,4)$，代入 $A(6,0)$，$a=-\\frac{2}{3}$、$b=4$。(2) $M(3,4)$，直線過原點，$c=\\frac{4}{3}$、$d=0$。(3) $-\\frac{2}{3}x+4=\\frac{4}{3}x$，$x=2$，$y=\\frac{8}{3}$。(4) $\\overline{AN}$ 和 $\\overline{OM}$ 都是中線，交點是重心。",
+   "figure": "mingdao-111-1-g9-2/4-3.png"
+  }
+ ]
+}
