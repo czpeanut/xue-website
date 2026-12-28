@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "marked": "18.4.4",
-    "sanitize-html": "2.19.0"
+    "sanitize-html": "2.19.0",
+    "temml": "0.14.1"
   }
 }

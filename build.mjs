@@ -6,6 +6,7 @@ import sanitizeHtml from 'sanitize-html';
 import { courses } from './src/courses.mjs';
 import { layout, esc, cover } from './src/layout.mjs';
 import * as pages from './src/pages.mjs';
+import { loadExams, exam, examIndex } from './src/exams.mjs';
 
 const OUT = '_site';
 const read = (f) => fs.readFileSync(f, 'utf8');
@@ -95,7 +96,8 @@ fs.cpSync('assets', `${OUT}/assets`, { recursive: true });
 fs.cpSync('admin', `${OUT}/admin`, { recursive: true });
 fs.cpSync('js', `${OUT}/js`, { recursive: true });
 
-const ctx = { site, courses, guides, articles, posts, teachers };
+const exams = loadExams();
+const ctx = { site, courses, guides, articles, posts, teachers, exams };
 const sitemap = [];
 
 function emit(p) {
@@ -118,6 +120,8 @@ emit(pages.mingdao(ctx));
 emit(pages.juren(ctx));
 emit(pages.newsIndex(ctx));
 posts.forEach((p) => emit(pages.post(p, ctx)));
+if (exams.length) emit(examIndex(ctx));
+exams.forEach((e) => emit(exam(e, ctx)));
 emit(pages.contact(ctx));
 if (teachers.length) emit(pages.teachers(ctx));
 emit(pages.notFound(ctx));
