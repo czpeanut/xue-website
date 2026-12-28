@@ -78,7 +78,7 @@ export const courses = [
       ['放學後可以直接走過來上課嗎？', '可以。明道校和明道中學同在烏日區中山路一段，平日下午 3 點開門。'],
       ['不是讀明道國中，可以來上課嗎？', '請直接打電話或用 LINE 詢問，告訴我們孩子的學校和年級，我們會說明目前適合的班別。'],
     ],
-    guides: ['zhongtou-exam-points', 'cap-score-guide', 'junior-high-midterm-plan', '116-exam-dates'],
+    guides: ['mingdao-exam-schedule', 'mingdao-math-exam', 'junior-high-midterm-plan', 'taichung-junior-high-exam-dates', 'zhongtou-exam-points', 'cap-score-guide', '116-exam-dates'],
     related: ['mingdao-senior', 'private-school-prep'],
   },
   {
@@ -103,7 +103,7 @@ export const courses = [
       ['高二才開始補，來得及嗎？', '來得及，但要先分清楚是哪些單元沒學好。帶近兩次段考的考卷來，我們從失分的地方開始談。'],
       ['已經在準備學測，要報哪一班？', '以學測、分科測驗為主要目標的同學，可以看「高中升大學」課程；不確定的話，直接問我們就好。'],
     ],
-    guides: ['math-a-or-math-b', 'gsat-standards', '116-exam-dates'],
+    guides: ['mingdao-exam-schedule', 'mingdao-math-exam', 'taichung-high-school-past-papers', 'math-a-or-math-b', 'gsat-standards', '116-exam-dates'],
     related: ['college-entrance', 'mingdao-junior'],
   },
   {

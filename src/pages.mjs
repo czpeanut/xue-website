@@ -139,7 +139,7 @@ export const juren = ({ site, courses }) => {
 
 export const newsIndex = ({ posts, site }) => ({
   path: 'news/', h1: '升學情報', crumbs: [], title: '升學情報｜台中升私中、會考、學測｜粹學文理',
-  desc: '台中升私中的時程與備審準備、學測與會考日期、數學 A、B 選課建議、國中段考複習計畫，以及粹學文理的最新消息。',
+  desc: '台中升私中的時程與備審準備、學測與會考日期、數學 A、B 選課建議、明道與台中各校段考日期，以及粹學文理的最新消息。',
   body: (root) => `
 <div class="wrap lead"><h1>升學情報</h1><p>升私中、會考、學測的日程與準備方法，還有粹學的最新消息。</p></div>
 <section class="wrap block tight"><div class="tabs" role="group" aria-label="文章分類">${[['', '全部'], ['guide', '升學指南'], ['news', '最新消息'], ['private', '私中升學'], ['study', '學習園地']].map(([k, t], i) => `<button type="button" data-cat="${k}" aria-pressed="${!i}">${t}</button>`).join('')}</div>
