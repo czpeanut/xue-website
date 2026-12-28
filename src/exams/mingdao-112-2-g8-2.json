@@ -1,0 +1,370 @@
+{
+ "slug": "mingdao-112-2-g8-2",
+ "school": "明道國中",
+ "date": "2026-12-28",
+ "year": 112,
+ "term": 2,
+ "grade": "國二",
+ "seq": 2,
+ "scope": "第四冊 3-5、第四章",
+ "units": "三角形的邊角關係、平行線、平行四邊形、特殊四邊形",
+ "sections": [
+  {
+   "n": 1,
+   "name": "基礎選擇題（每題 4 分，共 20 分）"
+  },
+  {
+   "n": 2,
+   "name": "基礎填充題（每題 4 分，共 52 分）"
+  },
+  {
+   "n": 3,
+   "name": "進階題（答對 1 至 7 格依序給 4、7、10、13、16、18、20 分）"
+  },
+  {
+   "n": 4,
+   "name": "基礎計算題（每題 4 分，共 8 分，請詳列計算過程）"
+  }
+ ],
+ "questions": [
+  {
+   "s": 1,
+   "n": 1,
+   "stem": "如圖，若 ${L}_{1} \\parallel  {L}_{2}$，則下列敘述何者錯誤？",
+   "answer": [
+    "B"
+   ],
+   "solution": "$\\angle 4$ 和 $\\angle 6$ 是同側內角，和是 $180^{\\circ}$，不一定相等。",
+   "options": [
+    [
+     "A",
+     "$\\angle  2=\\angle  6$"
+    ],
+    [
+     "B",
+     "$\\angle  4=\\angle  6$"
+    ],
+    [
+     "C",
+     "$\\angle  2=\\angle  3$"
+    ],
+    [
+     "D",
+     "$\\angle  4=\\angle  5$"
+    ]
+   ],
+   "figure": "mingdao-112-2-g8-2/1-1.png"
+  },
+  {
+   "s": 1,
+   "n": 2,
+   "stem": "下列哪一個條件不能用來判別四邊形 $ABCD$ 為平行四邊形？",
+   "answer": [
+    "C"
+   ],
+   "solution": "(C) 一組對邊平行、另一組對邊相等，也可能是等腰梯形。",
+   "options": [
+    [
+     "A",
+     "$\\overline{AB}\\parallel \\overline{CD}$ 且 $\\overline{AD}\\parallel \\overline{BC}$"
+    ],
+    [
+     "B",
+     "$\\overline{AB}=\\overline{CD}$ 且 $\\overline{AD}=\\overline{BC}$"
+    ],
+    [
+     "C",
+     "$\\overline{AB}=\\overline{CD}$ 且 $\\overline{AD}\\parallel \\overline{BC}$"
+    ],
+    [
+     "D",
+     "$\\angle  A=\\angle  C$ 且 $\\angle  B=\\angle  D$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 3,
+   "stem": "$\\triangle  ABC$ 中，$\\overline{AB}<\\overline{BC}$，若小莉用尺規作圖，作 $\\angle  ABC$ 的角平分線，交 $\\overline{AC}$ 於 $D$ 點，下列敘述何者正確？",
+   "answer": [
+    "C"
+   ],
+   "solution": "$\\overline{AB}<\\overline{BC}$，所以 $\\angle C<\\angle A$。$\\angle BDA=\\angle C+\\frac{1}{2}\\angle B$，$\\angle BDC=\\angle A+\\frac{1}{2}\\angle B$，所以 $\\angle BDA<\\angle BDC$。",
+   "options": [
+    [
+     "A",
+     "$\\angle  BDC<\\angle  A$"
+    ],
+    [
+     "B",
+     "$\\angle  A<\\angle  C$"
+    ],
+    [
+     "C",
+     "$\\angle  BDA<\\angle  BDC$"
+    ],
+    [
+     "D",
+     "$\\angle  ABD<\\angle  CBD$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 4,
+   "stem": "$\\triangle  ABC$ 中，$\\overline{AB}$、$\\overline{BC}$、$\\overline{CA}$ 邊上的高分別為 ${h}_{c}$、${h}_{a}$、${h}_{b}$，若 ${h}_{b}>{h}_{c}>{h}_{a}$，則下列關於 $\\angle  A$、$\\angle  B$、$\\angle  C$ 的大小關係何者正確？",
+   "answer": [
+    "A"
+   ],
+   "solution": "面積相同，高越長，底越短。$h_b>h_c>h_a$，所以 $\\overline{CA}<\\overline{AB}<\\overline{BC}$。大邊對大角，$\\angle B<\\angle C<\\angle A$。",
+   "options": [
+    [
+     "A",
+     "$\\angle  B<\\angle  C<\\angle  A$"
+    ],
+    [
+     "B",
+     "$\\angle  C<\\angle  B<\\angle  A$"
+    ],
+    [
+     "C",
+     "$\\angle  B<\\angle  A<\\angle  C$"
+    ],
+    [
+     "D",
+     "$\\angle  A<\\angle  C<\\angle  B$"
+    ]
+   ]
+  },
+  {
+   "s": 1,
+   "n": 5,
+   "stem": "如圖，$\\triangle  ABC$ 中，$\\angle  B>\\angle  A>\\angle  C$。小昕利用 $\\triangle  ABC$ 作出了一個四邊形 $ABDC$，作法如下：(1) 以 $C$ 點為圓心，$\\overline{AC}$ 長為半徑畫弧。(2) 以 $B$ 點為圓心，$\\overline{AB}$ 長為半徑畫弧，交前弧（上一步驟的弧）於 $D$ 點。(3) 連接 $\\overline{CD}$ 和 $\\overline{BD}$，則四邊形 $ABDC$ 即為所求。請問下列敘述何者正確？",
+   "answer": [
+    "D"
+   ],
+   "solution": "$\\overline{CD}=\\overline{AC}$、$\\overline{BD}=\\overline{AB}$，$ABDC$ 是箏形。$\\angle B>\\angle C$，所以 $\\overline{AC}>\\overline{AB}$，$\\overline{CD}>\\overline{BD}$。",
+   "options": [
+    [
+     "A",
+     "四邊形 $ABDC$ 為菱形"
+    ],
+    [
+     "B",
+     "$\\angle  CBD<\\angle  BCD$"
+    ],
+    [
+     "C",
+     "$\\triangle  CAD$ 和 $\\triangle  BAD$ 全等"
+    ],
+    [
+     "D",
+     "$\\overline{CD}>\\overline{BD}$"
+    ]
+   ],
+   "figure": "mingdao-112-2-g8-2/1-5.png"
+  },
+  {
+   "s": 2,
+   "n": 1,
+   "stem": "下列代號為 (甲)～(戊) 的四邊形中，有哪些四邊形的對角線一定會互相垂直平分？ ________ 。(甲)等腰梯形　(乙)箏形　(丙)菱形　(丁)長方形　(戊)正方形（※答案請填代號，全對才給分）",
+   "answer": [
+    "(丙)、(戊)"
+   ],
+   "solution": "菱形和正方形的對角線互相垂直平分。箏形只有一條對角線被平分，長方形的對角線不一定垂直。"
+  },
+  {
+   "s": 2,
+   "n": 2,
+   "stem": "已知 $\\triangle  ABC$ 的三邊長皆為正整數，且 $\\overline{AB}=7$，$\\overline{AC}=2$。若 $\\overline{BC}$ 長的最大值為 $M$，最小值為 $m$，則 $M+m=$ ________ 。",
+   "answer": [
+    "14"
+   ],
+   "solution": "$7-2<\\overline{BC}<7+2$，整數是 6、7、8，$M+m=8+6=14$。"
+  },
+  {
+   "s": 2,
+   "n": 3,
+   "stem": "如圖，梯形 $ABCD$ 中，$E$、$G$、$I$ 為 $\\overline{AD}$ 的三個等分點，且 $\\overline{AB}\\parallel \\overline{EF}\\parallel \\overline{GH}\\parallel \\overline{IJ}\\parallel \\overline{CD}$。若 $\\overline{AB}=12$，$\\overline{CD}=16$，則 $\\overline{EF}+\\overline{GH}+\\overline{IJ}=$ ________ 。",
+   "answer": [
+    "42"
+   ],
+   "solution": "$\\overline{GH}$ 是梯形中線，$\\frac{12+16}{2}=14$。$\\overline{EF}+\\overline{IJ}=12+16=28$，總和 42。",
+   "figure": "mingdao-112-2-g8-2/2-3.png"
+  },
+  {
+   "s": 2,
+   "n": 4,
+   "stem": "如圖，$\\overline{AB}\\parallel \\overline{CD}$，$\\overline{AE}\\parallel \\overline{DF}$，若 $\\angle  B=4{5}^{\\circ}$，$\\angle  BFD=12{0}^{\\circ}$，$\\angle  C=8{6}^{\\circ}$，則 $\\angle  AEC=$ ________ 度。",
+   "answer": [
+    "161"
+   ],
+   "solution": "過 $F$ 作 $\\overline{AB}$ 的平行線，$\\angle FDC=120^{\\circ}-45^{\\circ}=75^{\\circ}$。$\\overline{AE}\\parallel\\overline{DF}$、$\\overline{AB}\\parallel\\overline{CD}$，$\\angle EAB=75^{\\circ}$。過 $E$ 作 $\\overline{AB}$ 的平行線，$\\angle AEC=75^{\\circ}+86^{\\circ}=161^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-2/2-4.png"
+  },
+  {
+   "s": 2,
+   "n": 5,
+   "stem": "已知 $\\angle  A$ 的兩邊分別與 $\\angle  B$ 的兩邊平行，若 $\\angle  A=5{0}^{\\circ}$，則 $\\angle  B=$ ________ 度。",
+   "answer": [
+    "50 或 130"
+   ],
+   "solution": "兩角的兩邊分別平行，兩角相等或互補，所以是 $50^{\\circ}$ 或 $130^{\\circ}$。"
+  },
+  {
+   "s": 2,
+   "n": 6,
+   "stem": "如圖，箏形 $ABCD$ 中，若 $\\overline{AB}=\\overline{AD}=8$，$\\overline{CB}=\\overline{CD}$，$\\overline{AC}=2+4\\sqrt{3}$，且 $\\angle  DAC=3{0}^{\\circ}$，則箏形 $ABCD$ 的面積為 ________ 。",
+   "answer": [
+    "$8+16\\sqrt{3}$"
+   ],
+   "solution": "$\\overline{AC}$ 垂直平分 $\\overline{BD}$。$\\angle DAC=30^{\\circ}$，$\\overline{BD}$ 的一半是 $8\\div 2=4$，$\\overline{BD}=8$。面積 $\\frac{1}{2}\\times 8\\times(2+4\\sqrt{3})=8+16\\sqrt{3}$。",
+   "figure": "mingdao-112-2-g8-2/2-6.png"
+  },
+  {
+   "s": 2,
+   "n": 7,
+   "stem": "如圖，四邊形 $ABCD$ 是正方形，若 $\\overline{AE}=17$，$\\overline{EC}=31$，則 $\\overline{BE}=$ ________ 。",
+   "answer": [
+    "25"
+   ],
+   "solution": "$\\overline{AC}=48$，對角線中點 $O$，$\\overline{BO}=\\overline{AO}=24$，$\\overline{BO}\\perp\\overline{AC}$。$\\overline{EO}=24-17=7$，$\\overline{BE}=\\sqrt{24^2+7^2}=25$。",
+   "figure": "mingdao-112-2-g8-2/2-7.png"
+  },
+  {
+   "s": 2,
+   "n": 8,
+   "hold": true
+  },
+  {
+   "s": 2,
+   "n": 9,
+   "stem": "會考快到了，小道想摺一罐紙星星送給姊姊，祝福她「星」想事成。小道發現，如將一開始的長方形紙條，先剪裁成平行四邊形，在摺紙步驟 3 和 4 的部分會發生如下的狀況：如圖，將平行四邊形 $ABCD$ 沿著 $\\overline{EF}$ 摺疊，使得 $A$ 點落在 $C$ 點上，$B$ 點落在 $G$ 點上。若五邊形 $EFGCD$ 為正五邊形，則 $\\angle  A=$ ________ 度。",
+   "answer": [
+    "72"
+   ],
+   "solution": "正五邊形的內角是 $108^{\\circ}$，$\\angle D=108^{\\circ}$。平行四邊形鄰角互補，$\\angle A=72^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-2/2-9.png"
+  },
+  {
+   "s": 2,
+   "n": 10,
+   "stem": "模擬聯合國社的成員練習時，用抽籤的方式來決定各自所代表的國家。小明打開他所抽到的紙張，上方印了「巴西國旗」。巴西國旗以綠色為背景，加上黃色的菱形，而菱形上還有一個藍色的天球儀。若小明抽到的紙張，國旗內菱形的一條對角線長 $18$，面積為 $216$，則此菱形的周長為 ________ 。",
+   "answer": [
+    "60"
+   ],
+   "solution": "$\\frac{1}{2}\\times 18\\times x=216$，另一條對角線 $x=24$。邊長 $\\sqrt{9^2+12^2}=15$，周長 60。",
+   "figure": "mingdao-112-2-g8-2/2-10.png"
+  },
+  {
+   "s": 2,
+   "n": 11,
+   "stem": "如圖，平行四邊形 $ABCD$ 中，$M$ 點在 $\\overline{AD}$ 上，連接 $\\overline{BM}$，在 $\\overline{BM}$ 上取一點 $P$，作 $\\overline{PA}\\perp \\overline{AB}$，$\\overline{PN}\\perp \\overline{BC}$，且 $\\overline{PA}=\\overline{PN}$。若 $\\angle  BAD=13{0}^{\\circ}$，則 $\\angle  AMB=$ ________ 度。",
+   "answer": [
+    "25"
+   ],
+   "solution": "$P$ 到 $\\overline{AB}$、$\\overline{BC}$ 等距離，$\\overline{BP}$ 平分 $\\angle ABC$。$\\angle ABC=50^{\\circ}$，$\\angle MBC=25^{\\circ}$，內錯角 $\\angle AMB=25^{\\circ}$。",
+   "figure": "mingdao-112-2-g8-2/2-11.png"
+  },
+  {
+   "s": 2,
+   "n": 12,
+   "stem": "如圖，已知 ${L}_{1} \\parallel  {L}_{2}$，$A$、$B$ 兩點在 ${L}_{1}$ 上，$C$、$D$ 兩點在 ${L}_{2}$ 上，且 $\\overline{AD}$ 與 $\\overline{BC}$ 相交於 $E$ 點。若 $\\overline{AB}:\\overline{CD}=2:1$，四邊形 $ABDC$ 面積為 $72$，$\\triangle  ACE$ 面積為 $16$，則 $\\triangle  ABE$ 的面積為 ________ 。",
+   "answer": [
+    "32"
+   ],
+   "solution": "$\\triangle ACD$ 和 $\\triangle BCD$ 同底等高，$\\triangle BDE=\\triangle ACE=16$。$\\triangle ABC$ 和 $\\triangle ACD$ 等高，面積比 $2:1$，$\\triangle ABC=48$，$\\triangle ABE=48-16=32$。",
+   "figure": "mingdao-112-2-g8-2/2-12.png"
+  },
+  {
+   "s": 2,
+   "n": 13,
+   "stem": "如圖，梯形 $ABCD$ 中，$\\overline{AB}\\parallel \\overline{CD}$，若 $\\overline{AB}=6$，$\\overline{AC}=20$，$\\overline{BD}=15$，$\\overline{CD}=19$，則梯形 $ABCD$ 的面積為 ________ 。",
+   "answer": [
+    "150"
+   ],
+   "solution": "過 $B$ 作 $\\overline{AC}$ 的平行線，交 $\\overline{DC}$ 的延長線於 $E$，$\\overline{DE}=19+6=25$、$\\overline{BE}=20$、$\\overline{BD}=15$，$\\triangle BDE$ 是直角三角形。梯形面積等於 $\\triangle BDE$，$\\frac{15\\times 20}{2}=150$。",
+   "figure": "mingdao-112-2-g8-2/2-13.png"
+  },
+  {
+   "s": 3,
+   "n": 1,
+   "stem": "等腰三角形 $\\triangle  ABC$ 的其中兩邊長為 $4$、$8$，則此三角形的面積為 ________ 。",
+   "answer": [
+    "$4\\sqrt{15}$"
+   ],
+   "solution": "4、4、8 圍不成三角形，所以是 8、8、4。高 $\\sqrt{8^2-2^2}=2\\sqrt{15}$，面積 $4\\sqrt{15}$。"
+  },
+  {
+   "s": 3,
+   "n": 2,
+   "hold": true
+  },
+  {
+   "s": 3,
+   "n": 3,
+   "stem": "如圖，平行四邊形 $ABCD$ 中，$E$ 為 $\\overline{AB}$ 的中點，$F$ 為 $\\overline{CE}$ 的中點，$G$ 為 $\\overline{DF}$ 的中點，若平行四邊形 $ABCD$ 的面積為 $50$，則 $\\triangle  EFG$ 面積為 ________ 。",
+   "answer": [
+    "$\\frac{25}{4}$"
+   ],
+   "solution": "$\\triangle CDE$ 是平行四邊形的一半，25。$F$ 是 $\\overline{CE}$ 中點，$\\triangle DEF=\\frac{25}{2}$。$G$ 是 $\\overline{DF}$ 中點，$\\triangle EFG=\\frac{25}{4}$。",
+   "figure": "mingdao-112-2-g8-2/3-3.png"
+  },
+  {
+   "s": 3,
+   "n": 4,
+   "stem": "如圖，已知直線 $AK$ 平行直線 $CE$，$\\overline{BC}\\parallel \\overline{DE}$，$\\overline{HE}$ 平分 $\\angle  CED$。若 $\\angle  AHG={x}^{\\circ}$，$\\angle  ABC=\\angle  BAK={y}^{\\circ}$，$\\angle  BCD=(y-x-30{)}^{\\circ}$，$\\angle  CFE=(x+y-50{)}^{\\circ}$，則 $y=$ ________ 。",
+   "answer": [
+    "110"
+   ],
+   "solution": "$\\angle HEC=\\angle AHG=x^{\\circ}$，$\\angle CED=2x^{\\circ}$。$\\overline{BC}\\parallel\\overline{DE}$，$\\angle BCE=(180-2x)^{\\circ}$，$\\angle DCE=(180-2x)^{\\circ}-(y-x-30)^{\\circ}=(210-x-y)^{\\circ}$。$\\triangle CFE$ 內角和，$(210-x-y)+x+(x+y-50)=180$，$x=20$，$\\angle BCE=140^{\\circ}$。過 $B$ 作平行線，$(180-y)+(180-140)=y$，$y=110$。",
+   "figure": "mingdao-112-2-g8-2/3-4.png"
+  },
+  {
+   "s": 3,
+   "n": 5,
+   "stem": "如圖，四邊形 $ABCD$ 兩對角線相交於點 $E$，若 $\\triangle  ABC$、$\\triangle  BCD$、$\\triangle  CDA$ 的面積依序為 $35$、$36$、$28$，則 $\\triangle  ABE$ 面積為 ________ 。",
+   "answer": [
+    "15"
+   ],
+   "solution": "四邊形面積 $35+28=63$，$\\triangle ABD=63-36=27$。$\\overline{AE}:\\overline{EC}=\\triangle ABD:\\triangle BCD=27:36=3:4$，$\\triangle ABE=35\\times\\frac{3}{7}=15$。",
+   "figure": "mingdao-112-2-g8-2/3-5.png"
+  },
+  {
+   "s": 3,
+   "n": 6,
+   "stem": "如圖，$P$ 為平行四邊形 $ABCD$ 內一點，且 $\\triangle  PAB$ 的面積為 $21$，$\\triangle  PBC$ 的面積為 $33$，則 $\\triangle  PBD$ 的面積為 ________ 。",
+   "answer": [
+    "12"
+   ],
+   "solution": "設平行四邊形面積的一半是 $S$。$\\triangle PBC+\\triangle PAD=S$，$\\triangle PAD=S-33$。$\\triangle ABD=S=21+(S-33)+\\triangle PBD$，$\\triangle PBD=12$。",
+   "figure": "mingdao-112-2-g8-2/3-6.png"
+  },
+  {
+   "s": 3,
+   "n": 7,
+   "hold": true
+  },
+  {
+   "s": 4,
+   "n": 1,
+   "stem": "如圖，坐標平面上 $A(-3,6)$、$B(a,6)$、$C(3,b)$、$D(-5,b)$ 四點恰為平行四邊形 $ABCD$ 的四個頂點。若平行四邊形 $ABCD$ 的面積為 $104$，則 $a+b=$？",
+   "answer": [
+    "$-2$"
+   ],
+   "solution": "$\\overline{AB}=\\overline{CD}=3-(-5)=8$，$a=-3+8=5$。高是 $104\\div 8=13$，$6-b=13$，$b=-7$。$a+b=-2$。",
+   "figure": "mingdao-112-2-g8-2/4-1.png"
+  },
+  {
+   "s": 4,
+   "n": 2,
+   "stem": "如圖，梯形 $ABCD$ 中，$\\overline{AB}\\parallel \\overline{CD}$，兩腰中點連線段的長 $\\overline{EF}=8$，$\\angle  B=9{0}^{\\circ}$，$\\overline{DH}\\perp \\overline{AB}$ 於 $H$ 點，$\\overline{AH}=2$，求：\n(1) $\\overline{CD}$ 的長\n(2) 承(1)，若 $\\overline{AD}=\\sqrt{29}$，則梯形 $ABCD$ 的面積 $=$？",
+   "answer": [
+    "(1) $7$",
+    "(2) $40$"
+   ],
+   "solution": "(1) $\\overline{HB}=\\overline{CD}$，$\\overline{AB}=\\overline{CD}+2$。$\\frac{\\overline{AB}+\\overline{CD}}{2}=8$，$\\overline{CD}=7$。(2) $\\overline{DH}=\\sqrt{29-4}=5$，面積 $8\\times 5=40$。",
+   "figure": "mingdao-112-2-g8-2/4-2.png"
+  }
+ ]
+}
